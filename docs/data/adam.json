@@ -1,14 +1,14 @@
 {
   "person": "adam",
   "source_run": "local_adam",
-  "count": 132,
+  "count": 128,
   "items": [
     {
       "id": 286313485,
       "title": "Johnstons of Elgin Anderson Tartan Cashmere Wool Scarf Made in Scotland",
       "url": "https://shopgoodwill.com/item/286313485",
       "image": "https://shopgoodwillimages.azureedge.net/production/8/Item/2026-12-03/dfded7e1-c4e2-4ccc-977b-f14812898f2awtil_12031.jpg",
-      "price": 36.0,
+      "price": 46.0,
       "bids": 0,
       "end_time": "2026-12-08T18:08:00",
       "category": "blankets",
@@ -68,22 +68,6 @@
       "new": false
     },
     {
-      "id": 286007518,
-      "title": "Ermenegildo Zegna Necktie Charcoal Gray Silk Blue Diamond Pattern Made in",
-      "url": "https://shopgoodwill.com/item/286007518",
-      "image": "https://shopgoodwillimages.azureedge.net/production/73/Items/2026-12-01/780b0a93-43f2-498a-9380-ccbe57932e30gwco_12011.jpg",
-      "price": 19.99,
-      "bids": 0,
-      "end_time": "2026-12-06T20:29:00",
-      "category": "tailoring_outerwear",
-      "size": "not verified",
-      "rec": "Watch",
-      "score": 6.43,
-      "why": "maker match: ermenegildo, zegna | fabric match: made in italy, silk | men's check: men's term in title/category/description | men's check: ShopGoodwill men's category confirmed",
-      "flags": "size not confirmed in detail text",
-      "new": false
-    },
-    {
       "id": 286558181,
       "title": "Ermenegildo Zegna Mens Silk Tie Red Gold Blue Geometric Medallion Italy",
       "url": "https://shopgoodwill.com/item/286558181",
@@ -97,6 +81,22 @@
       "score": 6.43,
       "why": "maker match: ermenegildo, zegna | fabric match: made in italy, silk | men's check: men's term in title/category/description | men's check: ShopGoodwill men's category confirmed",
       "flags": "size not confirmed in detail text",
+      "new": false
+    },
+    {
+      "id": 286623881,
+      "title": "Ermenegildo Zegna Necktie Charcoal Gray Silk Blue Diamond Pattern Made in",
+      "url": "https://shopgoodwill.com/item/286623881",
+      "image": "https://shopgoodwillimages.azureedge.net/production/73/Items/2026-12-01/780b0a93-43f2-498a-9380-ccbe57932e30gwco_12011.jpg",
+      "price": 19.99,
+      "bids": 0,
+      "end_time": "2026-12-13T20:23:00",
+      "category": "tailoring_outerwear",
+      "size": "not verified",
+      "rec": "Watch",
+      "score": 6.43,
+      "why": "maker match: ermenegildo, zegna | fabric match: made in italy, silk | men's check: men's term in title/category/description | men's check: ShopGoodwill men's category confirmed",
+      "flags": "size not confirmed in detail text",
       "new": true
     },
     {
@@ -104,7 +104,7 @@
       "title": "Hermes Paris Men's 100% Silk Necktie Model 843 EA Geometric Pattern W/ COA",
       "url": "https://shopgoodwill.com/item/286411741",
       "image": "https://shopgoodwillimages.azureedge.net/production/2/Item/2026-12-04/06abfb21-e711-49a2-b850-360beaafc655enim_12041.jpg",
-      "price": 31.0,
+      "price": 40.0,
       "bids": 0,
       "end_time": "2026-12-11T19:34:00",
       "category": "tailoring_outerwear",
@@ -132,11 +132,27 @@
       "new": false
     },
     {
+      "id": 286317248,
+      "title": "Pendleton Woolen Mills Small Plaid Houndstooth Wool Button-Up Shirt",
+      "url": "https://shopgoodwill.com/item/286317248",
+      "image": "https://shopgoodwillimages.azureedge.net/production/122/Item/2026-12-03/b894f2b4-9e07-4861-8348-e2140248943fbson_12031.jpg",
+      "price": 39.99,
+      "bids": 0,
+      "end_time": "2026-12-11T20:15:00",
+      "category": "workwear",
+      "size": "size Small; Small",
+      "rec": "Watch",
+      "score": 6.43,
+      "why": "maker match: pendleton | fabric match: houndstooth, wool | tailoring size in target range (34S/34R/34/32R/32 / IT42/44) | men's check: men's term in title/category/description | men's check: ShopGoodwill men's category confirmed",
+      "flags": "",
+      "new": true
+    },
+    {
       "id": 286320744,
       "title": "Vintage 52x55\" Donegal Design Mohair Wool Blanket Handwoven in Ireland",
       "url": "https://shopgoodwill.com/item/286320744",
       "image": "https://shopgoodwillimages.azureedge.net/production/155/Items/2026-12-03/c1eb3dea-b712-419e-b090-4a06779d6f58ilda_12031.jpg",
-      "price": 10.0,
+      "price": 13.01,
       "bids": 0,
       "end_time": "2026-12-10T20:52:00",
       "category": "blankets",
@@ -212,22 +228,6 @@
       "new": false
     },
     {
-      "id": 285797496,
-      "title": "Pendleton Mens Long Sleeve Wool Button Up Shirt Size 16 Plaid Blue Brown",
-      "url": "https://shopgoodwill.com/item/285797496",
-      "image": "https://shopgoodwillimages.azureedge.net/production/19/Item/2026-11-29/9a46943c-bcde-4ea0-9fcd-022faf1714e0DomH_11291.jpg",
-      "price": 9.99,
-      "bids": 0,
-      "end_time": "2026-12-06T15:14:00",
-      "category": "workwear",
-      "size": "16; 16 P",
-      "rec": "Watch",
-      "score": 6.14,
-      "why": "maker match: pendleton | fabric match: wool | tailoring size in target range (34S/34R/34/32R/32 / IT42/44) | men's check: men's term in title/category/description | men's check: ShopGoodwill men's category confirmed",
-      "flags": "",
-      "new": false
-    },
-    {
       "id": 286459791,
       "title": "Pendleton Men's Small 100% Virgin Wool Blue Beige Black Plaid Shirt",
       "url": "https://shopgoodwill.com/item/286459791",
@@ -244,20 +244,20 @@
       "new": false
     },
     {
-      "id": 286316870,
-      "title": "Ralph Lauren Medium Brown Half-Zip Cashmere Sweater Made in Italy purple label",
-      "url": "https://shopgoodwill.com/item/286316870",
-      "image": "https://shopgoodwillimages.azureedge.net/production/181/Item/2026-12-03/8beadfcd-9d68-42cd-bce6-b41bc401154dki20_12031.jpg",
-      "price": 72.0,
+      "id": 286502435,
+      "title": "Pendleton Beige Tan Virgin Wool Plaid Pockets Button-up Mens Shirt Size Small",
+      "url": "https://shopgoodwill.com/item/286502435",
+      "image": "https://shopgoodwillimages.azureedge.net/production/62/Items/2026-12-04/056eb688-ccd6-4980-9b79-777b55b9398cecom_12041.jpg",
+      "price": 12.99,
       "bids": 0,
-      "end_time": "2026-12-06T18:10:00",
-      "category": "knitwear",
-      "size": "not verified",
+      "end_time": "2026-12-11T18:34:00",
+      "category": "workwear",
+      "size": "Size Small",
       "rec": "Watch",
       "score": 6.14,
-      "why": "maker match: purple label, ralph lauren | fabric match: cashmere, made in italy | men's check: men's term in title/category/description | men's check: ShopGoodwill men's category confirmed",
-      "flags": "size not confirmed in detail text",
-      "new": false
+      "why": "maker match: pendleton | fabric match: wool | tailoring size in target range (34S/34R/34/32R/32 / IT42/44) | men's check: men's term in title/category/description | men's check: ShopGoodwill men's category confirmed",
+      "flags": "",
+      "new": true
     },
     {
       "id": 286071249,
@@ -340,11 +340,27 @@
       "new": false
     },
     {
+      "id": 286663127,
+      "title": "Zegna Men's Cashseta Light Cashmere Silk Crewneck Sweater Cream Size NA",
+      "url": "https://shopgoodwill.com/item/286663127",
+      "image": "https://shopgoodwillimages.azureedge.net/production/376/Items/2026-12-07/a6a9ba82-da2d-4066-8459-def5b2ac6cc9gewc_12071.jpg",
+      "price": 9.99,
+      "bids": 0,
+      "end_time": "2026-12-11T18:30:00",
+      "category": "tailoring_outerwear",
+      "size": "not verified",
+      "rec": "Watch",
+      "score": 6.0,
+      "why": "maker match: zegna | fabric match: cashmere, silk | men's check: men's term in title/category/description | men's check: ShopGoodwill men's category confirmed",
+      "flags": "size not confirmed in detail text",
+      "new": true
+    },
+    {
       "id": 286508131,
       "title": "Loro Piana Mens Peach Knitted Long Sleeve Pullover Sweater Size 56",
       "url": "https://shopgoodwill.com/item/286508131",
       "image": "https://shopgoodwillimages.azureedge.net/production/16/Items/2026-12-05/0633d106-6122-4172-a121-aefb85b09d23ter1_12051.jpg",
-      "price": 53.0,
+      "price": 67.0,
       "bids": 0,
       "end_time": "2026-12-08T19:39:00",
       "category": "tailoring_outerwear",
@@ -356,43 +372,11 @@
       "new": false
     },
     {
-      "id": 286469468,
-      "title": "KAVU Small Sweater Alpaca Wool Acrylic Beige Brown Stripe Crew Neck",
-      "url": "https://shopgoodwill.com/item/286469468",
-      "image": "https://shopgoodwillimages.azureedge.net/production/385/Item/2026-12-04/7351198a-ba59-4a43-aeea-189aa9eb23b2over_12041.jpg",
-      "price": 13.99,
-      "bids": 0,
-      "end_time": "2026-12-06T18:41:00",
-      "category": "tailoring_outerwear",
-      "size": "Small",
-      "rec": "Watch",
-      "score": 6.0,
-      "why": "fabric match: alpaca, wool | tailoring size in target range (34S/34R/34/32R/32 / IT42/44) | men's check: men's term in title/category/description | men's check: ShopGoodwill men's category confirmed",
-      "flags": "",
-      "new": false
-    },
-    {
-      "id": 286135373,
-      "title": "Since 1907 Unisex Alpaca Wool Striped Fringe Blanket Scarf Wrap Throw Brown",
-      "url": "https://shopgoodwill.com/item/286135373",
-      "image": "https://shopgoodwillimages.azureedge.net/production/80/Items/2026-12-02/ade59a15-7185-421f-8b7c-192f5a0692bemont_12021.jpg",
-      "price": 29.0,
-      "bids": 0,
-      "end_time": "2026-12-06T19:52:00",
-      "category": "tailoring_outerwear",
-      "size": "small",
-      "rec": "Watch",
-      "score": 6.0,
-      "why": "fabric match: alpaca, wool | tailoring size in target range (34S/34R/34/32R/32 / IT42/44) | men's check: men's term in title/category/description | men's check: ShopGoodwill men's category confirmed",
-      "flags": "",
-      "new": false
-    },
-    {
       "id": 285919251,
       "title": "Gray Alpaca Wool Scarf Alpaca Camargo Embroidered Logo",
       "url": "https://shopgoodwill.com/item/285919251",
       "image": "https://shopgoodwillimages.azureedge.net/production/19/Item/2026-11-30/822c801e-eed4-4687-88ec-24783cb5e880DomH_11301.jpg",
-      "price": 9.99,
+      "price": 10.99,
       "bids": 0,
       "end_time": "2026-12-07T15:58:00",
       "category": "tailoring_outerwear",
@@ -433,22 +417,6 @@
       "score": 6.0,
       "why": "maker match: pendleton | fabric match: flannel, wool | men's check: men's term in title/category/description | men's check: ShopGoodwill men's category confirmed",
       "flags": "",
-      "new": true
-    },
-    {
-      "id": 286027208,
-      "title": "Pendleton Lodge Men's Wool Flannel Shirt Brown Blue Red Plaid S",
-      "url": "https://shopgoodwill.com/item/286027208",
-      "image": "https://shopgoodwillimages.azureedge.net/production/8/Item/2026-12-01/a07c2540-ff4d-461e-b6e1-5b9ee6e20fc3wbou_12011.jpg",
-      "price": 14.99,
-      "bids": 0,
-      "end_time": "2026-12-06T18:17:00",
-      "category": "workwear",
-      "size": "not verified",
-      "rec": "Watch",
-      "score": 6.0,
-      "why": "maker match: pendleton | fabric match: flannel, wool | men's check: men's term in title/category/description | men's check: ShopGoodwill men's category confirmed",
-      "flags": "size not confirmed in detail text",
       "new": false
     },
     {
@@ -466,6 +434,22 @@
       "why": "maker match: pendleton | fabric match: flannel, wool | men's check: men's term in title/category/description | men's check: ShopGoodwill men's category confirmed",
       "flags": "",
       "new": false
+    },
+    {
+      "id": 286628877,
+      "title": "Pendleton Lodge Men's Wool Flannel Shirt Brown Blue Red Plaid S",
+      "url": "https://shopgoodwill.com/item/286628877",
+      "image": "https://shopgoodwillimages.azureedge.net/production/8/Item/2026-12-07/e0f3d3d9-ae84-4072-8563-c96d47a50b47wbou_12071.jpg",
+      "price": 14.99,
+      "bids": 0,
+      "end_time": "2026-12-11T18:53:00",
+      "category": "workwear",
+      "size": "not verified",
+      "rec": "Watch",
+      "score": 6.0,
+      "why": "maker match: pendleton | fabric match: flannel, wool | men's check: men's term in title/category/description | men's check: ShopGoodwill men's category confirmed",
+      "flags": "size not confirmed in detail text",
+      "new": true
     },
     {
       "id": 286184777,
@@ -500,22 +484,6 @@
       "new": false
     },
     {
-      "id": 286257267,
-      "title": "Ermenegildo Zegna Mens Light Blue Black Silk Keeper Loop Formal Pointed Tie",
-      "url": "https://shopgoodwill.com/item/286257267",
-      "image": "https://shopgoodwillimages.azureedge.net/production/16/Items/2026-12-03/5f3ff75d-aed1-49a4-a87d-10bfe3763d03ter1_12031.jpg",
-      "price": 14.99,
-      "bids": 0,
-      "end_time": "2026-12-06T19:45:00",
-      "category": "tailoring_outerwear",
-      "size": "not verified",
-      "rec": "Watch",
-      "score": 5.86,
-      "why": "maker match: ermenegildo, zegna | fabric match: silk | men's check: men's term in title/category/description | men's check: ShopGoodwill men's category confirmed",
-      "flags": "size not confirmed in detail text",
-      "new": false
-    },
-    {
       "id": 286109371,
       "title": "Ermenegildo Zegna Men's Brown Houndstooth 3-Button Suit Coat Blazer",
       "url": "https://shopgoodwill.com/item/286109371",
@@ -545,23 +513,23 @@
       "score": 5.86,
       "why": "maker match: ermenegildo, zegna | fabric match: silk | men's check: men's term in title/category/description | men's check: ShopGoodwill men's category confirmed",
       "flags": "size not confirmed in detail text",
-      "new": true
+      "new": false
     },
     {
-      "id": 286482524,
-      "title": "Ermenegildo Zegna Men's Blue Plaid Cashmere Light 2-Button Blazer Sport Coat",
-      "url": "https://shopgoodwill.com/item/286482524",
-      "image": "https://shopgoodwillimages.azureedge.net/production/343/Items/2026-11-19/f1240a18-7cba-41cd-87cf-e1118b013bb9sens_11191.jpg",
-      "price": 17.0,
+      "id": 286614722,
+      "title": "Ermenegildo Zegna Mens Light Blue Black Silk Keeper Loop Formal Pointed Tie",
+      "url": "https://shopgoodwill.com/item/286614722",
+      "image": "https://shopgoodwillimages.azureedge.net/production/16/Items/2026-12-03/5f3ff75d-aed1-49a4-a87d-10bfe3763d03ter1_12031.jpg",
+      "price": 12.99,
       "bids": 0,
-      "end_time": "2026-12-09T18:00:00",
+      "end_time": "2026-12-09T18:23:00",
       "category": "tailoring_outerwear",
       "size": "not verified",
       "rec": "Watch",
       "score": 5.86,
-      "why": "maker match: ermenegildo, zegna | fabric match: cashmere | men's check: men's term in title/category/description | men's check: ShopGoodwill men's category confirmed",
+      "why": "maker match: ermenegildo, zegna | fabric match: silk | men's check: men's term in title/category/description | men's check: ShopGoodwill men's category confirmed",
       "flags": "size not confirmed in detail text",
-      "new": false
+      "new": true
     },
     {
       "id": 286373417,
@@ -657,7 +625,7 @@
       "score": 5.86,
       "why": "fabric match: cashmere, made in italy, wool | men's check: men's term in title/category/description | men's check: ShopGoodwill men's category confirmed",
       "flags": "size not confirmed in detail text",
-      "new": true
+      "new": false
     },
     {
       "id": 286319838,
@@ -721,7 +689,7 @@
       "score": 5.71,
       "why": "fabric match: made in italy, silk | tailoring size in target range (34S/34R/34/32R/32 / IT42/44) | men's check: men's term in title/category/description | men's check: ShopGoodwill men's category confirmed",
       "flags": "condition issue mentioned",
-      "new": true
+      "new": false
     },
     {
       "id": 286536336,
@@ -737,7 +705,7 @@
       "score": 5.71,
       "why": "maker match: hermes | fabric match: made in france, silk | men's check: men's term in title/category/description | men's check: ShopGoodwill men's category confirmed",
       "flags": "condition issue mentioned | size not confirmed in detail text",
-      "new": true
+      "new": false
     },
     {
       "id": 286308369,
@@ -852,6 +820,22 @@
       "new": false
     },
     {
+      "id": 286482524,
+      "title": "Ermenegildo Zegna Men's Blue Plaid Cashmere Light 2-Button Blazer Sport Coat",
+      "url": "https://shopgoodwill.com/item/286482524",
+      "image": "https://shopgoodwillimages.azureedge.net/production/343/Items/2026-11-19/f1240a18-7cba-41cd-87cf-e1118b013bb9sens_11191.jpg",
+      "price": 42.0,
+      "bids": 0,
+      "end_time": "2026-12-09T18:00:00",
+      "category": "tailoring_outerwear",
+      "size": "not verified",
+      "rec": "Need measurements",
+      "score": 5.57,
+      "why": "maker match: ermenegildo, zegna | fabric match: cashmere | men's check: men's term in title/category/description | men's check: ShopGoodwill men's category confirmed",
+      "flags": "size not confirmed in detail text",
+      "new": false
+    },
+    {
       "id": 286430594,
       "title": "Polo Ralph Lauren Mens Shirts/True Religion Light Wash Straight Jean LG/34",
       "url": "https://shopgoodwill.com/item/286430594",
@@ -945,7 +929,7 @@
       "score": 5.57,
       "why": "maker match: ralph lauren | shirt/knit size in target range (15 neck) | men's check: men's term in title/category/description | men's check: ShopGoodwill men's category confirmed",
       "flags": "",
-      "new": true
+      "new": false
     },
     {
       "id": 285936213,
@@ -961,22 +945,6 @@
       "score": 5.57,
       "why": "maker match: ralph lauren | waist in target range (28\") | men's check: men's term in title/category/description | men's check: ShopGoodwill men's category confirmed",
       "flags": "",
-      "new": false
-    },
-    {
-      "id": 286052649,
-      "title": "TexAlpa Alpaca Wool Blanket/Shaw Blue Gray Plaid Fringed Edges Made in Peru",
-      "url": "https://shopgoodwill.com/item/286052649",
-      "image": "https://shopgoodwillimages.azureedge.net/production/176/Item/2026-12-01/0e50bddd-cf4c-4c75-b421-981224554af6hiaB_12011.jpg",
-      "price": 18.55,
-      "bids": 0,
-      "end_time": "2026-12-06T18:51:00",
-      "category": "blankets",
-      "size": "not verified",
-      "rec": "Need measurements",
-      "score": 5.57,
-      "why": "fabric match: alpaca, wool | blanket sizing is not body-fit dependent | men's check: blanket/throw is not gendered apparel",
-      "flags": "condition issue mentioned",
       "new": false
     },
     {
@@ -1025,7 +993,7 @@
       "score": 5.43,
       "why": "maker match: allen edmonds | men's check: men's term in title/category/description | men's check: ShopGoodwill men's category confirmed",
       "flags": "half size off: labeled size \u2248 US 8.5 (your sneaker size 8)",
-      "new": true
+      "new": false
     },
     {
       "id": 286145002,
@@ -1044,52 +1012,20 @@
       "new": false
     },
     {
-      "id": 286036812,
-      "title": "Magnanni Men's Double Monk Strap Dress Shoes Model 21133 Size 41 Brown",
-      "url": "https://shopgoodwill.com/item/286036812",
-      "image": "https://shopgoodwillimages.azureedge.net/production/8/Item/2026-12-01/f6ebfab2-d2ce-4a83-8d37-7d243b75ad1ewlin_12011.jpg",
-      "price": 14.99,
+      "id": 286585709,
+      "title": "White's Boots Perry Moc Toe 6\" Work Boots Size 8D Black Leather USA Made",
+      "url": "https://shopgoodwill.com/item/286585709",
+      "image": "https://shopgoodwillimages.azureedge.net/production/19/Item/2026-12-06/59794eba-1bf4-4850-a717-296f44dbc276lleK_12061.jpg",
+      "price": 9.99,
       "bids": 0,
-      "end_time": "2026-12-06T18:19:00",
+      "end_time": "2026-12-13T15:45:00",
       "category": "shoes",
-      "size": "41; 41 B",
+      "size": "8D",
       "rec": "Need measurements",
       "score": 5.43,
-      "why": "maker match: magnanni | men's check: men's term in title/category/description | men's check: ShopGoodwill men's category confirmed",
-      "flags": "half size off: EU 41 \u2248 US 8 (your leather size 7.5)",
-      "new": false
-    },
-    {
-      "id": 285805951,
-      "title": "Bally Men's Brown Suede Leather Loafers Slip On Shoes Size 8 E",
-      "url": "https://shopgoodwill.com/item/285805951",
-      "image": "https://shopgoodwillimages.azureedge.net/production/57/Items/2026-11-29/fad829fc-797d-4642-9530-7cfc8e35c3b6dmin_11291.jpg",
-      "price": 19.99,
-      "bids": 0,
-      "end_time": "2026-12-06T20:32:00",
-      "category": "shoes",
-      "size": "8 E",
-      "rec": "Need measurements",
-      "score": 5.43,
-      "why": "maker match: bally | men's check: men's term in title/category/description | men's check: ShopGoodwill men's category confirmed",
+      "why": "maker match: white's | men's check: men's term in title/category/description | men's check: ShopGoodwill men's category confirmed",
       "flags": "half size off: US 8 (your leather size 7.5)",
-      "new": false
-    },
-    {
-      "id": 285854897,
-      "title": "Authentic Bally Mens White Woven Lace-Up Oxford Dress Shoes Size 8 M Stained",
-      "url": "https://shopgoodwill.com/item/285854897",
-      "image": "https://shopgoodwillimages.azureedge.net/production/16/Items/2026-11-06/b7d15cc8-feae-4efe-86ea-b40af169fde0ter1_11061.jpg",
-      "price": 10.99,
-      "bids": 0,
-      "end_time": "2027-05-28T19:08:00",
-      "category": "shoes",
-      "size": "8 M",
-      "rec": "Need measurements",
-      "score": 5.43,
-      "why": "maker match: bally | men's check: men's term in title/category/description | men's check: ShopGoodwill men's category confirmed",
-      "flags": "half size off: US 8 (your leather size 7.5)",
-      "new": false
+      "new": true
     },
     {
       "id": 286499876,
@@ -1108,11 +1044,27 @@
       "new": false
     },
     {
+      "id": 286634122,
+      "title": "Authentic Bally Mens White Woven Lace-Up Oxford Dress Shoes Size 8 M Stained",
+      "url": "https://shopgoodwill.com/item/286634122",
+      "image": "https://shopgoodwillimages.azureedge.net/production/16/Items/2026-11-06/b7d15cc8-feae-4efe-86ea-b40af169fde0ter1_11061.jpg",
+      "price": 9.99,
+      "bids": 0,
+      "end_time": "2027-06-05T20:27:00",
+      "category": "shoes",
+      "size": "8 M",
+      "rec": "Need measurements",
+      "score": 5.43,
+      "why": "maker match: bally | men's check: men's term in title/category/description | men's check: ShopGoodwill men's category confirmed",
+      "flags": "half size off: US 8 (your leather size 7.5)",
+      "new": true
+    },
+    {
       "id": 286183225,
       "title": "Heschung Black Leather Dress Shoes, Men's Size 8",
       "url": "https://shopgoodwill.com/item/286183225",
       "image": "https://shopgoodwillimages.azureedge.net/production/120/Items/2026-12-02/03c0b284-411e-48d5-97ba-a678fdce9c27ight_12021.png",
-      "price": 9.99,
+      "price": 27.78,
       "bids": 0,
       "end_time": "2026-12-09T20:21:00",
       "category": "shoes",
@@ -1137,22 +1089,6 @@
       "score": 5.43,
       "why": "maker match: bruno magli | fabric match: made in italy | men's check: men's term in title/category/description | men's check: ShopGoodwill men's category confirmed",
       "flags": "target shoe size not confirmed | size not confirmed in detail text",
-      "new": false
-    },
-    {
-      "id": 286007594,
-      "title": "Giorgio Armani Mens Necktie Brown Taupe Geometric Pattern Silk Made in",
-      "url": "https://shopgoodwill.com/item/286007594",
-      "image": "https://shopgoodwillimages.azureedge.net/production/73/Items/2026-12-01/39ece36d-5e99-443d-869a-96716da5a3ecgwco_12011.jpg",
-      "price": 19.99,
-      "bids": 0,
-      "end_time": "2026-12-06T20:34:00",
-      "category": "tailoring_outerwear",
-      "size": "small",
-      "rec": "Need measurements",
-      "score": 5.43,
-      "why": "fabric match: silk | tailoring size in target range (34S/34R/34/32R/32 / IT42/44) | men's check: men's term in title/category/description | men's check: ShopGoodwill men's category confirmed",
-      "flags": "",
       "new": false
     },
     {
@@ -1201,7 +1137,7 @@
       "score": 5.43,
       "why": "fabric match: wool | tailoring size in target range (34S/34R/34/32R/32 / IT42/44) | men's check: men's term in title/category/description | men's check: ShopGoodwill men's category confirmed",
       "flags": "",
-      "new": true
+      "new": false
     },
     {
       "id": 286196422,
@@ -1220,22 +1156,6 @@
       "new": false
     },
     {
-      "id": 286027971,
-      "title": "Pendleton Fireside Men's Long Sleeve Wool Button-Up Plaid Shirt Red Green",
-      "url": "https://shopgoodwill.com/item/286027971",
-      "image": "https://shopgoodwillimages.azureedge.net/production/8/Item/2026-12-01/cc181961-70fc-435e-a060-70bceb2cae22wbou_12011.jpg",
-      "price": 25.0,
-      "bids": 0,
-      "end_time": "2026-12-06T18:34:00",
-      "category": "workwear",
-      "size": "not verified",
-      "rec": "Need measurements",
-      "score": 5.43,
-      "why": "maker match: pendleton | fabric match: wool | men's check: men's term in title/category/description | men's check: ShopGoodwill men's category confirmed",
-      "flags": "size not confirmed in detail text",
-      "new": false
-    },
-    {
       "id": 286543264,
       "title": "Pendleton Sir Pendleton Medium Red Green Blue Plaid Wool Button-Up Shirt",
       "url": "https://shopgoodwill.com/item/286543264",
@@ -1249,7 +1169,7 @@
       "score": 5.43,
       "why": "maker match: pendleton | fabric match: wool | men's check: men's term in title/category/description | men's check: ShopGoodwill men's category confirmed",
       "flags": "size not confirmed in detail text",
-      "new": true
+      "new": false
     },
     {
       "id": 286299696,
@@ -1297,7 +1217,7 @@
       "score": 5.43,
       "why": "maker match: pendleton | fabric match: wool | men's check: men's term in title/category/description | men's check: ShopGoodwill men's category confirmed",
       "flags": "size not confirmed in detail text",
-      "new": true
+      "new": false
     },
     {
       "id": 286255160,
@@ -1345,7 +1265,7 @@
       "score": 5.43,
       "why": "fabric match: cashmere | shirt/knit size in target range (15 neck) | men's check: men's term in title/category/description | men's check: ShopGoodwill men's category confirmed",
       "flags": "",
-      "new": true
+      "new": false
     },
     {
       "id": 286317184,
@@ -1361,22 +1281,6 @@
       "score": 5.43,
       "why": "fabric match: cashmere, made in scotland | shirt/knit size in target range (15 neck) | men's check: men's term in title/category/description | men's check: ShopGoodwill men's category confirmed",
       "flags": "condition issue mentioned",
-      "new": true
-    },
-    {
-      "id": 286028572,
-      "title": "Vintage 90s Burberrys White Dress Shirt French Cuff Made in USA Sz 15-33",
-      "url": "https://shopgoodwill.com/item/286028572",
-      "image": "https://shopgoodwillimages.azureedge.net/production/343/Items/2026-12-02/437a5783-27f2-4e3f-9da4-e91a9afedf54sens_12021.jpg",
-      "price": 12.99,
-      "bids": 0,
-      "end_time": "2026-12-06T20:38:00",
-      "category": "shirts",
-      "size": "15",
-      "rec": "Need measurements",
-      "score": 5.43,
-      "why": "fabric match: made in usa | shirt/knit size in target range (15 neck) | men's check: men's term in title/category/description | men's check: ShopGoodwill men's category confirmed",
-      "flags": "",
       "new": false
     },
     {
@@ -1409,38 +1313,6 @@
       "score": 5.43,
       "why": "maker match: yohji yamamoto | fabric match: silk | men's check: men's term in title/category/description | men's check: ShopGoodwill men's category confirmed",
       "flags": "",
-      "new": true
-    },
-    {
-      "id": 286049731,
-      "title": "Ermenegildo Zegna at Barneys New York Men's Double Breasted Blazer Black",
-      "url": "https://shopgoodwill.com/item/286049731",
-      "image": "https://shopgoodwillimages.azureedge.net/production/33/Items/2026-12-02/efa475a5-bd85-425f-929d-334e1eaf7583gwny_12021.jpg",
-      "price": 12.99,
-      "bids": 0,
-      "end_time": "2026-12-06T18:11:00",
-      "category": "tailoring_outerwear",
-      "size": "not verified",
-      "rec": "Need measurements",
-      "score": 5.29,
-      "why": "maker match: ermenegildo, zegna | men's check: men's term in title/category/description | men's check: ShopGoodwill men's category confirmed",
-      "flags": "size not confirmed in detail text | fabric/material not confirmed",
-      "new": false
-    },
-    {
-      "id": 286257203,
-      "title": "Ermenegildo Zegna Mens Blue Printed Adjustable Formal Pointed Tie",
-      "url": "https://shopgoodwill.com/item/286257203",
-      "image": "https://shopgoodwillimages.azureedge.net/production/16/Items/2026-12-03/b2148fe5-e3b5-404b-b140-f2edcf8cbacater1_12031.jpg",
-      "price": 14.99,
-      "bids": 0,
-      "end_time": "2026-12-06T18:40:00",
-      "category": "tailoring_outerwear",
-      "size": "not verified",
-      "rec": "Need measurements",
-      "score": 5.29,
-      "why": "maker match: ermenegildo, zegna | men's check: men's term in title/category/description | men's check: ShopGoodwill men's category confirmed",
-      "flags": "size not confirmed in detail text | fabric/material not confirmed",
       "new": false
     },
     {
@@ -1457,7 +1329,7 @@
       "score": 5.29,
       "why": "maker match: ermenegildo, zegna | men's check: men's term in title/category/description | men's check: ShopGoodwill men's category confirmed",
       "flags": "size not confirmed in detail text | fabric/material not confirmed",
-      "new": true
+      "new": false
     },
     {
       "id": 286564627,
@@ -1473,7 +1345,7 @@
       "score": 5.29,
       "why": "maker match: ermenegildo, zegna | men's check: men's term in title/category/description | men's check: ShopGoodwill men's category confirmed",
       "flags": "size not confirmed in detail text",
-      "new": true
+      "new": false
     },
     {
       "id": 286456880,
@@ -1588,6 +1460,22 @@
       "new": false
     },
     {
+      "id": 286574655,
+      "title": "Men's Levi's Menswear Wool Herringbone Tweed Blazer Jacket - Size Unknown",
+      "url": "https://shopgoodwill.com/item/286574655",
+      "image": "https://shopgoodwillimages.azureedge.net/production/8/Item/2026-12-06/0688555e-8287-4bb5-8ea5-9b586758010emvo_12061.jpg",
+      "price": 24.99,
+      "bids": 0,
+      "end_time": "2026-12-10T18:15:00",
+      "category": "tailoring_outerwear",
+      "size": "not verified",
+      "rec": "Need measurements",
+      "score": 5.29,
+      "why": "fabric match: tweed, wool | men's check: men's term in title/category/description | men's check: ShopGoodwill men's category confirmed",
+      "flags": "size not confirmed in detail text",
+      "new": true
+    },
+    {
       "id": 286159913,
       "title": "Vintage The Netherlands Full Length Alpaca Pile Coat Dark Brown Wool",
       "url": "https://shopgoodwill.com/item/286159913",
@@ -1602,6 +1490,22 @@
       "why": "fabric match: alpaca, wool | men's check: men's term in title/category/description | men's check: ShopGoodwill men's category confirmed",
       "flags": "size not confirmed in detail text",
       "new": false
+    },
+    {
+      "id": 286661187,
+      "title": "Cabelas Mens Jacket Green Wool Alpaca Blend Outdoor Gear 90226 Size Reg",
+      "url": "https://shopgoodwill.com/item/286661187",
+      "image": "https://shopgoodwillimages.azureedge.net/production/89/Items/2026-12-07/a7640cf8-36b1-424d-8fd8-d1b2735da5365640_12071.jpg",
+      "price": 14.99,
+      "bids": 0,
+      "end_time": "2026-12-14T18:53:00",
+      "category": "tailoring_outerwear",
+      "size": "not verified",
+      "rec": "Need measurements",
+      "score": 5.29,
+      "why": "fabric match: alpaca, wool | men's check: men's term in title/category/description | men's check: ShopGoodwill men's category confirmed",
+      "flags": "size not confirmed in detail text",
+      "new": true
     },
     {
       "id": 285926308,
@@ -1684,22 +1588,6 @@
       "new": false
     },
     {
-      "id": 286401759,
-      "title": "Filson Mackinaw Wool Vest | Men's Gray Wool V-Neck Vest Sized (42) Medium |",
-      "url": "https://shopgoodwill.com/item/286401759",
-      "image": "https://shopgoodwillimages.azureedge.net/production/192/Items/2026-11-18/ee963358-c822-41d5-a799-00646fb3fa16binI_11181.png",
-      "price": 61.0,
-      "bids": 0,
-      "end_time": "2026-12-07T20:37:00",
-      "category": "workwear",
-      "size": "not verified",
-      "rec": "Need measurements",
-      "score": 5.29,
-      "why": "maker match: filson | fabric match: wool | tailoring size in target range (34S/34R/34/32R/32 / IT42/44) | men's check: men's term in title/category/description | men's check: ShopGoodwill men's category confirmed",
-      "flags": "size not confirmed in detail text | fabric/material not confirmed",
-      "new": false
-    },
-    {
       "id": 285809124,
       "title": "Vintage Pendleton Wool Board Shirt Green Blue Brown Plaid Wool Mexico Made",
       "url": "https://shopgoodwill.com/item/285809124",
@@ -1732,22 +1620,6 @@
       "new": false
     },
     {
-      "id": 286048472,
-      "title": "Henry Cashmere Men's V-Neck Sweater Black Long Sleeve Pullover Made in Italy",
-      "url": "https://shopgoodwill.com/item/286048472",
-      "image": "https://shopgoodwillimages.azureedge.net/production/33/Items/2026-12-02/78444532-c49e-40d7-b49d-b822b9555b02gwny_12021.jpg",
-      "price": 12.99,
-      "bids": 0,
-      "end_time": "2026-12-06T18:26:00",
-      "category": "knitwear",
-      "size": "not verified",
-      "rec": "Need measurements",
-      "score": 5.29,
-      "why": "fabric match: cashmere, made in italy | men's check: men's term in title/category/description | men's check: ShopGoodwill men's category confirmed",
-      "flags": "size not confirmed in detail text",
-      "new": false
-    },
-    {
       "id": 283728142,
       "title": "Vintage Paul Harris Brown Tan Cream Plaid Crewneck Sweater Size S Wool Mohair",
       "url": "https://shopgoodwill.com/item/283728142",
@@ -1776,22 +1648,6 @@
       "rec": "Need measurements",
       "score": 5.29,
       "why": "maker match: sandro | shirt/knit size in target range (15 neck) | men's check: men's term in title/category/description | men's check: ShopGoodwill men's category confirmed",
-      "flags": "condition issue mentioned",
-      "new": false
-    },
-    {
-      "id": 286000839,
-      "title": "Magaschoni Home 100% Cashmere Throw Blanket Flannel Heather Gray Fringe 50x60",
-      "url": "https://shopgoodwill.com/item/286000839",
-      "image": "https://shopgoodwillimages.azureedge.net/production/87/Items/2026-12-01/f08874ab-dc45-4c25-a4cd-43be0228cb2fncle_12011.jpg",
-      "price": 61.0,
-      "bids": 0,
-      "end_time": "2026-12-06T18:41:00",
-      "category": "blankets",
-      "size": "not verified",
-      "rec": "Need measurements",
-      "score": 5.29,
-      "why": "fabric match: cashmere, flannel | blanket sizing is not body-fit dependent | men's check: blanket/throw is not gendered apparel",
       "flags": "condition issue mentioned",
       "new": false
     },
@@ -1857,7 +1713,7 @@
       "score": 5.14,
       "why": "maker match: canali | fabric match: made in italy | men's check: men's term in title/category/description | men's check: ShopGoodwill men's category confirmed",
       "flags": "condition issue mentioned",
-      "new": true
+      "new": false
     },
     {
       "id": 286317089,
@@ -1921,14 +1777,14 @@
       "score": 5.14,
       "why": "maker match: mackintosh | fabric match: wool | men's check: men's term in title/category/description | men's check: ShopGoodwill men's category confirmed",
       "flags": "condition issue mentioned | size not confirmed in detail text",
-      "new": true
+      "new": false
     },
     {
       "id": 285962490,
       "title": "Burberry STALSCHK Alpaca Silk Blend Plaid Scarf Black Grey Ivory New Tags",
       "url": "https://shopgoodwill.com/item/285962490",
       "image": "https://shopgoodwillimages.azureedge.net/production/130/Item/2026-11-30/52a6f90c-62d7-447b-8cf4-9335280f8d23bert_11301.jpg",
-      "price": 170.99,
+      "price": 202.0,
       "bids": 0,
       "end_time": "2026-12-08T18:39:00",
       "category": "tailoring_outerwear",
@@ -1937,6 +1793,22 @@
       "score": 5.14,
       "why": "fabric match: alpaca, made in england, silk | men's check: men's term in title/category/description | men's check: ShopGoodwill men's category confirmed",
       "flags": "size not confirmed in detail text",
+      "new": false
+    },
+    {
+      "id": 286658784,
+      "title": "Vintage Alpasur Alpaca Hooded Sweater Fringe Hem Andean Boho Sz S",
+      "url": "https://shopgoodwill.com/item/286658784",
+      "image": "https://shopgoodwillimages.azureedge.net/production/87/Items/2026-12-07/8db35483-d738-4745-8943-d2b6edc349f9ncle_12071.jpg",
+      "price": 9.99,
+      "bids": 0,
+      "end_time": "2026-12-12T20:52:00",
+      "category": "tailoring_outerwear",
+      "size": "Size Small",
+      "rec": "Need measurements",
+      "score": 5.14,
+      "why": "fabric match: alpaca | tailoring size in target range (34S/34R/34/32R/32 / IT42/44) | men's check: men's term in title/category/description | men's check: ShopGoodwill men's category confirmed",
+      "flags": "condition issue mentioned",
       "new": true
     },
     {
@@ -1953,7 +1825,7 @@
       "score": 5.14,
       "why": "fabric match: cashmere | tailoring size in target range (34S/34R/34/32R/32 / IT42/44) | men's check: men's term in title/category/description | men's check: ShopGoodwill men's category confirmed",
       "flags": "",
-      "new": true
+      "new": false
     },
     {
       "id": 286287306,
@@ -1969,7 +1841,7 @@
       "score": 5.14,
       "why": "fabric match: cashmere | tailoring size in target range (34S/34R/34/32R/32 / IT42/44) | men's check: men's term in title/category/description | men's check: ShopGoodwill men's category confirmed",
       "flags": "condition issue mentioned",
-      "new": true
+      "new": false
     },
     {
       "id": 286561980,
@@ -1985,22 +1857,70 @@
       "score": 5.14,
       "why": "fabric match: houndstooth | tailoring size in target range (34S/34R/34/32R/32 / IT42/44) | men's check: men's term in title/category/description | men's check: ShopGoodwill men's category confirmed",
       "flags": "condition issue mentioned",
+      "new": false
+    },
+    {
+      "id": 286401759,
+      "title": "Filson Mackinaw Wool Vest | Men's Gray Wool V-Neck Vest Sized (42) Medium |",
+      "url": "https://shopgoodwill.com/item/286401759",
+      "image": "https://shopgoodwillimages.azureedge.net/production/192/Items/2026-11-18/ee963358-c822-41d5-a799-00646fb3fa16binI_11181.png",
+      "price": 76.0,
+      "bids": 0,
+      "end_time": "2026-12-07T20:37:00",
+      "category": "workwear",
+      "size": "not verified",
+      "rec": "Need measurements",
+      "score": 5.14,
+      "why": "maker match: filson | fabric match: wool | tailoring size in target range (34S/34R/34/32R/32 / IT42/44) | men's check: men's term in title/category/description | men's check: ShopGoodwill men's category confirmed",
+      "flags": "size not confirmed in detail text | fabric/material not confirmed",
+      "new": false
+    },
+    {
+      "id": 286576897,
+      "title": "Vintage Pendleton Woolen Mills Red Navy Plaid Wool Shirt Size 8 USA",
+      "url": "https://shopgoodwill.com/item/286576897",
+      "image": "https://shopgoodwillimages.azureedge.net/production/8/Item/2026-12-06/77e8f73e-d689-4221-bac7-736fe259fa76wtil_12061.jpg",
+      "price": 19.99,
+      "bids": 0,
+      "end_time": "2026-12-10T18:51:00",
+      "category": "workwear",
+      "size": "8; 8 U",
+      "rec": "Need measurements",
+      "score": 5.14,
+      "why": "maker match: pendleton | fabric match: wool | men's check: men's term in title/category/description | men's check: ShopGoodwill men's category confirmed",
+      "flags": "condition issue mentioned",
       "new": true
     },
     {
-      "id": 286311876,
-      "title": "1994 C.C Filson Gray Mackinaw Wool Vest Mens Size: 38",
-      "url": "https://shopgoodwill.com/item/286311876",
-      "image": "https://shopgoodwillimages.azureedge.net/production/159/Items/2026-12-03/6d63c9a0-a8d7-44d1-a8ad-2fc677780a5eJunC_12033.png",
-      "price": 13.0,
+      "id": 286172829,
+      "title": "SAKS FIFTH AVENUE Men's Cashmere V-Neck Sweater Size S",
+      "url": "https://shopgoodwill.com/item/286172829",
+      "image": "https://shopgoodwillimages.azureedge.net/production/200/Items/2026-12-02/e8492019-7a11-45c3-8d07-59c6331e98bbnd32_12021.png",
+      "price": 29.99,
       "bids": 0,
-      "end_time": "2026-12-08T18:01:00",
-      "category": "workwear",
-      "size": "38",
+      "end_time": "2026-12-09T19:04:00",
+      "category": "knitwear",
+      "size": "Small",
       "rec": "Need measurements",
       "score": 5.14,
-      "why": "maker match: filson | fabric match: wool | men's check: men's term in title/category/description | men's check: ShopGoodwill men's category confirmed",
-      "flags": "condition issue mentioned | fabric/material not confirmed",
+      "why": "fabric match: cashmere | shirt/knit size in target range (15 neck) | men's check: men's term in title/category/description | men's check: ShopGoodwill men's category confirmed",
+      "flags": "fabric/material not confirmed",
+      "new": true
+    },
+    {
+      "id": 286663752,
+      "title": "David Church By Hadley Cashmere Sweater Mens",
+      "url": "https://shopgoodwill.com/item/286663752",
+      "image": "https://shopgoodwillimages.azureedge.net/production/159/Items/2026-11-16/2e5b345d-e394-4468-b803-5cfda63b33a0JunC_11161.png",
+      "price": 5.0,
+      "bids": 0,
+      "end_time": "2026-12-10T20:34:00",
+      "category": "knitwear",
+      "size": "not verified",
+      "rec": "Need measurements",
+      "score": 5.14,
+      "why": "maker match: church | fabric match: cashmere | men's check: men's term in title/category/description | men's check: ShopGoodwill men's category confirmed",
+      "flags": "condition issue mentioned | size not confirmed in detail text | fabric/material not confirmed",
       "new": true
     },
     {
@@ -2036,27 +1956,11 @@
       "new": false
     },
     {
-      "id": 286422455,
-      "title": "Gobi Cashmere Blanket Made in Mongolia Dark Grey 70\" x 73\"",
-      "url": "https://shopgoodwill.com/item/286422455",
-      "image": "https://shopgoodwillimages.azureedge.net/production/18/Items/2026-12-04/b5383f10-85a4-49f0-bf06-94ed880a5a86zare_12041.jpg",
-      "price": 66.0,
-      "bids": 0,
-      "end_time": "2026-12-09T17:39:00",
-      "category": "blankets",
-      "size": "not verified",
-      "rec": "Need measurements",
-      "score": 5.0,
-      "why": "fabric match: cashmere | blanket sizing is not body-fit dependent | men's check: blanket/throw is not gendered apparel",
-      "flags": "",
-      "new": false
-    },
-    {
       "id": 286027143,
       "title": "Tex/Alpa Alpaca Throw Blanket Geometric Striped Fringe Red Brown Peru",
       "url": "https://shopgoodwill.com/item/286027143",
       "image": "https://shopgoodwillimages.azureedge.net/production/145/Items/2026-12-03/f99bc26c-88b7-485f-9be4-80e2c4e62f4btrgi_12031.jpg",
-      "price": 16.49,
+      "price": 18.0,
       "bids": 0,
       "end_time": "2026-12-08T19:45:00",
       "category": "blankets",
@@ -2114,6 +2018,38 @@
       "why": "maker match: gaziano | men's check: men's term in title/category/description | men's check: ShopGoodwill men's category confirmed",
       "flags": "target shoe size not confirmed | size not confirmed in detail text",
       "new": false
+    },
+    {
+      "id": 286422455,
+      "title": "Gobi Cashmere Blanket Made in Mongolia Dark Grey 70\" x 73\"",
+      "url": "https://shopgoodwill.com/item/286422455",
+      "image": "https://shopgoodwillimages.azureedge.net/production/18/Items/2026-12-04/b5383f10-85a4-49f0-bf06-94ed880a5a86zare_12041.jpg",
+      "price": 76.0,
+      "bids": 0,
+      "end_time": "2026-12-09T17:39:00",
+      "category": "blankets",
+      "size": "not verified",
+      "rec": "Need measurements",
+      "score": 4.86,
+      "why": "fabric match: cashmere | blanket sizing is not body-fit dependent | men's check: blanket/throw is not gendered apparel",
+      "flags": "",
+      "new": false
+    },
+    {
+      "id": 286590864,
+      "title": "Size 8 Men's COA Lanvin BLK Casual Shoes",
+      "url": "https://shopgoodwill.com/item/286590864",
+      "image": "https://shopgoodwillimages.azureedge.net/production/43/Items/2026-11-17/fde2554b-3b5e-4338-92a0-1cc8d848fa91siep_11171.jpg",
+      "price": 20.99,
+      "bids": 0,
+      "end_time": "2026-12-13T16:40:28.587",
+      "category": "shoes",
+      "size": "8 G; 8 M",
+      "rec": "Need measurements",
+      "score": 4.71,
+      "why": "keyword match only; detail page has limited supporting evidence | men's check: men's term in title/category/description | men's check: ShopGoodwill men's category confirmed",
+      "flags": "half size off: labeled size \u2248 US 8 (your leather size 7.5)",
+      "new": true
     }
   ]
 }
