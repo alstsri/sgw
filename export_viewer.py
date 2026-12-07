@@ -26,6 +26,7 @@ SHOE_SIZING_NOTES = [
     (re.compile(r"\bweston\b", re.I), "J.M. Weston: own French scale, close to UK"),
     (re.compile(r"\bberluti\b", re.I), "Berluti: EU (40.5) or UK-style (7) numbers"),
     (re.compile(r"\bcorthay\b", re.I), "Corthay: EU or UK-style numbers"),
+    (re.compile(r"\b(?:gucci|prada)\b", re.I), "Italian sizing: men's numbers are UK-style, women's EU"),
     (re.compile(rf"\b(?:{_BRITISH})\b", re.I), "British maker: usually UK sizing"),
 ]
 
