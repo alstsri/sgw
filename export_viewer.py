@@ -19,23 +19,38 @@ ACTIONABLE = {"Buy", "Watch", "Need measurements"}
 # a bare "7" in the title isn't taken at face value. First match wins.
 _BRITISH = (r"church'?s|crockett|edward green|tricker'?s|cheaney|grenson|loake|alfred sargent"
             r"|gaziano|cleverley|foster (?:&\s*)?son|sanders|john lobb|barker|herring")
+# Each entry: (pattern, note, how a US size maps onto the brand's scale).
+# For Adam the note gets his own size spelled out, e.g. "US 7.5 = UK 6.5".
+def _fmt(x: float) -> str:
+    return f"{x:g}"
+
+_UK = lambda t: f"UK {_fmt(t - 1)}"
+_UK_EU = lambda t: f"UK {_fmt(t - 1)} / EU {_fmt(t + 33)}"
+
 SHOE_SIZING_NOTES = [
-    (re.compile(r"\btod'?s\b", re.I), "Tod's: own scale, men's tag runs large (7.5 ≈ US 9)"),
-    (re.compile(r"\bparaboot\b", re.I), "Paraboot: usually UK sizing, some models EU"),
-    (re.compile(r"\bheschung\b", re.I), "Heschung: usually UK sizing"),
-    (re.compile(r"\bweston\b", re.I), "J.M. Weston: own French scale, close to UK"),
-    (re.compile(r"\bberluti\b", re.I), "Berluti: EU (40.5) or UK-style (7) numbers"),
-    (re.compile(r"\bcorthay\b", re.I), "Corthay: EU or UK-style numbers"),
-    (re.compile(r"\b(?:gucci|prada)\b", re.I), "Italian sizing: men's numbers are UK-style, women's EU"),
-    (re.compile(rf"\b(?:{_BRITISH})\b", re.I), "British maker: usually UK sizing"),
+    (re.compile(r"\btod'?s\b", re.I), "Tod's: own scale, men's tag runs large",
+     lambda t: f"Tod's {_fmt(t - 1.5)}"),
+    (re.compile(r"\bparaboot\b", re.I), "Paraboot: usually UK sizing, some models EU", _UK_EU),
+    (re.compile(r"\bheschung\b", re.I), "Heschung: usually UK sizing", _UK),
+    (re.compile(r"\bweston\b", re.I), "J.M. Weston: own French scale, close to UK",
+     lambda t: f"≈ Weston {_fmt(t - 1)}"),
+    (re.compile(r"\bberluti\b", re.I), "Berluti: EU or UK-style numbers", _UK_EU),
+    (re.compile(r"\bcorthay\b", re.I), "Corthay: EU or UK-style numbers", _UK_EU),
+    (re.compile(r"\b(?:gucci|prada)\b", re.I), "Italian sizing: men's UK-style, women's EU", _UK_EU),
+    (re.compile(rf"\b(?:{_BRITISH})\b", re.I), "British maker: usually UK sizing", _UK),
 ]
 
 
-def shoe_sizing_note(category: str, title: str) -> str:
+def shoe_sizing_note(category: str, title: str, person: str = "") -> str:
     if (category or "").lower() != "shoes":
         return ""
-    for rx, note in SHOE_SIZING_NOTES:
+    for rx, note, scale in SHOE_SIZING_NOTES:
         if rx.search(title or ""):
+            if person == "adam":
+                import hunt  # Adam's leather/sneaker targets live there
+                t = hunt._shoe_target(title)
+                eq = scale(t)
+                note += f" · US {_fmt(t)} {eq if eq.startswith('≈') else '= ' + eq}"
             return note
     return ""
 
@@ -87,7 +102,7 @@ def export(person: str, run_dir: str) -> None:
             "score": c.get("total_score", 0),
             "why": c.get("match_reasons", ""),
             "flags": c.get("red_flags", ""),
-            "size_note": shoe_sizing_note(c.get("category", ""), c.get("title", "")),
+            "size_note": shoe_sizing_note(c.get("category", ""), c.get("title", ""), person),
             "new": bool(prior_ids) and c.get("item_id") not in prior_ids,
         })
 

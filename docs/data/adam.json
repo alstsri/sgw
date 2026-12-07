@@ -715,7 +715,7 @@
       "why": "maker match: paraboot | fabric match: calfskin | men's check: men's term in title/category/description | men's check: ShopGoodwill men's category confirmed",
       "flags": "half size off: US 7 (your leather size 7.5) | condition issue mentioned",
       "new": false,
-      "size_note": "Paraboot: usually UK sizing, some models EU"
+      "size_note": "Paraboot: usually UK sizing, some models EU \u00b7 US 7.5 = UK 6.5 / EU 40.5"
     },
     {
       "id": 286523636,
@@ -1140,7 +1140,7 @@
       "why": "maker match: heschung | men's check: men's term in title/category/description | men's check: ShopGoodwill men's category confirmed",
       "flags": "half size off: US 8 (your leather size 7.5)",
       "new": false,
-      "size_note": "Heschung: usually UK sizing"
+      "size_note": "Heschung: usually UK sizing \u00b7 US 7.5 = UK 6.5"
     },
     {
       "id": 286145871,
@@ -2143,7 +2143,7 @@
       "why": "maker match: gaziano | men's check: men's term in title/category/description | men's check: ShopGoodwill men's category confirmed",
       "flags": "target shoe size not confirmed | size not confirmed in detail text",
       "new": false,
-      "size_note": "British maker: usually UK sizing"
+      "size_note": "British maker: usually UK sizing \u00b7 US 7.5 = UK 6.5"
     },
     {
       "id": 286422455,
