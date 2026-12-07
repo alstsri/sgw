@@ -82,6 +82,7 @@ function card(item) {
         </span>
       </div>
       ${size ? `<div class="size" data-fit="${item.size}">${size}</div>` : ""}
+      ${item.size_note ? `<div class="size-note">${item.size_note}</div>` : ""}
     </div>`;
   return a;
 }

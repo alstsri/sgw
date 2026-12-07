@@ -6,6 +6,7 @@ Usage:
   python3 export_viewer.py marissa runs/marissa_2026-06-29b
 """
 import json
+import re
 import sys
 from pathlib import Path
 
@@ -13,6 +14,29 @@ ROOT = Path(__file__).resolve().parent
 DATA_DIR = ROOT / "docs" / "data"
 
 ACTIONABLE = {"Buy", "Watch", "Need measurements"}
+
+# Shoe brands that don't traditionally label in US sizes. Shown on the card so
+# a bare "7" in the title isn't taken at face value. First match wins.
+_BRITISH = (r"church'?s|crockett|edward green|tricker'?s|cheaney|grenson|loake|alfred sargent"
+            r"|gaziano|cleverley|foster (?:&\s*)?son|sanders|john lobb|barker|herring")
+SHOE_SIZING_NOTES = [
+    (re.compile(r"\btod'?s\b", re.I), "Tod's: own scale, men's tag runs large (7.5 ≈ US 9)"),
+    (re.compile(r"\bparaboot\b", re.I), "Paraboot: usually UK sizing, some models EU"),
+    (re.compile(r"\bheschung\b", re.I), "Heschung: usually UK sizing"),
+    (re.compile(r"\bweston\b", re.I), "J.M. Weston: own French scale, close to UK"),
+    (re.compile(r"\bberluti\b", re.I), "Berluti: EU (40.5) or UK-style (7) numbers"),
+    (re.compile(r"\bcorthay\b", re.I), "Corthay: EU or UK-style numbers"),
+    (re.compile(rf"\b(?:{_BRITISH})\b", re.I), "British maker: usually UK sizing"),
+]
+
+
+def shoe_sizing_note(category: str, title: str) -> str:
+    if (category or "").lower() != "shoes":
+        return ""
+    for rx, note in SHOE_SIZING_NOTES:
+        if rx.search(title or ""):
+            return note
+    return ""
 
 
 def export(person: str, run_dir: str) -> None:
@@ -62,6 +86,7 @@ def export(person: str, run_dir: str) -> None:
             "score": c.get("total_score", 0),
             "why": c.get("match_reasons", ""),
             "flags": c.get("red_flags", ""),
+            "size_note": shoe_sizing_note(c.get("category", ""), c.get("title", "")),
             "new": bool(prior_ids) and c.get("item_id") not in prior_ids,
         })
 

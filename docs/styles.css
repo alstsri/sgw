@@ -84,6 +84,7 @@ main {
 }
 .heart.active { color: #e0526a; }
 .size { font-size: 11px; color: var(--accent); font-weight: 600; }
+.size-note { font-size: 11px; color: var(--muted); margin-top: 2px; }
 .size[data-fit="accept"] { color: var(--buy); }
 .size[data-fit="maybe"] { color: var(--watch); }
 .size[data-fit="unknown"] { color: var(--muted); }

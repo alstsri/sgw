@@ -17,7 +17,8 @@
       "score": 7.29,
       "why": "maker match: johnstons, johnstons of elgin | fabric match: cashmere, made in scotland, wool | blanket sizing is not body-fit dependent | men's check: blanket/throw is not gendered apparel",
       "flags": "",
-      "new": false
+      "new": false,
+      "size_note": ""
     },
     {
       "id": 286241780,
@@ -33,7 +34,8 @@
       "score": 7.14,
       "why": "maker match: allen edmonds | fabric match: calfskin, goodyear, made in usa | men's check: men's term in title/category/description | men's check: ShopGoodwill men's category confirmed",
       "flags": "half size off: US 7 (your leather size 7.5)",
-      "new": false
+      "new": false,
+      "size_note": ""
     },
     {
       "id": 285870446,
@@ -49,7 +51,8 @@
       "score": 7.0,
       "why": "maker match: ermenegildo, zegna | fabric match: cashmere, made in italy, tweed | men's check: men's term in title/category/description | men's check: ShopGoodwill men's category confirmed",
       "flags": "low-upside brand: express | size not confirmed in detail text",
-      "new": false
+      "new": false,
+      "size_note": ""
     },
     {
       "id": 286313174,
@@ -65,7 +68,8 @@
       "score": 6.71,
       "why": "maker match: ralph lauren | fabric match: linen, wool | tailoring size in target range (34S/34R/34/32R/32 / IT42/44) | men's check: men's term in title/category/description | men's check: ShopGoodwill men's category confirmed",
       "flags": "",
-      "new": false
+      "new": false,
+      "size_note": ""
     },
     {
       "id": 286558181,
@@ -81,7 +85,8 @@
       "score": 6.43,
       "why": "maker match: ermenegildo, zegna | fabric match: made in italy, silk | men's check: men's term in title/category/description | men's check: ShopGoodwill men's category confirmed",
       "flags": "size not confirmed in detail text",
-      "new": false
+      "new": false,
+      "size_note": ""
     },
     {
       "id": 286623881,
@@ -97,7 +102,8 @@
       "score": 6.43,
       "why": "maker match: ermenegildo, zegna | fabric match: made in italy, silk | men's check: men's term in title/category/description | men's check: ShopGoodwill men's category confirmed",
       "flags": "size not confirmed in detail text",
-      "new": true
+      "new": true,
+      "size_note": ""
     },
     {
       "id": 286411741,
@@ -113,7 +119,8 @@
       "score": 6.43,
       "why": "maker match: hermes | fabric match: made in france, silk | tailoring size in target range (34S/34R/34/32R/32 / IT42/44) | men's check: men's term in title/category/description | men's check: ShopGoodwill men's category confirmed",
       "flags": "",
-      "new": false
+      "new": false,
+      "size_note": ""
     },
     {
       "id": 286160506,
@@ -129,7 +136,8 @@
       "score": 6.43,
       "why": "maker match: pendleton | fabric match: flannel, wool | tailoring size in target range (34S/34R/34/32R/32 / IT42/44) | men's check: men's term in title/category/description | men's check: ShopGoodwill men's category confirmed",
       "flags": "condition issue mentioned",
-      "new": false
+      "new": false,
+      "size_note": ""
     },
     {
       "id": 286317248,
@@ -145,7 +153,8 @@
       "score": 6.43,
       "why": "maker match: pendleton | fabric match: houndstooth, wool | tailoring size in target range (34S/34R/34/32R/32 / IT42/44) | men's check: men's term in title/category/description | men's check: ShopGoodwill men's category confirmed",
       "flags": "",
-      "new": true
+      "new": true,
+      "size_note": ""
     },
     {
       "id": 286320744,
@@ -161,7 +170,8 @@
       "score": 6.43,
       "why": "fabric match: donegal, mohair, wool | blanket sizing is not body-fit dependent | men's check: blanket/throw is not gendered apparel",
       "flags": "",
-      "new": false
+      "new": false,
+      "size_note": ""
     },
     {
       "id": 286157677,
@@ -177,7 +187,8 @@
       "score": 6.14,
       "why": "maker match: santoni | fabric match: made in italy | shoe size in target: US 7.5 (your leather size 7.5) | men's check: men's term in title/category/description | men's check: ShopGoodwill men's category confirmed",
       "flags": "",
-      "new": false
+      "new": false,
+      "size_note": ""
     },
     {
       "id": 286424333,
@@ -193,7 +204,8 @@
       "score": 6.14,
       "why": "maker match: magnanni | fabric match: calfskin | shoe size in target: US 7.5 (your leather size 7.5) | men's check: men's term in title/category/description | men's check: ShopGoodwill men's category confirmed",
       "flags": "",
-      "new": false
+      "new": false,
+      "size_note": ""
     },
     {
       "id": 286252245,
@@ -209,7 +221,8 @@
       "score": 6.14,
       "why": "maker match: cantarelli | fabric match: made in italy | tailoring size in target range (34S/34R/34/32R/32 / IT42/44) | men's check: men's term in title/category/description | men's check: ShopGoodwill men's category confirmed",
       "flags": "",
-      "new": false
+      "new": false,
+      "size_note": ""
     },
     {
       "id": 286107747,
@@ -225,7 +238,8 @@
       "score": 6.14,
       "why": "maker match: filson | fabric match: wool | tailoring size in target range (34S/34R/34/32R/32 / IT42/44) | men's check: men's term in title/category/description | men's check: ShopGoodwill men's category confirmed",
       "flags": "",
-      "new": false
+      "new": false,
+      "size_note": ""
     },
     {
       "id": 286459791,
@@ -241,7 +255,8 @@
       "score": 6.14,
       "why": "maker match: pendleton | fabric match: wool | tailoring size in target range (34S/34R/34/32R/32 / IT42/44) | men's check: men's term in title/category/description | men's check: ShopGoodwill men's category confirmed",
       "flags": "",
-      "new": false
+      "new": false,
+      "size_note": ""
     },
     {
       "id": 286502435,
@@ -257,7 +272,8 @@
       "score": 6.14,
       "why": "maker match: pendleton | fabric match: wool | tailoring size in target range (34S/34R/34/32R/32 / IT42/44) | men's check: men's term in title/category/description | men's check: ShopGoodwill men's category confirmed",
       "flags": "",
-      "new": true
+      "new": true,
+      "size_note": ""
     },
     {
       "id": 286071249,
@@ -273,7 +289,8 @@
       "score": 6.14,
       "why": "maker match: sandro | fabric match: wool | shirt/knit size in target range (15 neck) | men's check: men's term in title/category/description | men's check: ShopGoodwill men's category confirmed",
       "flags": "",
-      "new": false
+      "new": false,
+      "size_note": ""
     },
     {
       "id": 286172680,
@@ -289,7 +306,8 @@
       "score": 6.14,
       "why": "maker match: luca faloni | fabric match: linen | shirt/knit size in target range (15 neck) | men's check: men's term in title/category/description | men's check: ShopGoodwill men's category confirmed",
       "flags": "fabric/material not confirmed",
-      "new": false
+      "new": false,
+      "size_note": ""
     },
     {
       "id": 286172584,
@@ -305,7 +323,8 @@
       "score": 6.14,
       "why": "maker match: luca faloni | fabric match: linen | shirt/knit size in target range (15 neck) | men's check: men's term in title/category/description | men's check: ShopGoodwill men's category confirmed",
       "flags": "fabric/material not confirmed",
-      "new": false
+      "new": false,
+      "size_note": ""
     },
     {
       "id": 286056028,
@@ -321,7 +340,8 @@
       "score": 6.0,
       "why": "maker match: canali | fabric match: made in italy, silk | men's check: men's term in title/category/description | men's check: ShopGoodwill men's category confirmed",
       "flags": "size not confirmed in detail text",
-      "new": false
+      "new": false,
+      "size_note": ""
     },
     {
       "id": 286001858,
@@ -337,7 +357,8 @@
       "score": 6.0,
       "why": "maker match: corneliani | fabric match: made in italy, wool | men's check: men's term in title/category/description | men's check: ShopGoodwill men's category confirmed",
       "flags": "size not confirmed in detail text",
-      "new": false
+      "new": false,
+      "size_note": ""
     },
     {
       "id": 286663127,
@@ -353,7 +374,8 @@
       "score": 6.0,
       "why": "maker match: zegna | fabric match: cashmere, silk | men's check: men's term in title/category/description | men's check: ShopGoodwill men's category confirmed",
       "flags": "size not confirmed in detail text",
-      "new": true
+      "new": true,
+      "size_note": ""
     },
     {
       "id": 286508131,
@@ -369,7 +391,8 @@
       "score": 6.0,
       "why": "maker match: loro piana | fabric match: cashmere, linen, silk | men's check: men's term in title/category/description | men's check: ShopGoodwill men's category confirmed",
       "flags": "condition issue mentioned",
-      "new": false
+      "new": false,
+      "size_note": ""
     },
     {
       "id": 285919251,
@@ -385,7 +408,8 @@
       "score": 6.0,
       "why": "fabric match: alpaca, wool | tailoring size in target range (34S/34R/34/32R/32 / IT42/44) | men's check: men's term in title/category/description | men's check: ShopGoodwill men's category confirmed",
       "flags": "",
-      "new": false
+      "new": false,
+      "size_note": ""
     },
     {
       "id": 286273797,
@@ -401,7 +425,8 @@
       "score": 6.0,
       "why": "fabric match: alpaca, wool | tailoring size in target range (34S/34R/34/32R/32 / IT42/44) | men's check: men's term in title/category/description | men's check: ShopGoodwill men's category confirmed",
       "flags": "",
-      "new": false
+      "new": false,
+      "size_note": ""
     },
     {
       "id": 286525420,
@@ -417,7 +442,8 @@
       "score": 6.0,
       "why": "maker match: pendleton | fabric match: flannel, wool | men's check: men's term in title/category/description | men's check: ShopGoodwill men's category confirmed",
       "flags": "",
-      "new": false
+      "new": false,
+      "size_note": ""
     },
     {
       "id": 286170415,
@@ -433,7 +459,8 @@
       "score": 6.0,
       "why": "maker match: pendleton | fabric match: flannel, wool | men's check: men's term in title/category/description | men's check: ShopGoodwill men's category confirmed",
       "flags": "",
-      "new": false
+      "new": false,
+      "size_note": ""
     },
     {
       "id": 286628877,
@@ -449,7 +476,8 @@
       "score": 6.0,
       "why": "maker match: pendleton | fabric match: flannel, wool | men's check: men's term in title/category/description | men's check: ShopGoodwill men's category confirmed",
       "flags": "size not confirmed in detail text",
-      "new": true
+      "new": true,
+      "size_note": ""
     },
     {
       "id": 286184777,
@@ -465,7 +493,8 @@
       "score": 6.0,
       "why": "fabric match: cashmere, wool | shirt/knit size in target range (15 neck) | men's check: men's term in title/category/description | men's check: ShopGoodwill men's category confirmed",
       "flags": "",
-      "new": false
+      "new": false,
+      "size_note": ""
     },
     {
       "id": 285898164,
@@ -481,7 +510,8 @@
       "score": 6.0,
       "why": "maker match: helmut lang | fabric match: silk, wool | men's check: men's term in title/category/description | men's check: ShopGoodwill men's category confirmed",
       "flags": "",
-      "new": false
+      "new": false,
+      "size_note": ""
     },
     {
       "id": 286109371,
@@ -497,7 +527,8 @@
       "score": 5.86,
       "why": "maker match: ermenegildo, zegna | fabric match: houndstooth | men's check: men's term in title/category/description | men's check: ShopGoodwill men's category confirmed",
       "flags": "size not confirmed in detail text",
-      "new": false
+      "new": false,
+      "size_note": ""
     },
     {
       "id": 286534028,
@@ -513,7 +544,8 @@
       "score": 5.86,
       "why": "maker match: ermenegildo, zegna | fabric match: silk | men's check: men's term in title/category/description | men's check: ShopGoodwill men's category confirmed",
       "flags": "size not confirmed in detail text",
-      "new": false
+      "new": false,
+      "size_note": ""
     },
     {
       "id": 286614722,
@@ -529,7 +561,8 @@
       "score": 5.86,
       "why": "maker match: ermenegildo, zegna | fabric match: silk | men's check: men's term in title/category/description | men's check: ShopGoodwill men's category confirmed",
       "flags": "size not confirmed in detail text",
-      "new": true
+      "new": true,
+      "size_note": ""
     },
     {
       "id": 286373417,
@@ -545,7 +578,8 @@
       "score": 5.86,
       "why": "maker match: ermenegildo, zegna | fabric match: silk | men's check: men's term in title/category/description | men's check: ShopGoodwill men's category confirmed",
       "flags": "size not confirmed in detail text",
-      "new": false
+      "new": false,
+      "size_note": ""
     },
     {
       "id": 286472251,
@@ -561,7 +595,8 @@
       "score": 5.86,
       "why": "maker match: ermenegildo, zegna | fabric match: silk | men's check: men's term in title/category/description | men's check: ShopGoodwill men's category confirmed",
       "flags": "size not confirmed in detail text",
-      "new": false
+      "new": false,
+      "size_note": ""
     },
     {
       "id": 286499990,
@@ -577,7 +612,8 @@
       "score": 5.86,
       "why": "maker match: ermenegildo, zegna | fabric match: silk | men's check: men's term in title/category/description | men's check: ShopGoodwill men's category confirmed",
       "flags": "size not confirmed in detail text",
-      "new": false
+      "new": false,
+      "size_note": ""
     },
     {
       "id": 286476462,
@@ -593,7 +629,8 @@
       "score": 5.86,
       "why": "maker match: ermenegildo, zegna | fabric match: silk | men's check: men's term in title/category/description | men's check: ShopGoodwill men's category confirmed",
       "flags": "size not confirmed in detail text",
-      "new": false
+      "new": false,
+      "size_note": ""
     },
     {
       "id": 286453626,
@@ -609,7 +646,8 @@
       "score": 5.86,
       "why": "maker match: ermenegildo, zegna | fabric match: silk | men's check: men's term in title/category/description | men's check: ShopGoodwill men's category confirmed",
       "flags": "size not confirmed in detail text",
-      "new": false
+      "new": false,
+      "size_note": ""
     },
     {
       "id": 286542440,
@@ -625,7 +663,8 @@
       "score": 5.86,
       "why": "fabric match: cashmere, made in italy, wool | men's check: men's term in title/category/description | men's check: ShopGoodwill men's category confirmed",
       "flags": "size not confirmed in detail text",
-      "new": false
+      "new": false,
+      "size_note": ""
     },
     {
       "id": 286319838,
@@ -641,7 +680,8 @@
       "score": 5.86,
       "why": "maker match: ballantyne | fabric match: cashmere | shirt/knit size in target range (15 neck) | men's check: men's term in title/category/description | men's check: ShopGoodwill men's category confirmed",
       "flags": "",
-      "new": false
+      "new": false,
+      "size_note": ""
     },
     {
       "id": 286259330,
@@ -657,7 +697,8 @@
       "score": 5.86,
       "why": "fabric match: alpaca, wool | blanket sizing is not body-fit dependent | men's check: blanket/throw is not gendered apparel",
       "flags": "",
-      "new": false
+      "new": false,
+      "size_note": ""
     },
     {
       "id": 286140333,
@@ -673,7 +714,8 @@
       "score": 5.71,
       "why": "maker match: paraboot | fabric match: calfskin | men's check: men's term in title/category/description | men's check: ShopGoodwill men's category confirmed",
       "flags": "half size off: US 7 (your leather size 7.5) | condition issue mentioned",
-      "new": false
+      "new": false,
+      "size_note": "Paraboot: usually UK sizing, some models EU"
     },
     {
       "id": 286523636,
@@ -689,7 +731,8 @@
       "score": 5.71,
       "why": "fabric match: made in italy, silk | tailoring size in target range (34S/34R/34/32R/32 / IT42/44) | men's check: men's term in title/category/description | men's check: ShopGoodwill men's category confirmed",
       "flags": "condition issue mentioned",
-      "new": false
+      "new": false,
+      "size_note": ""
     },
     {
       "id": 286536336,
@@ -705,7 +748,8 @@
       "score": 5.71,
       "why": "maker match: hermes | fabric match: made in france, silk | men's check: men's term in title/category/description | men's check: ShopGoodwill men's category confirmed",
       "flags": "condition issue mentioned | size not confirmed in detail text",
-      "new": false
+      "new": false,
+      "size_note": ""
     },
     {
       "id": 286308369,
@@ -721,7 +765,8 @@
       "score": 5.71,
       "why": "maker match: pringle | fabric match: made in scotland, wool | men's check: men's term in title/category/description | men's check: ShopGoodwill men's category confirmed",
       "flags": "",
-      "new": false
+      "new": false,
+      "size_note": ""
     },
     {
       "id": 285568697,
@@ -737,7 +782,8 @@
       "score": 5.57,
       "why": "maker match: red wing | shoe size in target: labeled size \u2248 US 7.5 (your leather size 7.5) | men's check: men's term in title/category/description | men's check: ShopGoodwill men's category confirmed",
       "flags": "",
-      "new": false
+      "new": false,
+      "size_note": ""
     },
     {
       "id": 286436321,
@@ -753,7 +799,8 @@
       "score": 5.57,
       "why": "maker match: red wing | shoe size in target: labeled size \u2248 US 7.5 (your leather size 7.5) | men's check: men's term in title/category/description | men's check: ShopGoodwill men's category confirmed",
       "flags": "",
-      "new": false
+      "new": false,
+      "size_note": ""
     },
     {
       "id": 286434696,
@@ -769,7 +816,8 @@
       "score": 5.57,
       "why": "maker match: red wing | shoe size in target: labeled size \u2248 US 7.5 (your leather size 7.5) | men's check: men's term in title/category/description | men's check: ShopGoodwill men's category confirmed",
       "flags": "",
-      "new": false
+      "new": false,
+      "size_note": ""
     },
     {
       "id": 286435191,
@@ -785,7 +833,8 @@
       "score": 5.57,
       "why": "maker match: red wing | shoe size in target: labeled size \u2248 US 7.5 (your leather size 7.5) | men's check: men's term in title/category/description | men's check: ShopGoodwill men's category confirmed",
       "flags": "",
-      "new": false
+      "new": false,
+      "size_note": ""
     },
     {
       "id": 286434927,
@@ -801,7 +850,8 @@
       "score": 5.57,
       "why": "maker match: red wing | shoe size in target: labeled size \u2248 US 7.5 (your leather size 7.5) | men's check: men's term in title/category/description | men's check: ShopGoodwill men's category confirmed",
       "flags": "",
-      "new": false
+      "new": false,
+      "size_note": ""
     },
     {
       "id": 286200907,
@@ -817,7 +867,8 @@
       "score": 5.57,
       "why": "maker match: ferragamo | shoe size in target: labeled size \u2248 US 7.5 (your leather size 7.5) | men's check: men's term in title/category/description | men's check: ShopGoodwill men's category confirmed",
       "flags": "",
-      "new": false
+      "new": false,
+      "size_note": ""
     },
     {
       "id": 286482524,
@@ -833,7 +884,8 @@
       "score": 5.57,
       "why": "maker match: ermenegildo, zegna | fabric match: cashmere | men's check: men's term in title/category/description | men's check: ShopGoodwill men's category confirmed",
       "flags": "size not confirmed in detail text",
-      "new": false
+      "new": false,
+      "size_note": ""
     },
     {
       "id": 286430594,
@@ -849,7 +901,8 @@
       "score": 5.57,
       "why": "maker match: ralph lauren | tailoring size in target range (34S/34R/34/32R/32 / IT42/44) | men's check: men's term in title/category/description | men's check: ShopGoodwill men's category confirmed",
       "flags": "low-upside brand: true religion",
-      "new": false
+      "new": false,
+      "size_note": ""
     },
     {
       "id": 286317334,
@@ -865,7 +918,8 @@
       "score": 5.57,
       "why": "fabric match: cashmere, made in england, wool | men's check: men's term in title/category/description | men's check: ShopGoodwill men's category confirmed",
       "flags": "size not confirmed in detail text",
-      "new": false
+      "new": false,
+      "size_note": ""
     },
     {
       "id": 286317028,
@@ -881,7 +935,8 @@
       "score": 5.57,
       "why": "fabric match: cashmere, silk, wool | men's check: men's term in title/category/description | men's check: ShopGoodwill men's category confirmed",
       "flags": "size not confirmed in detail text",
-      "new": false
+      "new": false,
+      "size_note": ""
     },
     {
       "id": 286235998,
@@ -897,7 +952,8 @@
       "score": 5.57,
       "why": "maker match: pendleton | tailoring size in target range (34S/34R/34/32R/32 / IT42/44) | men's check: men's term in title/category/description | men's check: ShopGoodwill men's category confirmed",
       "flags": "",
-      "new": false
+      "new": false,
+      "size_note": ""
     },
     {
       "id": 283737634,
@@ -913,7 +969,8 @@
       "score": 5.57,
       "why": "fabric match: cashmere, merino, wool | men's check: men's term in title/category/description | men's check: ShopGoodwill men's category confirmed",
       "flags": "condition issue mentioned | size not confirmed in detail text",
-      "new": false
+      "new": false,
+      "size_note": ""
     },
     {
       "id": 286546501,
@@ -929,7 +986,8 @@
       "score": 5.57,
       "why": "maker match: ralph lauren | shirt/knit size in target range (15 neck) | men's check: men's term in title/category/description | men's check: ShopGoodwill men's category confirmed",
       "flags": "",
-      "new": false
+      "new": false,
+      "size_note": ""
     },
     {
       "id": 285936213,
@@ -945,7 +1003,8 @@
       "score": 5.57,
       "why": "maker match: ralph lauren | waist in target range (28\") | men's check: men's term in title/category/description | men's check: ShopGoodwill men's category confirmed",
       "flags": "",
-      "new": false
+      "new": false,
+      "size_note": ""
     },
     {
       "id": 285889533,
@@ -961,7 +1020,8 @@
       "score": 5.43,
       "why": "maker match: allen edmonds | men's check: men's term in title/category/description | men's check: ShopGoodwill men's category confirmed",
       "flags": "half size off: US 8 (your leather size 7.5)",
-      "new": false
+      "new": false,
+      "size_note": ""
     },
     {
       "id": 286398991,
@@ -977,7 +1037,8 @@
       "score": 5.43,
       "why": "maker match: allen edmonds | men's check: men's term in title/category/description | men's check: ShopGoodwill men's category confirmed",
       "flags": "half size off: labeled size \u2248 US 8 (your leather size 7.5)",
-      "new": false
+      "new": false,
+      "size_note": ""
     },
     {
       "id": 286525732,
@@ -993,7 +1054,8 @@
       "score": 5.43,
       "why": "maker match: allen edmonds | men's check: men's term in title/category/description | men's check: ShopGoodwill men's category confirmed",
       "flags": "half size off: labeled size \u2248 US 8.5 (your sneaker size 8)",
-      "new": false
+      "new": false,
+      "size_note": ""
     },
     {
       "id": 286145002,
@@ -1009,7 +1071,8 @@
       "score": 5.43,
       "why": "maker match: red wing | men's check: men's term in title/category/description | men's check: ShopGoodwill men's category confirmed",
       "flags": "half size off: US 8 (your leather size 7.5)",
-      "new": false
+      "new": false,
+      "size_note": ""
     },
     {
       "id": 286585709,
@@ -1025,7 +1088,8 @@
       "score": 5.43,
       "why": "maker match: white's | men's check: men's term in title/category/description | men's check: ShopGoodwill men's category confirmed",
       "flags": "half size off: US 8 (your leather size 7.5)",
-      "new": true
+      "new": true,
+      "size_note": ""
     },
     {
       "id": 286499876,
@@ -1041,7 +1105,8 @@
       "score": 5.43,
       "why": "maker match: bally | men's check: men's term in title/category/description | men's check: ShopGoodwill men's category confirmed",
       "flags": "half size off: US 8 (your leather size 7.5)",
-      "new": false
+      "new": false,
+      "size_note": ""
     },
     {
       "id": 286634122,
@@ -1057,7 +1122,8 @@
       "score": 5.43,
       "why": "maker match: bally | men's check: men's term in title/category/description | men's check: ShopGoodwill men's category confirmed",
       "flags": "half size off: US 8 (your leather size 7.5)",
-      "new": true
+      "new": true,
+      "size_note": ""
     },
     {
       "id": 286183225,
@@ -1073,7 +1139,8 @@
       "score": 5.43,
       "why": "maker match: heschung | men's check: men's term in title/category/description | men's check: ShopGoodwill men's category confirmed",
       "flags": "half size off: US 8 (your leather size 7.5)",
-      "new": false
+      "new": false,
+      "size_note": "Heschung: usually UK sizing"
     },
     {
       "id": 286145871,
@@ -1089,7 +1156,8 @@
       "score": 5.43,
       "why": "maker match: bruno magli | fabric match: made in italy | men's check: men's term in title/category/description | men's check: ShopGoodwill men's category confirmed",
       "flags": "target shoe size not confirmed | size not confirmed in detail text",
-      "new": false
+      "new": false,
+      "size_note": ""
     },
     {
       "id": 286345469,
@@ -1105,7 +1173,8 @@
       "score": 5.43,
       "why": "fabric match: made in italy | tailoring size in target range (34S/34R/34/32R/32 / IT42/44) | men's check: men's term in title/category/description | men's check: ShopGoodwill men's category confirmed",
       "flags": "",
-      "new": false
+      "new": false,
+      "size_note": ""
     },
     {
       "id": 285994502,
@@ -1121,7 +1190,8 @@
       "score": 5.43,
       "why": "maker match: officine generale | fabric match: wool | men's check: men's term in title/category/description | men's check: ShopGoodwill men's category confirmed",
       "flags": "size not confirmed in detail text",
-      "new": false
+      "new": false,
+      "size_note": ""
     },
     {
       "id": 286549569,
@@ -1137,7 +1207,8 @@
       "score": 5.43,
       "why": "fabric match: wool | tailoring size in target range (34S/34R/34/32R/32 / IT42/44) | men's check: men's term in title/category/description | men's check: ShopGoodwill men's category confirmed",
       "flags": "",
-      "new": false
+      "new": false,
+      "size_note": ""
     },
     {
       "id": 286196422,
@@ -1153,7 +1224,8 @@
       "score": 5.43,
       "why": "fabric match: cashmere, wool | tailoring size in target range (34S/34R/34/32R/32 / IT42/44) | men's check: men's term in title/category/description | men's check: ShopGoodwill men's category confirmed",
       "flags": "size not confirmed in detail text",
-      "new": false
+      "new": false,
+      "size_note": ""
     },
     {
       "id": 286543264,
@@ -1169,7 +1241,8 @@
       "score": 5.43,
       "why": "maker match: pendleton | fabric match: wool | men's check: men's term in title/category/description | men's check: ShopGoodwill men's category confirmed",
       "flags": "size not confirmed in detail text",
-      "new": false
+      "new": false,
+      "size_note": ""
     },
     {
       "id": 286299696,
@@ -1185,7 +1258,8 @@
       "score": 5.43,
       "why": "maker match: pendleton | fabric match: wool | men's check: men's term in title/category/description | men's check: ShopGoodwill men's category confirmed",
       "flags": "size not confirmed in detail text | fabric/material not confirmed",
-      "new": false
+      "new": false,
+      "size_note": ""
     },
     {
       "id": 286415819,
@@ -1201,7 +1275,8 @@
       "score": 5.43,
       "why": "maker match: pendleton | fabric match: wool | men's check: men's term in title/category/description | men's check: ShopGoodwill men's category confirmed",
       "flags": "fabric/material not confirmed",
-      "new": false
+      "new": false,
+      "size_note": ""
     },
     {
       "id": 286558148,
@@ -1217,7 +1292,8 @@
       "score": 5.43,
       "why": "maker match: pendleton | fabric match: wool | men's check: men's term in title/category/description | men's check: ShopGoodwill men's category confirmed",
       "flags": "size not confirmed in detail text",
-      "new": false
+      "new": false,
+      "size_note": ""
     },
     {
       "id": 286255160,
@@ -1233,7 +1309,8 @@
       "score": 5.43,
       "why": "maker match: pringle | fabric match: cashmere | men's check: men's term in title/category/description | men's check: ShopGoodwill men's category confirmed",
       "flags": "",
-      "new": false
+      "new": false,
+      "size_note": ""
     },
     {
       "id": 286230152,
@@ -1249,7 +1326,8 @@
       "score": 5.43,
       "why": "fabric match: cashmere | shirt/knit size in target range (15 neck) | men's check: men's term in title/category/description | men's check: ShopGoodwill men's category confirmed",
       "flags": "",
-      "new": false
+      "new": false,
+      "size_note": ""
     },
     {
       "id": 286432737,
@@ -1265,7 +1343,8 @@
       "score": 5.43,
       "why": "fabric match: cashmere | shirt/knit size in target range (15 neck) | men's check: men's term in title/category/description | men's check: ShopGoodwill men's category confirmed",
       "flags": "",
-      "new": false
+      "new": false,
+      "size_note": ""
     },
     {
       "id": 286317184,
@@ -1281,7 +1360,8 @@
       "score": 5.43,
       "why": "fabric match: cashmere, made in scotland | shirt/knit size in target range (15 neck) | men's check: men's term in title/category/description | men's check: ShopGoodwill men's category confirmed",
       "flags": "condition issue mentioned",
-      "new": false
+      "new": false,
+      "size_note": ""
     },
     {
       "id": 286373374,
@@ -1297,7 +1377,8 @@
       "score": 5.43,
       "why": "maker match: yohji yamamoto | fabric match: wool | men's check: men's term in title/category/description | men's check: ShopGoodwill men's category confirmed",
       "flags": "size not confirmed in detail text",
-      "new": false
+      "new": false,
+      "size_note": ""
     },
     {
       "id": 286577097,
@@ -1313,7 +1394,8 @@
       "score": 5.43,
       "why": "maker match: yohji yamamoto | fabric match: silk | men's check: men's term in title/category/description | men's check: ShopGoodwill men's category confirmed",
       "flags": "",
-      "new": false
+      "new": false,
+      "size_note": ""
     },
     {
       "id": 286527150,
@@ -1329,7 +1411,8 @@
       "score": 5.29,
       "why": "maker match: ermenegildo, zegna | men's check: men's term in title/category/description | men's check: ShopGoodwill men's category confirmed",
       "flags": "size not confirmed in detail text | fabric/material not confirmed",
-      "new": false
+      "new": false,
+      "size_note": ""
     },
     {
       "id": 286564627,
@@ -1345,7 +1428,8 @@
       "score": 5.29,
       "why": "maker match: ermenegildo, zegna | men's check: men's term in title/category/description | men's check: ShopGoodwill men's category confirmed",
       "flags": "size not confirmed in detail text",
-      "new": false
+      "new": false,
+      "size_note": ""
     },
     {
       "id": 286456880,
@@ -1361,7 +1445,8 @@
       "score": 5.29,
       "why": "maker match: ermenegildo, zegna | men's check: men's term in title/category/description | men's check: ShopGoodwill men's category confirmed",
       "flags": "size not confirmed in detail text | fabric/material not confirmed",
-      "new": false
+      "new": false,
+      "size_note": ""
     },
     {
       "id": 286372961,
@@ -1377,7 +1462,8 @@
       "score": 5.29,
       "why": "fabric match: made in italy, silk | men's check: men's term in title/category/description | men's check: ShopGoodwill men's category confirmed",
       "flags": "size not confirmed in detail text",
-      "new": false
+      "new": false,
+      "size_note": ""
     },
     {
       "id": 286316083,
@@ -1393,7 +1479,8 @@
       "score": 5.29,
       "why": "maker match: ferragamo | tailoring size in target range (34S/34R/34/32R/32 / IT42/44) | men's check: men's term in title/category/description | men's check: ShopGoodwill men's category confirmed",
       "flags": "",
-      "new": false
+      "new": false,
+      "size_note": ""
     },
     {
       "id": 286264479,
@@ -1409,7 +1496,8 @@
       "score": 5.29,
       "why": "fabric match: made in italy, silk | men's check: men's term in title/category/description | men's check: ShopGoodwill men's category confirmed",
       "flags": "low-upside brand: express | size not confirmed in detail text",
-      "new": false
+      "new": false,
+      "size_note": ""
     },
     {
       "id": 286377577,
@@ -1425,7 +1513,8 @@
       "score": 5.29,
       "why": "fabric match: made in italy, silk | men's check: men's term in title/category/description | men's check: ShopGoodwill men's category confirmed",
       "flags": "size not confirmed in detail text",
-      "new": false
+      "new": false,
+      "size_note": ""
     },
     {
       "id": 285806650,
@@ -1441,7 +1530,8 @@
       "score": 5.29,
       "why": "fabric match: made in italy, wool | men's check: men's term in title/category/description | men's check: ShopGoodwill men's category confirmed",
       "flags": "size not confirmed in detail text",
-      "new": false
+      "new": false,
+      "size_note": ""
     },
     {
       "id": 286106852,
@@ -1457,7 +1547,8 @@
       "score": 5.29,
       "why": "maker match: caruso | tailoring size in target range (34S/34R/34/32R/32 / IT42/44) | men's check: men's term in title/category/description | men's check: ShopGoodwill men's category confirmed",
       "flags": "condition issue mentioned",
-      "new": false
+      "new": false,
+      "size_note": ""
     },
     {
       "id": 286574655,
@@ -1473,7 +1564,8 @@
       "score": 5.29,
       "why": "fabric match: tweed, wool | men's check: men's term in title/category/description | men's check: ShopGoodwill men's category confirmed",
       "flags": "size not confirmed in detail text",
-      "new": true
+      "new": true,
+      "size_note": ""
     },
     {
       "id": 286159913,
@@ -1489,7 +1581,8 @@
       "score": 5.29,
       "why": "fabric match: alpaca, wool | men's check: men's term in title/category/description | men's check: ShopGoodwill men's category confirmed",
       "flags": "size not confirmed in detail text",
-      "new": false
+      "new": false,
+      "size_note": ""
     },
     {
       "id": 286661187,
@@ -1505,7 +1598,8 @@
       "score": 5.29,
       "why": "fabric match: alpaca, wool | men's check: men's term in title/category/description | men's check: ShopGoodwill men's category confirmed",
       "flags": "size not confirmed in detail text",
-      "new": true
+      "new": true,
+      "size_note": ""
     },
     {
       "id": 285926308,
@@ -1521,7 +1615,8 @@
       "score": 5.29,
       "why": "maker match: hermes | fabric match: made in france, silk | men's check: men's term in title/category/description | men's check: ShopGoodwill men's category confirmed",
       "flags": "size not confirmed in detail text",
-      "new": false
+      "new": false,
+      "size_note": ""
     },
     {
       "id": 286066729,
@@ -1537,7 +1632,8 @@
       "score": 5.29,
       "why": "fabric match: cashmere, wool | men's check: men's term in title/category/description | men's check: ShopGoodwill men's category confirmed",
       "flags": "size not confirmed in detail text",
-      "new": false
+      "new": false,
+      "size_note": ""
     },
     {
       "id": 286414456,
@@ -1553,7 +1649,8 @@
       "score": 5.29,
       "why": "fabric match: cashmere, wool | men's check: men's term in title/category/description | men's check: ShopGoodwill men's category confirmed",
       "flags": "size not confirmed in detail text",
-      "new": false
+      "new": false,
+      "size_note": ""
     },
     {
       "id": 286253027,
@@ -1569,7 +1666,8 @@
       "score": 5.29,
       "why": "fabric match: cashmere, wool | men's check: men's term in title/category/description | men's check: ShopGoodwill men's category confirmed",
       "flags": "size not confirmed in detail text",
-      "new": false
+      "new": false,
+      "size_note": ""
     },
     {
       "id": 285746429,
@@ -1585,7 +1683,8 @@
       "score": 5.29,
       "why": "fabric match: camel hair, wool | men's check: men's term in title/category/description | men's check: ShopGoodwill men's category confirmed",
       "flags": "size not confirmed in detail text",
-      "new": false
+      "new": false,
+      "size_note": ""
     },
     {
       "id": 285809124,
@@ -1601,7 +1700,8 @@
       "score": 5.29,
       "why": "maker match: pendleton | fabric match: wool | tailoring size in target range (34S/34R/34/32R/32 / IT42/44) | men's check: men's term in title/category/description | men's check: ShopGoodwill men's category confirmed",
       "flags": "condition issue mentioned | size not confirmed in detail text",
-      "new": false
+      "new": false,
+      "size_note": ""
     },
     {
       "id": 286335472,
@@ -1617,7 +1717,8 @@
       "score": 5.29,
       "why": "maker match: pendleton | fabric match: wool | tailoring size in target range (34S/34R/34/32R/32 / IT42/44) | men's check: men's term in title/category/description | men's check: ShopGoodwill men's category confirmed",
       "flags": "condition issue mentioned | size not confirmed in detail text",
-      "new": false
+      "new": false,
+      "size_note": ""
     },
     {
       "id": 283728142,
@@ -1633,7 +1734,8 @@
       "score": 5.29,
       "why": "fabric match: mohair, wool | men's check: men's term in title/category/description | men's check: ShopGoodwill men's category confirmed",
       "flags": "size not confirmed in detail text",
-      "new": false
+      "new": false,
+      "size_note": ""
     },
     {
       "id": 286160494,
@@ -1649,7 +1751,8 @@
       "score": 5.29,
       "why": "maker match: sandro | shirt/knit size in target range (15 neck) | men's check: men's term in title/category/description | men's check: ShopGoodwill men's category confirmed",
       "flags": "condition issue mentioned",
-      "new": false
+      "new": false,
+      "size_note": ""
     },
     {
       "id": 285890257,
@@ -1665,7 +1768,8 @@
       "score": 5.29,
       "why": "fabric match: mohair | blanket sizing is not body-fit dependent | men's check: blanket/throw is not gendered apparel",
       "flags": "",
-      "new": false
+      "new": false,
+      "size_note": ""
     },
     {
       "id": 285932747,
@@ -1681,7 +1785,8 @@
       "score": 5.29,
       "why": "fabric match: mohair | blanket sizing is not body-fit dependent | men's check: blanket/throw is not gendered apparel",
       "flags": "",
-      "new": false
+      "new": false,
+      "size_note": ""
     },
     {
       "id": 286316845,
@@ -1697,7 +1802,8 @@
       "score": 5.29,
       "why": "fabric match: mohair | blanket sizing is not body-fit dependent | men's check: blanket/throw is not gendered apparel",
       "flags": "",
-      "new": false
+      "new": false,
+      "size_note": ""
     },
     {
       "id": 286546130,
@@ -1713,7 +1819,8 @@
       "score": 5.14,
       "why": "maker match: canali | fabric match: made in italy | men's check: men's term in title/category/description | men's check: ShopGoodwill men's category confirmed",
       "flags": "condition issue mentioned",
-      "new": false
+      "new": false,
+      "size_note": ""
     },
     {
       "id": 286317089,
@@ -1729,7 +1836,8 @@
       "score": 5.14,
       "why": "maker match: hackett | fabric match: made in italy | men's check: men's term in title/category/description | men's check: ShopGoodwill men's category confirmed",
       "flags": "size not confirmed in detail text | fabric/material not confirmed",
-      "new": false
+      "new": false,
+      "size_note": ""
     },
     {
       "id": 284530480,
@@ -1745,7 +1853,8 @@
       "score": 5.14,
       "why": "fabric match: made in italy | tailoring size in target range (34S/34R/34/32R/32 / IT42/44) | men's check: men's term in title/category/description | men's check: ShopGoodwill men's category confirmed",
       "flags": "condition issue mentioned",
-      "new": false
+      "new": false,
+      "size_note": ""
     },
     {
       "id": 286113100,
@@ -1761,7 +1870,8 @@
       "score": 5.14,
       "why": "maker match: woolrich | fabric match: wool | men's check: men's term in title/category/description | men's check: ShopGoodwill men's category confirmed",
       "flags": "condition issue mentioned",
-      "new": false
+      "new": false,
+      "size_note": ""
     },
     {
       "id": 283585402,
@@ -1777,7 +1887,8 @@
       "score": 5.14,
       "why": "maker match: mackintosh | fabric match: wool | men's check: men's term in title/category/description | men's check: ShopGoodwill men's category confirmed",
       "flags": "condition issue mentioned | size not confirmed in detail text",
-      "new": false
+      "new": false,
+      "size_note": ""
     },
     {
       "id": 285962490,
@@ -1793,7 +1904,8 @@
       "score": 5.14,
       "why": "fabric match: alpaca, made in england, silk | men's check: men's term in title/category/description | men's check: ShopGoodwill men's category confirmed",
       "flags": "size not confirmed in detail text",
-      "new": false
+      "new": false,
+      "size_note": ""
     },
     {
       "id": 286658784,
@@ -1809,7 +1921,8 @@
       "score": 5.14,
       "why": "fabric match: alpaca | tailoring size in target range (34S/34R/34/32R/32 / IT42/44) | men's check: men's term in title/category/description | men's check: ShopGoodwill men's category confirmed",
       "flags": "condition issue mentioned",
-      "new": true
+      "new": true,
+      "size_note": ""
     },
     {
       "id": 286309664,
@@ -1825,7 +1938,8 @@
       "score": 5.14,
       "why": "fabric match: cashmere | tailoring size in target range (34S/34R/34/32R/32 / IT42/44) | men's check: men's term in title/category/description | men's check: ShopGoodwill men's category confirmed",
       "flags": "",
-      "new": false
+      "new": false,
+      "size_note": ""
     },
     {
       "id": 286287306,
@@ -1841,7 +1955,8 @@
       "score": 5.14,
       "why": "fabric match: cashmere | tailoring size in target range (34S/34R/34/32R/32 / IT42/44) | men's check: men's term in title/category/description | men's check: ShopGoodwill men's category confirmed",
       "flags": "condition issue mentioned",
-      "new": false
+      "new": false,
+      "size_note": ""
     },
     {
       "id": 286561980,
@@ -1857,7 +1972,8 @@
       "score": 5.14,
       "why": "fabric match: houndstooth | tailoring size in target range (34S/34R/34/32R/32 / IT42/44) | men's check: men's term in title/category/description | men's check: ShopGoodwill men's category confirmed",
       "flags": "condition issue mentioned",
-      "new": false
+      "new": false,
+      "size_note": ""
     },
     {
       "id": 286401759,
@@ -1873,7 +1989,8 @@
       "score": 5.14,
       "why": "maker match: filson | fabric match: wool | tailoring size in target range (34S/34R/34/32R/32 / IT42/44) | men's check: men's term in title/category/description | men's check: ShopGoodwill men's category confirmed",
       "flags": "size not confirmed in detail text | fabric/material not confirmed",
-      "new": false
+      "new": false,
+      "size_note": ""
     },
     {
       "id": 286576897,
@@ -1889,7 +2006,8 @@
       "score": 5.14,
       "why": "maker match: pendleton | fabric match: wool | men's check: men's term in title/category/description | men's check: ShopGoodwill men's category confirmed",
       "flags": "condition issue mentioned",
-      "new": true
+      "new": true,
+      "size_note": ""
     },
     {
       "id": 286172829,
@@ -1905,7 +2023,8 @@
       "score": 5.14,
       "why": "fabric match: cashmere | shirt/knit size in target range (15 neck) | men's check: men's term in title/category/description | men's check: ShopGoodwill men's category confirmed",
       "flags": "fabric/material not confirmed",
-      "new": true
+      "new": true,
+      "size_note": ""
     },
     {
       "id": 286663752,
@@ -1921,7 +2040,8 @@
       "score": 5.14,
       "why": "maker match: church | fabric match: cashmere | men's check: men's term in title/category/description | men's check: ShopGoodwill men's category confirmed",
       "flags": "condition issue mentioned | size not confirmed in detail text | fabric/material not confirmed",
-      "new": true
+      "new": true,
+      "size_note": ""
     },
     {
       "id": 286143639,
@@ -1937,7 +2057,8 @@
       "score": 5.0,
       "why": "maker match: red wing | shoe size in target: labeled size \u2248 US 7.5 (your leather size 7.5) | men's check: men's term in title/category/description | men's check: ShopGoodwill men's category confirmed",
       "flags": "size not confirmed in detail text",
-      "new": false
+      "new": false,
+      "size_note": ""
     },
     {
       "id": 286324334,
@@ -1953,7 +2074,8 @@
       "score": 5.0,
       "why": "fabric match: cashmere | blanket sizing is not body-fit dependent | men's check: blanket/throw is not gendered apparel",
       "flags": "fabric/material not confirmed",
-      "new": false
+      "new": false,
+      "size_note": ""
     },
     {
       "id": 286027143,
@@ -1969,7 +2091,8 @@
       "score": 5.0,
       "why": "fabric match: alpaca | blanket sizing is not body-fit dependent | men's check: blanket/throw is not gendered apparel",
       "flags": "condition issue mentioned",
-      "new": false
+      "new": false,
+      "size_note": ""
     },
     {
       "id": 286280619,
@@ -1985,7 +2108,8 @@
       "score": 5.0,
       "why": "fabric match: alpaca | blanket sizing is not body-fit dependent | men's check: blanket/throw is not gendered apparel",
       "flags": "",
-      "new": false
+      "new": false,
+      "size_note": ""
     },
     {
       "id": 285919040,
@@ -2001,7 +2125,8 @@
       "score": 4.86,
       "why": "shoe size in target: labeled size \u2248 US 7.5 (your leather size 7.5) | men's check: men's term in title/category/description | men's check: ShopGoodwill men's category confirmed",
       "flags": "",
-      "new": false
+      "new": false,
+      "size_note": ""
     },
     {
       "id": 285810285,
@@ -2017,7 +2142,8 @@
       "score": 4.86,
       "why": "maker match: gaziano | men's check: men's term in title/category/description | men's check: ShopGoodwill men's category confirmed",
       "flags": "target shoe size not confirmed | size not confirmed in detail text",
-      "new": false
+      "new": false,
+      "size_note": "British maker: usually UK sizing"
     },
     {
       "id": 286422455,
@@ -2033,7 +2159,8 @@
       "score": 4.86,
       "why": "fabric match: cashmere | blanket sizing is not body-fit dependent | men's check: blanket/throw is not gendered apparel",
       "flags": "",
-      "new": false
+      "new": false,
+      "size_note": ""
     },
     {
       "id": 286590864,
@@ -2049,7 +2176,8 @@
       "score": 4.71,
       "why": "keyword match only; detail page has limited supporting evidence | men's check: men's term in title/category/description | men's check: ShopGoodwill men's category confirmed",
       "flags": "half size off: labeled size \u2248 US 8 (your leather size 7.5)",
-      "new": true
+      "new": true,
+      "size_note": ""
     }
   ]
 }
