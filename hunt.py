@@ -890,7 +890,9 @@ SEARCH_GROUPS: dict[str, dict[str, Any]] = {
     "needlepoint": {
         "category_id": 0,
         "category_level": 1,
-        "strings": ["needlepoint", "vintage needlepoint", "needlepoint pillow", "petit point"],
+        # Framed pictures are the target; subject matter is judged by eye.
+        "strings": ["needlepoint", "vintage needlepoint", "framed needlepoint",
+                    "needlepoint wall hanging", "needlepoint picture", "petit point"],
     },
     "audio": {
         "category_id": 0,
@@ -929,15 +931,17 @@ FIND_RULES: dict[str, dict[str, Any]] = {
                       r"\blot\b"],
     },
     "needlepoint": {
+        # Framed pictures only. Subject matter is deliberately NOT scored: a fun
+        # subject (cats, holidays, oddities) is the point and needs a human eye.
         "require": r"needlepoint|petit[\s-]?point",
-        "reject": rf"\b(?:{_JEWELRY}|turquoise|sterling|inlay|handbag|bag|tote|wallet|purse|coach|belt"
-                  r"|loafers?|slippers?|shoes?|book|magazine|pattern|stand|yarn|floss)\b",
-        "boosts": [r"vintage", r"antique", r"\bwool\b", r"hand[\s-]?(?:stitched|made|worked)", r"finished",
-                   r"tapestry", r"petit[\s-]?point", r"victorian|19th c|19[2-6]0s",
-                   r"bargello", r"folk art"],
-        "penalties": [r"\bkits?\b", r"unfinished", r"christmas|santa|holly|noel", r"stocking|ornament",
-                      r"halloween|easter|st\.? patrick|thanksgiving|holiday|seasonal",
-                      r"teddy|kitten|puppy|cat\b", r"\blot\b", r"printed|plastic canvas", r"canvas only"],
+        "reject": rf"\b(?:{_JEWELRY}|turquoise|sterling|inlay|handbags?|bags?|totes?|wallets?|purses?|coach|belts?"
+                  r"|loafers?|slippers?|shoes?|book|magazine|pattern|stand|yarn|floss"
+                  r"|pillows?|cushions?|footstool|stool|chairs?|ottoman|bench|hairbrush|brush|mirror"
+                  r"|compact|stockings?|ornaments?|coasters?|eyeglass|case|rug)\b",
+        "boosts": [r"fram(?:ed|e)|shadow box|wall (?:art|hanging)|picture", r"vintage", r"antique",
+                   r"\bwool\b", r"hand[\s-]?(?:stitched|made|worked)", r"finished", r"tapestry",
+                   r"petit[\s-]?point", r"victorian|19th c|19[2-6]0s", r"bargello", r"folk art"],
+        "penalties": [r"\bkits?\b", r"unfinished", r"\blot\b", r"printed|plastic canvas", r"canvas only"],
     },
     "audio": {
         "require": r"n\s*-?\s*2401",

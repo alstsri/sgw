@@ -222,7 +222,7 @@
       "why": "maker match: filson | fabric match: wool | tailoring size in target range (34S/34R/34/32R/32 / IT42/44) | men's check: men's term in title/category/description | men's check: ShopGoodwill men's category confirmed",
       "flags": "",
       "size_note": "",
-      "new": true
+      "new": false
     },
     {
       "id": 286459791,
@@ -1361,7 +1361,7 @@
       "why": "maker match: persol | fabric match: made in italy | eyewear: no body size to match | men's check: eyewear is unisex unless the title says otherwise",
       "flags": "condition issue mentioned",
       "size_note": "",
-      "new": true
+      "new": false
     },
     {
       "id": 286527150,

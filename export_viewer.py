@@ -133,7 +133,8 @@ def export(person: str, run_dir: str, key: str | None = None, keep=None) -> None
             continue
         t = type_of(i["category"])
         need_by_type.setdefault(t, [])
-        cap = FINDS_NEED_CAP if i["category"] in FINDS else NEED_CAP_PER_TYPE
+        cap = (NEED_CAP_PER_TYPE if i["category"] == "needlepoint"  # browse them all
+               else FINDS_NEED_CAP if i["category"] in FINDS else NEED_CAP_PER_TYPE)
         if len(need_by_type[t]) < cap:
             need_by_type[t].append(i)
     need = [i for lst in need_by_type.values() for i in lst]
