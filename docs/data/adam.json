@@ -1,7 +1,7 @@
 {
   "person": "adam",
   "source_run": "local_adam",
-  "count": 119,
+  "count": 120,
   "items": [
     {
       "id": 286241780,
@@ -53,6 +53,23 @@
       "flags": "",
       "size_note": "",
       "new": false
+    },
+    {
+      "id": 286694808,
+      "title": "J.Crew Ludlow Slim Fit Men's Black Wool Trousers Size 28x32",
+      "url": "https://shopgoodwill.com/item/286694808",
+      "image": "https://shopgoodwillimages.azureedge.net/production/33/Items/2026-12-07/b63bd211-430c-40aa-8443-a6c16a93ea09gwny_12071.jpg",
+      "price": 12.99,
+      "bids": 0,
+      "end_time": "2026-12-12T18:50:00",
+      "category": "pants",
+      "size": "28x; 28x32",
+      "rec": "Watch",
+      "score": 6.71,
+      "why": "maker match: loro piana | fabric match: made in italy, wool | waist in target range (28\") | men's check: men's term in title/category/description | men's check: ShopGoodwill men's category confirmed",
+      "flags": "",
+      "size_note": "",
+      "new": true
     },
     {
       "id": 286558181,
@@ -399,7 +416,7 @@
       "title": "Vintage Alpaca Yusami Full Zip Cardigan Sweater Llama Knit Peru",
       "url": "https://shopgoodwill.com/item/286273797",
       "image": "https://shopgoodwillimages.azureedge.net/production/80/Items/2026-12-03/201e32a2-de65-420c-a4a8-e42505f353e9mont_12031.jpg",
-      "price": 14.99,
+      "price": 16.0,
       "bids": 0,
       "end_time": "2026-12-07T19:20:00",
       "category": "tailoring_outerwear",

@@ -17,7 +17,8 @@ ACTIONABLE = {"Buy", "Watch", "Need measurements"}
 
 # Adam's non-clothing categories (keep in sync with hunt.FINDS_CATEGORIES;
 # not imported so this script runs without the hunter's dependencies).
-FINDS = {"blankets", "mahjong", "needlepoint", "audio", "crystals", "postmodern"}
+FINDS = {"blankets", "mahjong", "needlepoint", "audio", "crystals", "postmodern",
+         "coffee", "ceramics", "modernism"}
 
 # Shoe brands that don't traditionally label in US sizes. Shown on the card so
 # a bare "7" in the title isn't taken at face value. First match wins.

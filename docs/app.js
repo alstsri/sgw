@@ -32,6 +32,7 @@ function toggleFavorite(id) {
 const FIND_TYPES = {
   blankets: "Blankets", mahjong: "Mahjong", needlepoint: "Needlepoint",
   audio: "Audio", crystals: "Crystals", postmodern: "Postmodern",
+  coffee: "Coffee", ceramics: "Ceramics", modernism: "Modernism",
 };
 function typeOf(category) {
   const c = (category || "").toLowerCase();

@@ -897,7 +897,25 @@ SEARCH_GROUPS: dict[str, dict[str, Any]] = {
     "audio": {
         "category_id": 0,
         "category_level": 1,
-        "strings": ["Philips N2401", "N2401", "Philips N-2401"],
+        "strings": ["Philips N2401", "N2401", "Philips N-2401", "phono cartridge", "Nakamichi",
+                    "Luxman", "Thorens", "Tandberg", "Revox", "Stax headphones", "Stax earspeaker"],
+    },
+    "coffee": {
+        "category_id": 0,
+        "category_level": 1,
+        "strings": ["siphon coffee", "Silex", "vacuum coffee", "Zassenhaus", "Cona coffee", "Cona"],
+    },
+    "ceramics": {
+        "category_id": 0,
+        "category_level": 1,
+        "strings": ["Arabia Finland", "Bitossi", "Heath ceramics", "Eva Zeisel", "Russel Wright",
+                    "Bennington Potters", "Rosenthal Studio", "Gustavsberg"],
+    },
+    "modernism": {
+        "category_id": 0,
+        "category_level": 1,
+        "strings": ["Quistgaard", "Kosta Boda", "Holmegaard", "Wirkkala", "Sarpaneva", "Iittala",
+                    "Cathrineholm", "Stelton", "Brionvega", "Videosphere", "Panton", "space age"],
     },
     "crystals": {
         "category_id": 0,
@@ -944,10 +962,48 @@ FIND_RULES: dict[str, dict[str, Any]] = {
         "penalties": [r"\bkits?\b", r"unfinished", r"\blot\b", r"printed|plastic canvas", r"canvas only"],
     },
     "audio": {
-        "require": r"n\s*-?\s*2401",
-        "reject": r"$^",
-        "boosts": [r"working|tested|powers on", r"original (?:box|case)", r"manual", r"microphone|mic"],
-        "penalties": [r"for parts|not working|untested|as[\s-]is"],
+        # Small, shippable, bona fide hi-fi. Short names collide ("Stax" ->
+        # Instax), so the maker must be a word in the title.
+        "require": r"n\s*-?\s*2401|phono(?:graph)? cartridge|\bnakamichi\b|\bluxman\b|\bthorens\b"
+                   r"|\btandberg\b|\brevox\b|\bstax\b",
+        # Thorens also made music-box movements; "Stax" is also a soul label.
+        "reject": r"instax|\bheadshell only\b|\bremote(?: control)? only\b|music ?box|musical|cuckoo"
+                  r"|\bstein\b|figurine|movement|\brecords?\b|vinyl|\blp\b|45 ?rpm|blocks|building"
+                  r"|surround|home theater|av receiver|audio video|soundbar|soundspace",
+        "boosts": [r"working|tested|powers on|serviced", r"original (?:box|case)", r"manual", r"stylus",
+                   r"vintage", r"japan|switzerland|norway|germany"],
+        "penalties": [r"for parts|not working|untested|as[\s-]is|repair"],
+    },
+    "coffee": {
+        # Vacuum/siphon brewers and good hand grinders. Proctor-Silex makes
+        # ordinary drip machines; the vintage vacuum pots are "The Silex Co".
+        "require": r"siphon|syphon|\bsilex\b|vacuum (?:coffee|brewer|pot)|zassenhaus|\bcona\b",
+        "reject": r"proctor|airpot|dispenser|thermal|flask|dallah|\bdrip\b|keurig|tumbler|travel mug",
+        "boosts": [r"vintage", r"glass|pyrex", r"complete|filter rod|stand|burner", r"burr", r"\bwood",
+                   r"germany|england"],
+        "penalties": [r"parts|broken|crack|(?:lid|top|bowl|bottom|pot) only"],
+    },
+    "ceramics": {
+        "require": r"arabia|bitossi|heath ceramics|edith heath|zeisel|russel wright|bennington"
+                   r"|rosenthal studio|studio[\s-]lin(?:e|ie)|gustavsberg",
+        "reject": rf"\b(?:{_JEWELRY}|print|poster|book|catalog)\b",
+        "boosts": [r"vintage", r"mid[\s-]?century|mcm|modernist|1950s|1960s|1970s",
+                   r"aldo londi|kaj franck|ulla procop|birger kaipiainen|raija uosikkinen|stig lindberg"
+                   r"|lisa larson|david gil|tapio wirkkala|bjorn wiinblad|hallcraft|iroquois|american modern",
+                   r"signed", r"pitcher|vase|teapot|bowl|platter|tureen|figurine", r"set of|service for"],
+        "penalties": [r"chip|crack|repair", r"\blot\b|grab bag",
+                      r"\b24h\b|dishwasher safe"],  # Arabia's current everyday line
+    },
+    "modernism": {
+        "require": r"quistgaard|kosta|holmegaard|wirkkala|sarpaneva|iittala|cathrineholm|catherineholm"
+                   r"|stelton|brionvega|videosphere|\bpanton\b|space[\s-]age",
+        "reject": rf"pantone|\b(?:{_JEWELRY}|sneakers?|shoes?|shirt|t-?shirt|dress|jacket|poster|book"
+                  r"|toy|lego|costume|vinyl|lp|records?|cd|dvd)\b",
+        "boosts": [r"vintage", r"mid[\s-]?century|mcm|1960s|1970s|\b60s\b|\b70s\b",
+                   r"jens quistgaard|bertil vallien|jacob bang|tapio wirkkala|timo sarpaneva|kaj franck"
+                   r"|grete prytz|verner panton|arne jacobsen|erik magnussen|per l[uü]tken",
+                   r"\bteak\b|enamel|lotus|art glass", r"signed", r"lamp|radio|television|\btv\b|clock"],
+        "penalties": [r"\blot\b|grab bag", r"chip|crack|dent|rust"],
     },
     "crystals": {
         "require": r"specimen|cluster|geode|matrix|mineral|fluorite|calcite|pyrite|tourmaline"
