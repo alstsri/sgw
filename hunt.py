@@ -90,7 +90,7 @@ _SNEAKER_RE = re.compile(
 # British makers label tags in UK sizes.
 _UK_SIZED_RE = re.compile(
     r"\b(?:church'?s|crockett|edward green|tricker'?s|cheaney|grenson|loake|alfred sargent"
-    r"|gaziano|cleverley|foster (?:&\s*)?son|sanders|john lobb|barker|joseph cheaney|herring)\b", re.I)
+    r"|gaziano|cleverley|foster (?:&\s*)?son|sanders|john lobb|barker|joseph cheaney|herring|paraboot)\b", re.I)
 
 # Tod's doesn't label its size tag US/UK/EU — it just prints a bare number —
 # and runs large on top of that. Confirmed against a buyer-owned pair: tag
