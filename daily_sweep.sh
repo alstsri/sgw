@@ -31,12 +31,12 @@ fi
 NEW=$("$PY" -c "import json;d=json.load(open('docs/data/adam.json'));print(sum(1 for i in d['items'] if i.get('new')))" 2>/dev/null)
 
 # Only commit/push if the data actually changed.
-if git diff --quiet docs/data/adam.json; then
+if git diff --quiet docs/data/adam.json docs/data/adam_finds.json; then
   echo "no change in adam.json ($COUNT items); nothing to push"
   exit 0
 fi
 
-git add docs/data/adam.json
+git add docs/data/adam.json docs/data/adam_finds.json
 git commit -q -m "Daily sweep (Adam): $COUNT items, $NEW new [automated]
 
 Co-Authored-By: Claude Opus 4.8 (1M context) <noreply@anthropic.com>"

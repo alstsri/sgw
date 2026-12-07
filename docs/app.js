@@ -1,8 +1,12 @@
 // SGW Hunt — static viewer. Reads docs/data/<person>.json produced by export_viewer.py.
 const PEOPLE = [
   { key: "adam", label: "Adam" },
+  { key: "adam_finds", label: "Adam · Finds" },
   { key: "marissa", label: "Marissa" },
 ];
+// In the Finds set there's nothing to measure: the middle tier means "maybe".
+const isFinds = () => state.person.endsWith("_finds");
+const midLabel = () => (isFinds() ? "Maybe" : "Measure");
 
 const state = { person: PEOPLE[0].key, rec: "all", type: "all", sort: "score", data: null };
 const $ = (s) => document.querySelector(s);
@@ -23,11 +27,16 @@ function toggleFavorite(id) {
   saveFavorites();
 }
 
-// Map a hunter category to a coarse type for the Shoes/Clothing/Home filter
+// Map a hunter category to the type filter: Shoes/Clothing, or for Finds the
+// kind of thing itself.
+const FIND_TYPES = {
+  blankets: "Blankets", mahjong: "Mahjong", needlepoint: "Needlepoint",
+  audio: "Audio", crystals: "Crystals", postmodern: "Postmodern",
+};
 function typeOf(category) {
   const c = (category || "").toLowerCase();
+  if (FIND_TYPES[c]) return FIND_TYPES[c];
   if (c === "shoes") return "Shoes";
-  if (c === "blankets") return "Home";
   return "Clothing";
 }
 
@@ -67,7 +76,7 @@ function card(item) {
   a.innerHTML = `
     <div class="imgwrap">
       <img loading="lazy" src="${item.image}" alt="" onerror="this.parentElement.parentElement.remove()" />
-      <span class="badge ${item.rec}" data-m="${item.rec}">${item.rec === "Need measurements" ? "measure" : item.rec}</span>
+      <span class="badge ${item.rec}" data-m="${item.rec}">${item.rec === "Need measurements" ? midLabel().toLowerCase() : item.rec}</span>
       <span class="score">${Number(item.score).toFixed(1)}</span>
       ${item.new ? `<span class="new-star" title="New since the last sweep">★</span>` : ""}
       <span class="countdown ${cd.soon ? "soon" : ""}">${cd.text}</span>
@@ -117,6 +126,8 @@ async function load(person) {
     state.data = { items: [], source_run: "—" };
   }
   state.type = "all";
+  const mid = document.querySelector('#filters [data-rec="Need measurements"]');
+  if (mid) mid.textContent = midLabel();
   buildTypes();
   render();
 }
@@ -125,7 +136,7 @@ function buildTypes() {
   const wrap = $("#types");
   wrap.innerHTML = "";
   const present = new Set((state.data.items || []).map((it) => typeOf(it.category)));
-  const order = ["Shoes", "Clothing", "Home"].filter((t) => present.has(t));
+  const order = ["Shoes", "Clothing", ...Object.values(FIND_TYPES)].filter((t) => present.has(t));
   if (order.length < 2) return; // no point showing one button
   const all = document.createElement("button");
   all.textContent = "All types";

@@ -15,6 +15,10 @@ DATA_DIR = ROOT / "docs" / "data"
 
 ACTIONABLE = {"Buy", "Watch", "Need measurements"}
 
+# Adam's non-clothing categories (keep in sync with hunt.FINDS_CATEGORIES;
+# not imported so this script runs without the hunter's dependencies).
+FINDS = {"blankets", "mahjong", "needlepoint", "audio", "crystals", "postmodern"}
+
 # Shoe brands that don't traditionally label in US sizes. Shown on the card so
 # a bare "7" in the title isn't taken at face value. First match wins.
 _BRITISH = (r"church'?s|crockett|edward green|tricker'?s|cheaney|grenson|loake|alfred sargent"
@@ -55,7 +59,9 @@ def shoe_sizing_note(category: str, title: str, person: str = "") -> str:
     return ""
 
 
-def export(person: str, run_dir: str) -> None:
+def export(person: str, run_dir: str, key: str | None = None, keep=None) -> None:
+    """Write docs/data/<key>.json from the candidates whose category passes keep()."""
+    key = key or person
     src = Path(run_dir)
     if not src.is_absolute():
         src = ROOT / src
@@ -64,7 +70,7 @@ def export(person: str, run_dir: str) -> None:
     # IDs from the snapshot we're about to overwrite. Anything not in here is
     # "new since the last sweep" and gets starred in the viewer. On the first
     # ever export (no prior file / empty), nothing is marked new.
-    prior_path = DATA_DIR / f"{person}.json"
+    prior_path = DATA_DIR / f"{key}.json"
     prior_ids: set = set()
     if prior_path.exists():
         try:
@@ -75,6 +81,8 @@ def export(person: str, run_dir: str) -> None:
 
     items = []
     for c in cands:
+        if keep and not keep(c.get("category", "")):
+            continue
         if c.get("recommendation") not in ACTIONABLE:
             continue
         if not c.get("live_verified", True):
@@ -109,12 +117,15 @@ def export(person: str, run_dir: str) -> None:
     items.sort(key=lambda x: x["score"], reverse=True)
 
     # Keep all Buy/Watch. Cap the noisier "Need measurements" tier PER TYPE
-    # (Shoes/Clothing/Home) so one type can't crowd another out of the viewer.
+    # (Shoes/Clothing, or each kind of Find) so one type can't crowd another out of the viewer.
     def type_of(cat):
         c = (cat or "").lower()
-        return "Shoes" if c == "shoes" else "Home" if c == "blankets" else "Clothing"
+        if c in FINDS:
+            return c            # Finds: cap each kind (mahjong, crystals...) separately
+        return "Shoes" if c == "shoes" else "Clothing"
 
     NEED_CAP_PER_TYPE = 60
+    FINDS_NEED_CAP = 15     # per kind of Find; the "Maybe" tier is mostly filler
     strong = [i for i in items if i["rec"] in ("Buy", "Watch")]
     need_by_type = {}
     for i in items:
@@ -122,7 +133,8 @@ def export(person: str, run_dir: str) -> None:
             continue
         t = type_of(i["category"])
         need_by_type.setdefault(t, [])
-        if len(need_by_type[t]) < NEED_CAP_PER_TYPE:
+        cap = FINDS_NEED_CAP if i["category"] in FINDS else NEED_CAP_PER_TYPE
+        if len(need_by_type[t]) < cap:
             need_by_type[t].append(i)
     need = [i for lst in need_by_type.values() for i in lst]
     items = sorted(strong + need, key=lambda x: x["score"], reverse=True)
@@ -134,12 +146,18 @@ def export(person: str, run_dir: str) -> None:
         "count": len(items),
         "items": items,
     }
-    (DATA_DIR / f"{person}.json").write_text(json.dumps(out, indent=2))
-    print(f"{person}: {len(items)} items → docs/data/{person}.json")
+    (DATA_DIR / f"{key}.json").write_text(json.dumps(out, indent=2))
+    print(f"{key}: {len(items)} items → docs/data/{key}.json")
 
 
 if __name__ == "__main__":
     if len(sys.argv) != 3:
         print(__doc__)
         sys.exit(1)
-    export(sys.argv[1], sys.argv[2])
+    person, run_dir = sys.argv[1], sys.argv[2]
+    if person == "adam":
+        # Clothing/shoes and the non-clothing Finds go to separate viewer sets.
+        export(person, run_dir, "adam", keep=lambda cat: cat not in FINDS)
+        export(person, run_dir, "adam_finds", keep=lambda cat: cat in FINDS)
+    else:
+        export(person, run_dir)

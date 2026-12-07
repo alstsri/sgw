@@ -385,7 +385,7 @@ QUALITY_BRANDS = {
     "evisu", "studio d'artisan", "the flat head", "iron heart",
     "warehouse co",
     # eyewear
-    "moscot",
+    "moscot", "persol",
 }
 
 FABRIC_TERMS = {
@@ -861,6 +861,7 @@ SEARCH_GROUPS: dict[str, dict[str, Any]] = {
         "category_level": 1,
         "strings": [
             "Moscot",
+            "Persol",
         ],
     },
     "blankets": {
@@ -879,7 +880,101 @@ SEARCH_GROUPS: dict[str, dict[str, Any]] = {
             "Johnstons of Elgin cashmere",
         ],
     },
+    # ---- Finds: non-clothing searches, shown in their own viewer set ----------
+    # Scored by assess_find() using FIND_RULES below, not the apparel rubric.
+    "mahjong": {
+        "category_id": 0,
+        "category_level": 1,
+        "strings": ["mahjong", "mah jongg", "mah-jongg", "bakelite mahjong", "antique mahjong"],
+    },
+    "needlepoint": {
+        "category_id": 0,
+        "category_level": 1,
+        "strings": ["needlepoint", "vintage needlepoint", "needlepoint pillow", "petit point"],
+    },
+    "audio": {
+        "category_id": 0,
+        "category_level": 1,
+        "strings": ["Philips N2401", "N2401", "Philips N-2401"],
+    },
+    "crystals": {
+        "category_id": 0,
+        "category_level": 1,
+        "strings": ["crystal specimen", "mineral specimen", "quartz cluster", "amethyst geode",
+                    "fluorite specimen"],
+    },
+    "postmodern": {
+        "category_id": 0,
+        "category_level": 1,
+        "strings": ["postmodern", "post modern", "memphis milano", "memphis design", "sottsass",
+                    "swid powell", "peter shire", "de lucchi", "matteo thun"],
+    },
 }
+
+# Per-category rules for the Finds searches. SGW search matches substrings
+# ("catalin" -> "Catalina"), so every title must contain `require`.
+#   reject:    title patterns that are never wanted (pre-fetch skip)
+#   boosts:    signals of a good example (each one raises the score)
+#   penalties: signals of a weak example (lots, kits, modern plastic, ...)
+_JEWELRY = r"rings?|earrings?|pendant|necklace|bracelet|brooch|jewelry|cuff|bolo|beads?|beaded"
+FIND_RULES: dict[str, dict[str, Any]] = {
+    "mahjong": {
+        "require": r"mah[\s-]?j(?:on)?ongg?|mahjong",
+        "reject": r"\b(?:pc|cd-?rom|dvd|video ?games?|windows|nintendo|wii|xbox|playstation|software"
+                  r"|solitaire|book|playing cards|dominoe?s?|monopoly|risk|scrabble)\b",
+        "boosts": [r"vintage", r"antique", r"bakelite", r"catalin", r"crisloid", r"\bbone\b", r"bamboo",
+                   r"19[1-5]0s", r"wood(?:en)? (?:case|box)|drawers?", r"butterscotch", r"brass",
+                   r"complete"],
+        "penalties": [r"plastic", r"acrylic", r"melamine", r"\btravel\b", r"\bsealed\b", r"\bmini\b",
+                      r"\blot\b"],
+    },
+    "needlepoint": {
+        "require": r"needlepoint|petit[\s-]?point",
+        "reject": rf"\b(?:{_JEWELRY}|turquoise|sterling|inlay|handbag|bag|tote|wallet|purse|coach|belt"
+                  r"|loafers?|slippers?|shoes?|book|magazine|pattern|stand|yarn|floss)\b",
+        "boosts": [r"vintage", r"antique", r"\bwool\b", r"hand[\s-]?(?:stitched|made|worked)", r"finished",
+                   r"tapestry", r"petit[\s-]?point", r"victorian|19th c|19[2-6]0s",
+                   r"bargello", r"folk art"],
+        "penalties": [r"\bkits?\b", r"unfinished", r"christmas|santa|holly|noel", r"stocking|ornament",
+                      r"halloween|easter|st\.? patrick|thanksgiving|holiday|seasonal",
+                      r"teddy|kitten|puppy|cat\b", r"\blot\b", r"printed|plastic canvas", r"canvas only"],
+    },
+    "audio": {
+        "require": r"n\s*-?\s*2401",
+        "reject": r"$^",
+        "boosts": [r"working|tested|powers on", r"original (?:box|case)", r"manual", r"microphone|mic"],
+        "penalties": [r"for parts|not working|untested|as[\s-]is"],
+    },
+    "crystals": {
+        "require": r"specimen|cluster|geode|matrix|mineral|fluorite|calcite|pyrite|tourmaline"
+                   r"|smoky quartz|amethyst|quartz crystal",
+        "reject": rf"\b(?:{_JEWELRY}|resin|faux|swarovski|waterford|lead crystal|stemware|glasses|vase"
+                  r"|chandelier|figurine|crystal ball|wands?|10k|14k|18k|sterling)\b",
+        "boosts": [r"on matrix|matrix", r"\blarge\b|\bhuge\b", r"\d+(?:\.\d+)?\s*(?:lbs?|pounds?|kg)",
+                   r"brazil|arkansas|herkimer|madagascar|uruguay|morocco|mexico|namibia|pakistan"
+                   r"|illinois|china|peru",
+                   r"fluorite|tourmaline|aquamarine|smoky quartz|morion|pyrite|calcite|rhodochrosite"
+                   r"|azurite|malachite|vanadinite|wulfenite|stibnite|celestite|apophyllite|stilbite",
+                   r"museum|collector|display stand"],
+        "penalties": [r"\blot\b", r"bundle", r"mixed", r"assorted", r"tumbled", r"dyed", r"\bbulk\b",
+                      r"set of", r"chips?", r"kids|educational|science", r"polished stones"],
+    },
+    "postmodern": {
+        "require": r"post[\s-]?modern|memphis|sottsass|swid powell|peter shire|de lucchi|matteo thun"
+                   r"|du pasquier",
+        "reject": r"memphis (?:tn|tennessee|grizzlies|tigers|belle|blues)|university of memphis|elvis"
+                  rf"|graceland|\b(?:{_JEWELRY}|sweatshirt|t-?shirt|shirt|jacket|dress|pants|sneakers?|shoes?|poster"
+                  r"|book)\b",
+        "boosts": [r"\blamps?\b|lighting|sconce", r"vase|vessel", r"ceramic|pottery|porcelain",
+                   r"glass(?:ware)?", r"1980s|\b80s\b", r"marble|terrazzo", r"sculpture|sculptural",
+                   r"italy|italian", r"sottsass|swid powell|shire|de lucchi|thun|memphis milano|alessi",
+                   r"geometric", r"halogen|neon"],
+        "penalties": [r"reproduction|replica|inspired", r"\blot\b"],
+    },
+}
+
+# Everything shown in Adam's separate "Finds" viewer set (blankets moved here).
+FINDS_CATEGORIES = {"blankets", *FIND_RULES}
 
 # ---------------------------------------------------------------------------
 # Exceptional-maker rule: size 15.5 only accepted for these makers
@@ -986,6 +1081,27 @@ def _reject_bottom_waist(t: str) -> tuple[bool, str] | None:
 def pre_fetch_reject(category: str, title: str) -> tuple[bool, str]:
     """Return (should_skip, reason) based on title alone before fetching detail."""
     t = title.lower()
+
+    # Finds: must actually mention the thing; skip known junk. None of the
+    # apparel size rules below apply.
+    rules = FIND_RULES.get(category)
+    if rules:
+        if not re.search(rules["require"], t):
+            return True, f"{category}: title doesn't mention it"
+        m = re.search(rules["reject"], t)
+        if m:
+            return True, f"{category}: not wanted ({m.group(0)})"
+        return False, ""
+
+    # Eyewear (checked before the brand reject: "Silver Arrow" hinges are not
+    # Arrow shirts). SGW matches "persol" inside "SuperSole" (Red Wing boots); also
+    # skip cases sold without glasses.
+    if category == "eyewear":
+        if not re.search(r"\b(?:persol|moscot)\b", t):
+            return True, "eyewear: brand not in title"
+        if re.search(r"\bcase\b", t) and not re.search(r"sunglass|glasses|frames?|eyewear\b(?! case)", t):
+            return True, "eyewear: case only"
+        return False, ""
 
     # Hard brand reject — applies to all categories
     for brand in REJECT_BRANDS:
@@ -1419,8 +1535,13 @@ def mens_status(
     size: str,
     measurements: str,
 ) -> tuple[str, list[str]]:
-    if category == "blankets":
-        return "Men's", ["blanket/throw is not gendered apparel"]
+    if category in FINDS_CATEGORIES:
+        return "Men's", ["not gendered apparel"]
+    if category == "eyewear":
+        t = (detail.get("title") or "").lower()
+        if re.search(r"\b(?:women'?s|ladies)\b", t):
+            return "Likely Women's", ["women's in title"]
+        return "Men's", ["eyewear is unisex unless the title says otherwise"]
 
     cat_text = (
         clean_text(detail.get("categoryParentList"))
@@ -1507,6 +1628,8 @@ def assess(
         clean_text(detail.get("categoryBreadCrumbs")),
         size, measurements, material, condition,
     ]).lower()
+    if category in FIND_RULES:
+        return assess_find(category, title, text, detail)
 
     reasons: list[str] = []
     red_flags: list[str] = []
@@ -1561,6 +1684,9 @@ def assess(
     elif category == "blankets":
         fit = 7
         reasons.append("blanket sizing is not body-fit dependent")
+    elif category == "eyewear":
+        fit = 7
+        reasons.append("eyewear: no body size to match")
 
     # --- price ---
     current_price = detail.get("currentPrice") or 0
@@ -1587,7 +1713,7 @@ def assess(
     if verified_mens_status in {"Uncertain", "Likely Women's"}:
         red_flags.append(f"men's verification: {verified_mens_status}")
         fit = min(fit, 3 if verified_mens_status == "Uncertain" else 1)
-    if re.search(r"\b(women|womens|women's|ladies|lady|girl|youth)\b", text) and category != "blankets":
+    if re.search(r"\b(women|womens|women's|ladies|lady|girl|youth)\b", text) and category not in {"blankets", "eyewear"}:
         red_flags.append("possible women's listing")
         fit = min(fit, 2)
     if category == "shoes":
@@ -1613,7 +1739,7 @@ def assess(
     if re.search(r"\b(stain|hole|moth|odor|yellowing|damage|tear)\b", text):
         red_flags.append("condition issue mentioned")
         risk -= 2
-    if not size and category != "blankets":
+    if not size and category not in {"blankets", "eyewear"}:
         red_flags.append("size not confirmed in detail text")
         fit = min(fit, 4)
     if not material and category in {"tailoring_outerwear", "workwear", "pants", "shirts", "blankets", "knitwear"}:
@@ -1657,6 +1783,79 @@ def assess(
     if not reasons:
         reasons.append("keyword match only; detail page has limited supporting evidence")
     return reasons, red_flags, scores, recommendation
+
+
+def _price_value(detail: dict[str, Any]) -> int:
+    current_price = detail.get("currentPrice") or 0
+    buy_now = detail.get("discountedBuyNowPrice") or detail.get("buyNowPrice") or 0
+    p = buy_now if buy_now else current_price
+    if p and p <= 30:
+        return 8
+    if p and p <= 75:
+        return 6
+    if p and p > 150:
+        return 3
+    return 5
+
+
+def _find_value(detail: dict[str, Any]) -> int:
+    # A great mahjong set is worth $300; price shouldn't swamp the signals.
+    p = detail.get("discountedBuyNowPrice") or detail.get("buyNowPrice") or detail.get("currentPrice") or 0
+    return 6 if p <= 75 else 5 if p <= 300 else 4
+
+
+def assess_find(
+    category: str, title: str, text: str, detail: dict[str, Any],
+) -> tuple[list[str], list[str], dict[str, int], str]:
+    """Score a non-clothing Find on its category's boosts/penalties.
+
+    Same score keys and thresholds as assess(), so totals sort together.
+    A relevant listing with no signals either way lands at ~5.0 (Maybe);
+    each boost lifts it, each penalty (lot, kit, plastic...) sinks it.
+    """
+    rules = FIND_RULES[category]
+    t = title.lower()
+    # Signals come from the title only: descriptions are long and full of
+    # boilerplate ("vintage", "wool" turn up in almost every one).
+    boosts = [m.group(0) for rx in rules["boosts"] if (m := re.search(rx, t))]
+    penalties = [m.group(0) for rx in rules["penalties"] if (m := re.search(rx, t))]
+    reasons = [f"{category} match"]
+    red_flags: list[str] = []
+    if boosts:
+        reasons.append("good signs: " + ", ".join(boosts[:6]))
+    if penalties:
+        red_flags.append("weak signs: " + ", ".join(penalties[:4]))
+
+    condition = 7
+    if re.search(r"\b(?:chip(?:ped|s)?|crack(?:ed|s)?|missing|broken|damage[d]?|repair(?:ed)?)\b", text):
+        red_flags.append("condition issue mentioned")
+        condition -= 2
+    if detail.get("pickupOnly") or detail.get("storePickupOnly"):
+        red_flags.append("pickup-only")
+        condition -= 3
+
+    nb, np_ = len(boosts), len(penalties)
+    scores = {
+        "fit_likelihood": 8,                                   # matched the search
+        "fabric_quality": max(1, min(10, 3 + 2 * min(nb, 3) - 2 * np_)),
+        "maker_quality": max(1, min(10, 3 + 2 * min(nb, 3))),
+        "condition": max(1, min(10, condition)),
+        "value": _find_value(detail),
+        "rarity_upside": max(1, min(10, 3 + nb - 2 * np_)),
+        "quiet_taste_fit": max(1, min(10, 6 - 3 * np_)),
+    }
+    avg = sum(scores.values()) / len(scores)
+    if "pickup-only" in red_flags:
+        rec = "Skip"
+    elif avg >= 7.3:
+        rec = "Buy"
+    elif avg >= 5.8:
+        rec = "Watch"
+    elif avg >= 4.8:
+        rec = "Need measurements"   # shown as "Maybe" in the Finds view
+    else:
+        rec = "Skip"
+    return reasons, red_flags, scores, rec
 
 
 # ---------------------------------------------------------------------------
@@ -1823,7 +2022,7 @@ def write_report(
 
 
 # Categories that get their own separate CSV (non-clothing / home goods)
-NON_CLOTHING_CATEGORIES = {"blankets"}
+NON_CLOTHING_CATEGORIES = set(FINDS_CATEGORIES)
 
 
 def write_csv(rows: list[dict[str, Any]], path: Path) -> None:
