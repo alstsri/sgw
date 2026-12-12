@@ -1,7 +1,7 @@
 {
   "person": "adam",
   "source_run": "local_adam",
-  "count": 143,
+  "count": 131,
   "items": [
     {
       "id": 287064806,
@@ -42,7 +42,7 @@
       "title": "Vintage Hand-Stitched Needlepoint Victorian Boy Girl Portraits in Oval Frames",
       "url": "https://shopgoodwill.com/item/286674605",
       "image": "https://shopgoodwillimages.azureedge.net/production/90/Item/2026-12-07/9342f1b6-f3ef-4497-ba02-c637c8c6edf2ford_12071.jpg",
-      "price": 14.99,
+      "price": 16.0,
       "bids": 0,
       "end_time": "2026-12-12T18:52:00",
       "category": "needlepoint",
@@ -69,16 +69,16 @@
       "why": "needlepoint match | good signs: wall hanging, vintage, handmade, tapestry | men's check: not gendered apparel",
       "flags": "condition issue mentioned",
       "size_note": "",
-      "new": true
+      "new": false
     },
     {
-      "id": 286473716,
+      "id": 287277731,
       "title": "Vintage Cory Glass Filter Rod for Siphon Coffee Tea Makers Clear Glass",
-      "url": "https://shopgoodwill.com/item/286473716",
-      "image": "https://shopgoodwillimages.azureedge.net/production/371/Item/2026-12-04/636e0575-6d8a-4235-9d76-3ab32a442e89ron1_12041.jpg",
-      "price": 9.99,
+      "url": "https://shopgoodwill.com/item/287277731",
+      "image": "https://shopgoodwillimages.azureedge.net/production/371/Item/2026-12-11/a70c6aeb-6707-41a7-99c2-313d4d45c94eron1_12111.jpg",
+      "price": 7.99,
       "bids": 0,
-      "end_time": "2026-12-11T18:57:00",
+      "end_time": "2026-12-18T18:07:00",
       "category": "coffee",
       "size": "not verified",
       "rec": "Watch",
@@ -86,7 +86,7 @@
       "why": "coffee match | good signs: vintage, glass, filter rod | men's check: not gendered apparel",
       "flags": "condition issue mentioned",
       "size_note": "",
-      "new": false
+      "new": true
     },
     {
       "id": 287138429,
@@ -103,7 +103,7 @@
       "why": "ceramics match | good signs: vintage, iroquois, teapot | men's check: not gendered apparel",
       "flags": "condition issue mentioned",
       "size_note": "",
-      "new": true
+      "new": false
     },
     {
       "id": 287101979,
@@ -120,7 +120,7 @@
       "why": "modernism match | good signs: vintage, jens quistgaard, enamel | men's check: not gendered apparel",
       "flags": "condition issue mentioned",
       "size_note": "",
-      "new": true
+      "new": false
     },
     {
       "id": 287025893,
@@ -144,7 +144,7 @@
       "title": "Apophyllite and Peach Stilbite Mineral Specimen on Matrix 8.5\" | 3LB 10.6OZ",
       "url": "https://shopgoodwill.com/item/286968495",
       "image": "https://shopgoodwillimages.azureedge.net/production/19/Item/2026-12-09/700f7b0a-b4aa-4ace-a415-bce25dba1ae3iRum_12091.jpg",
-      "price": 9.99,
+      "price": 18.87,
       "bids": 0,
       "end_time": "2026-12-16T15:14:00",
       "category": "crystals",
@@ -154,7 +154,7 @@
       "why": "crystals match | good signs: on matrix, 3lb, apophyllite | men's check: not gendered apparel",
       "flags": "condition issue mentioned",
       "size_note": "",
-      "new": true
+      "new": false
     },
     {
       "id": 286839681,
@@ -174,10 +174,27 @@
       "new": false
     },
     {
+      "id": 287221156,
+      "title": "Postmodern Halogen Desk Lamp Frosted Blue Glass Shade Black Metal Vintage",
+      "url": "https://shopgoodwill.com/item/287221156",
+      "image": "https://shopgoodwillimages.azureedge.net/production/58/Items/2026-12-11/c8ae9b3a-bd12-423f-938c-4d466b8b9691kcgw_12111.jpg",
+      "price": 14.99,
+      "bids": 0,
+      "end_time": "2026-12-16T18:55:00",
+      "category": "postmodern",
+      "size": "15",
+      "rec": "Watch",
+      "score": 7.0,
+      "why": "postmodern match | good signs: lamp, glass, halogen | men's check: not gendered apparel",
+      "flags": "condition issue mentioned",
+      "size_note": "",
+      "new": true
+    },
+    {
       "id": 287192338,
       "title": "Vintage Postmodern Mushroom Table Lamp White Metal Teal Glass Disc 1980s",
       "url": "https://shopgoodwill.com/item/287192338",
-      "image": "https://shopgoodwillimages.azureedge.net/production/58/Items/2026-12-11/17698815-9336-4e3b-8520-f4e11313b7fbkcgw_12111.jpg",
+      "image": "https://shopgoodwillimages.azureedge.net/production/58/Items/2026-12-11/ab1f2ea7-b0e2-4606-8605-4a8960cac4c7kcgw_12111.jpg",
       "price": 14.99,
       "bids": 0,
       "end_time": "2026-12-16T20:59:00",
@@ -188,7 +205,7 @@
       "why": "postmodern match | good signs: lamp, glass, 1980s | men's check: not gendered apparel",
       "flags": "condition issue mentioned",
       "size_note": "",
-      "new": true
+      "new": false
     },
     {
       "id": 286811535,
@@ -212,7 +229,7 @@
       "title": "Avoca Mohair Wool Blend Made in Ireland Large Throw Blanket 56\" x 72\" with Tag",
       "url": "https://shopgoodwill.com/item/286820889",
       "image": "https://shopgoodwillimages.azureedge.net/production/11/Items/2026-12-08/8d2ce24c-dd96-48df-b397-98c9b05841822026_12081.jpg",
-      "price": 7.99,
+      "price": 21.0,
       "bids": 0,
       "end_time": "2026-12-15T18:21:00",
       "category": "blankets",
@@ -225,44 +242,10 @@
       "new": false
     },
     {
-      "id": 286434553,
-      "title": "Vintage Handmade Needlepoint Halloween Ghosts \"Boo\" Seasonal Home Decor",
-      "url": "https://shopgoodwill.com/item/286434553",
-      "image": "https://shopgoodwillimages.azureedge.net/production/55/Items/2026-12-04/86bd0a0f-3229-4340-bd13-cf95fb406dc7andi_12041.png",
-      "price": 12.99,
-      "bids": 0,
-      "end_time": "2026-12-11T17:03:00",
-      "category": "needlepoint",
-      "size": "not verified",
-      "rec": "Watch",
-      "score": 6.57,
-      "why": "needlepoint match | good signs: vintage, handmade | men's check: not gendered apparel",
-      "flags": "",
-      "size_note": "",
-      "new": false
-    },
-    {
-      "id": 286487284,
-      "title": "Girl Getting Ready Gold Tone Ornated Frame Needlepoint Canvas Tapestry 24.5\"x20\"",
-      "url": "https://shopgoodwill.com/item/286487284",
-      "image": "https://shopgoodwillimages.azureedge.net/production/33/Items/2026-11-27/cfbafe76-1341-4178-b928-e308b96937d2gwny_11271.jpg",
-      "price": 24.99,
-      "bids": 0,
-      "end_time": "2026-12-11T20:04:00",
-      "category": "needlepoint",
-      "size": "not verified",
-      "rec": "Watch",
-      "score": 6.57,
-      "why": "needlepoint match | good signs: frame, tapestry | men's check: not gendered apparel",
-      "flags": "",
-      "size_note": "",
-      "new": false
-    },
-    {
       "id": 287093478,
       "title": "Vintage Framed Circus Elephant Needlepoint Embroidery Wall Art",
       "url": "https://shopgoodwill.com/item/287093478",
-      "image": "https://shopgoodwillimages.azureedge.net/production/376/Items/2026-12-10/b03f8996-352c-49bb-a255-341171ed4f08gewc_12101.jpg",
+      "image": "https://shopgoodwillimages.azureedge.net/production/376/Items/2026-12-12/97227f52-c510-43b9-981b-3ec865a0599agewc_12121.jpg",
       "price": 15.99,
       "bids": 0,
       "end_time": "2026-12-14T18:04:00",
@@ -273,7 +256,7 @@
       "why": "needlepoint match | good signs: framed, vintage | men's check: not gendered apparel",
       "flags": "",
       "size_note": "",
-      "new": true
+      "new": false
     },
     {
       "id": 286926604,
@@ -378,23 +361,6 @@
       "new": false
     },
     {
-      "id": 286784286,
-      "title": "3x Vintage MCM Eva Zeisel Lo-Ball Prestige Style Drinking Glasses",
-      "url": "https://shopgoodwill.com/item/286784286",
-      "image": "https://shopgoodwillimages.azureedge.net/production/179/Items/2026-12-08/0473da04-85f8-4136-b348-f357b0e55ba7pa11_12081.png",
-      "price": 6.99,
-      "bids": 0,
-      "end_time": "2026-12-11T17:09:00",
-      "category": "ceramics",
-      "size": "not verified",
-      "rec": "Watch",
-      "score": 6.57,
-      "why": "ceramics match | good signs: vintage, mcm | men's check: not gendered apparel",
-      "flags": "",
-      "size_note": "",
-      "new": false
-    },
-    {
       "id": 287202969,
       "title": "Vintage Castleton China Eva Zeisel White & Gray Dawn Rose Square Serving Bowl",
       "url": "https://shopgoodwill.com/item/287202969",
@@ -409,24 +375,24 @@
       "why": "ceramics match | good signs: vintage, bowl | men's check: not gendered apparel",
       "flags": "",
       "size_note": "",
-      "new": true
+      "new": false
     },
     {
-      "id": 286291913,
-      "title": "Dansk Designs Denmark IHQ Jens Quistgaard Teak Wood Lidded Bowl",
-      "url": "https://shopgoodwill.com/item/286291913",
-      "image": "https://shopgoodwillimages.azureedge.net/production/122/Item/2026-12-03/87e20491-c48a-44df-bd55-a7898a8c1b43bson_12031.jpg",
-      "price": 51.0,
+      "id": 287196917,
+      "title": "Vintage Castleton China Eva Zeisel White & Gray Dawn Rose Teapot w/ Lid",
+      "url": "https://shopgoodwill.com/item/287196917",
+      "image": "https://shopgoodwillimages.azureedge.net/production/200/Items/2026-12-11/6fe81d24-2eed-451f-8121-2f1bdfb0a7ffnd53_12111.png",
+      "price": 9.99,
       "bids": 0,
-      "end_time": "2026-12-11T18:02:00",
-      "category": "modernism",
+      "end_time": "2026-12-19T19:11:00",
+      "category": "ceramics",
       "size": "not verified",
       "rec": "Watch",
       "score": 6.57,
-      "why": "modernism match | good signs: jens quistgaard, teak | men's check: not gendered apparel",
+      "why": "ceramics match | good signs: vintage, teapot | men's check: not gendered apparel",
       "flags": "",
       "size_note": "",
-      "new": false
+      "new": true
     },
     {
       "id": 286798532,
@@ -441,23 +407,6 @@
       "rec": "Watch",
       "score": 6.57,
       "why": "modernism match | good signs: bertil vallien, art glass | men's check: not gendered apparel",
-      "flags": "",
-      "size_note": "",
-      "new": false
-    },
-    {
-      "id": 286432714,
-      "title": "Vintage Space Age/Mid-Century 70s Clairol \"Mirror Mirror\" Lighted Makeup Mirror",
-      "url": "https://shopgoodwill.com/item/286432714",
-      "image": "https://shopgoodwillimages.azureedge.net/production/184/Items/2026-12-04/20341f20-04a1-49cb-86b7-32aa039f45d9hmm_12041.jpg",
-      "price": 9.99,
-      "bids": 0,
-      "end_time": "2026-12-11T20:03:00",
-      "category": "modernism",
-      "size": "not verified",
-      "rec": "Watch",
-      "score": 6.57,
-      "why": "modernism match | good signs: vintage, mid-century | men's check: not gendered apparel",
       "flags": "",
       "size_note": "",
       "new": false
@@ -480,28 +429,28 @@
       "new": false
     },
     {
-      "id": 286468641,
-      "title": "Vintage Norman Rockwell Before The Shot Framed Needlepoint Art 18x20",
-      "url": "https://shopgoodwill.com/item/286468641",
-      "image": "https://shopgoodwillimages.azureedge.net/production/140/Items/2026-11-13/1ffdb2d0-8793-45ad-83e0-7a681a54e818labs_11131.jpg",
-      "price": 36.0,
+      "id": 287281895,
+      "title": "Natural Black Tourmaline Schorl Crystals in Quartz Matrix Mineral Specimen",
+      "url": "https://shopgoodwill.com/item/287281895",
+      "image": "https://shopgoodwillimages.azureedge.net/production/59/Item/2026-12-11/26f4882b-ab86-4d1b-b9e0-5562c7314cd0regj_12111.jpg",
+      "price": 7.99,
       "bids": 0,
-      "end_time": "2026-12-11T19:13:38.05",
-      "category": "needlepoint",
-      "size": "not verified",
+      "end_time": "2026-12-19T19:44:00",
+      "category": "crystals",
+      "size": "5.5 x",
       "rec": "Watch",
-      "score": 6.29,
-      "why": "needlepoint match | good signs: framed, vintage | men's check: not gendered apparel",
-      "flags": "condition issue mentioned",
+      "score": 6.57,
+      "why": "crystals match | good signs: matrix, tourmaline | men's check: not gendered apparel",
+      "flags": "",
       "size_note": "",
-      "new": false
+      "new": true
     },
     {
       "id": 286580862,
       "title": "Framed Needlepoint Tapestry Wall Art Birds Animals Beige Brown Black",
       "url": "https://shopgoodwill.com/item/286580862",
       "image": "https://shopgoodwillimages.azureedge.net/production/12/Item/2026-12-06/7a39a5f7-26eb-41c2-a832-609ba1d85dc9ers1_12061.jpg",
-      "price": 29.95,
+      "price": 46.99,
       "bids": 0,
       "end_time": "2026-12-13T18:42:00",
       "category": "needlepoint",
@@ -596,6 +545,23 @@
       "why": "needlepoint match | good signs: framed, wool | men's check: not gendered apparel",
       "flags": "condition issue mentioned",
       "size_note": "",
+      "new": false
+    },
+    {
+      "id": 287308968,
+      "title": "Unsigned Vintage Downhill Skier USA Framed Needlepoint Wall Art 14x14.5",
+      "url": "https://shopgoodwill.com/item/287308968",
+      "image": "https://shopgoodwillimages.azureedge.net/production/145/Items/2026-12-12/bfd9ac51-9a11-4458-a77d-9a0fcc2d37ddtrgi_12121.jpg",
+      "price": 14.99,
+      "bids": 0,
+      "end_time": "2026-12-19T19:28:00",
+      "category": "needlepoint",
+      "size": "not verified",
+      "rec": "Watch",
+      "score": 6.29,
+      "why": "needlepoint match | good signs: framed, vintage | men's check: not gendered apparel",
+      "flags": "condition issue mentioned",
+      "size_note": "",
       "new": true
     },
     {
@@ -613,14 +579,14 @@
       "why": "ceramics match | good signs: vintage, vase | men's check: not gendered apparel",
       "flags": "condition issue mentioned",
       "size_note": "",
-      "new": true
+      "new": false
     },
     {
       "id": 286666325,
       "title": "Dansk Designs Denmark IHQ Teak Round Tray Cutting Board Jens Quistgaard 15 In",
       "url": "https://shopgoodwill.com/item/286666325",
       "image": "https://shopgoodwillimages.azureedge.net/production/145/Items/2026-12-07/0c2cc2c9-1615-4fe5-a404-9e40c5bc548etrgi_12071.jpg",
-      "price": 23.27,
+      "price": 33.38,
       "bids": 0,
       "end_time": "2026-12-14T18:20:00",
       "category": "modernism",
@@ -755,7 +721,7 @@
       "id": 287200741,
       "title": "Vintage Large Ceramic Lidded Box Postmodern Geometric Abstract Cube Mexico",
       "url": "https://shopgoodwill.com/item/287200741",
-      "image": "https://shopgoodwillimages.azureedge.net/production/117/Items/2026-12-11/1cc1a94a-7bb1-400d-b614-883f38779785dmin_12111.jpg",
+      "image": "https://shopgoodwillimages.azureedge.net/production/117/Items/2026-12-11/0e3d9f56-f159-469b-b9c4-aa61a1578ae8dmin_12111.jpg",
       "price": 14.99,
       "bids": 0,
       "end_time": "2026-12-18T20:15:00",
@@ -766,7 +732,7 @@
       "why": "postmodern match | good signs: ceramic, geometric | men's check: not gendered apparel",
       "flags": "condition issue mentioned",
       "size_note": "",
-      "new": true
+      "new": false
     },
     {
       "id": 287116529,
@@ -783,14 +749,14 @@
       "why": "postmodern match | good signs: porcelain, swid powell | men's check: not gendered apparel",
       "flags": "condition issue mentioned",
       "size_note": "",
-      "new": true
+      "new": false
     },
     {
       "id": 286930935,
       "title": "Aran Sweater Market 100% Merino Wool Knit Blanket - Made In Ireland",
       "url": "https://shopgoodwill.com/item/286930935",
       "image": "https://shopgoodwillimages.azureedge.net/production/5/Item/2026-12-09/7d6adae6-657a-4b1b-8eed-832650c5f29dbson_12091.jpg",
-      "price": 34.0,
+      "price": 39.0,
       "bids": 0,
       "end_time": "2026-12-14T18:18:00",
       "category": "blankets",
@@ -851,23 +817,6 @@
       "why": "fabric match: alpaca, wool | blanket sizing is not body-fit dependent | men's check: not gendered apparel",
       "flags": "",
       "size_note": "",
-      "new": true
-    },
-    {
-      "id": 286819907,
-      "title": "VIntage Tile Rummy American Mahjong Set HJY Industries in Pierre Cardin Case",
-      "url": "https://shopgoodwill.com/item/286819907",
-      "image": "https://shopgoodwillimages.azureedge.net/production/179/Items/2026-12-08/571120c0-946b-4fcc-8602-152f8c62e4a6pa11_12081.png",
-      "price": 16.0,
-      "bids": 0,
-      "end_time": "2026-12-11T17:04:00",
-      "category": "mahjong",
-      "size": "not verified",
-      "rec": "Watch",
-      "score": 5.86,
-      "why": "mahjong match | good signs: vintage | men's check: not gendered apparel",
-      "flags": "",
-      "size_note": "",
       "new": false
     },
     {
@@ -922,40 +871,6 @@
       "new": false
     },
     {
-      "id": 285808851,
-      "title": "Framed Needlepoint Artwork Rural Farm Scene White Geese Red Barns Silos",
-      "url": "https://shopgoodwill.com/item/285808851",
-      "image": "https://shopgoodwillimages.azureedge.net/production/12/Item/2026-11-29/74f505f1-453a-4758-af90-a42f37d470eauba9_11291.jpg",
-      "price": 19.0,
-      "bids": 0,
-      "end_time": "2026-12-11T16:41:00",
-      "category": "needlepoint",
-      "size": "not verified",
-      "rec": "Watch",
-      "score": 5.86,
-      "why": "needlepoint match | good signs: framed | men's check: not gendered apparel",
-      "flags": "",
-      "size_note": "",
-      "new": false
-    },
-    {
-      "id": 286925265,
-      "title": "Vintage Nativity Scene Needlepoint Stretched Textile Art 18x24 Unsigned",
-      "url": "https://shopgoodwill.com/item/286925265",
-      "image": "https://shopgoodwillimages.azureedge.net/production/54/Items/2026-12-04/1bae05fa-11ad-46da-98f1-117877bbaf90t099_12041.jpg",
-      "price": 7.99,
-      "bids": 0,
-      "end_time": "2026-12-12T06:00:00",
-      "category": "needlepoint",
-      "size": "not verified",
-      "rec": "Watch",
-      "score": 5.86,
-      "why": "needlepoint match | good signs: vintage | men's check: not gendered apparel",
-      "flags": "",
-      "size_note": "",
-      "new": false
-    },
-    {
       "id": 286580873,
       "title": "Peter Ashe Framed Needlepoint Hotel del Coronado California Historic",
       "url": "https://shopgoodwill.com/item/286580873",
@@ -980,23 +895,6 @@
       "price": 14.99,
       "bids": 0,
       "end_time": "2026-12-14T18:02:00",
-      "category": "needlepoint",
-      "size": "not verified",
-      "rec": "Watch",
-      "score": 5.86,
-      "why": "needlepoint match | good signs: framed | men's check: not gendered apparel",
-      "flags": "",
-      "size_note": "",
-      "new": false
-    },
-    {
-      "id": 287031435,
-      "title": "Framed Needlepoint Teddy Bears Tea Party Picture Framery Art Gallery Decor",
-      "url": "https://shopgoodwill.com/item/287031435",
-      "image": "https://shopgoodwillimages.azureedge.net/production/134/Items/2026-11-25/a1005615-b2a5-4874-8584-cb469d44b47beger_11251.jpg",
-      "price": 9.99,
-      "bids": 0,
-      "end_time": "2026-12-14T18:14:00",
       "category": "needlepoint",
       "size": "not verified",
       "rec": "Watch",
@@ -1079,7 +977,7 @@
       "title": "Needlepoint Tapestry w/Fox Hunt w/Rider, Hounds & Fox escaping over a Stone Wall",
       "url": "https://shopgoodwill.com/item/286934951",
       "image": "https://shopgoodwillimages.azureedge.net/production/11/Items/2026-12-09/0a3e3649-0264-4b46-a953-f0038601c75c2026_12091.jpg",
-      "price": 7.99,
+      "price": 9.52,
       "bids": 0,
       "end_time": "2026-12-16T18:12:00",
       "category": "needlepoint",
@@ -1130,7 +1028,7 @@
       "title": "Vintage Nakamichi Cm 100 Condenser Microphone W/ Box Clips & More",
       "url": "https://shopgoodwill.com/item/286802746",
       "image": "https://shopgoodwillimages.azureedge.net/production/376/Items/2026-12-09/98899f14-6c2c-476b-9a82-39f9c207f285gewc_12091.jpg",
-      "price": 15.99,
+      "price": 17.01,
       "bids": 0,
       "end_time": "2026-12-12T18:39:00",
       "category": "audio",
@@ -1147,7 +1045,7 @@
       "title": "Vintage Luxman RX-101 Digital Synthesized AM/FM Stereo Receiver Silver Faceplate",
       "url": "https://shopgoodwill.com/item/286829549",
       "image": "https://shopgoodwillimages.azureedge.net/production/12/Item/2026-12-08/3be48600-0ce3-456a-90e4-d2fcee64dc7btiz9_12081.jpg",
-      "price": 58.0,
+      "price": 67.0,
       "bids": 0,
       "end_time": "2026-12-16T16:49:00",
       "category": "audio",
@@ -1225,6 +1123,23 @@
       "why": "ceramics match | good signs: bowl | men's check: not gendered apparel",
       "flags": "",
       "size_note": "",
+      "new": false
+    },
+    {
+      "id": 287225699,
+      "title": "Vintage Arabia Finland Porcelain Teacup Set Cobalt Blue White UP 14 Marked",
+      "url": "https://shopgoodwill.com/item/287225699",
+      "image": "https://shopgoodwillimages.azureedge.net/production/2/Item/2026-12-11/6607efd2-271f-4688-a9bb-715e0586d5f4gioh_12111.jpg",
+      "price": 9.99,
+      "bids": 0,
+      "end_time": "2026-12-20T18:16:00",
+      "category": "ceramics",
+      "size": "small",
+      "rec": "Watch",
+      "score": 5.86,
+      "why": "ceramics match | good signs: vintage | men's check: not gendered apparel",
+      "flags": "",
+      "size_note": "",
       "new": true
     },
     {
@@ -1259,7 +1174,7 @@
       "why": "modernism match | good signs: art glass | men's check: not gendered apparel",
       "flags": "",
       "size_note": "",
-      "new": true
+      "new": false
     },
     {
       "id": 286868012,
@@ -1300,7 +1215,7 @@
       "title": "Large Natural Amethyst Geode Deep Purple Quartz Crystals Mineral Specimen",
       "url": "https://shopgoodwill.com/item/287088353",
       "image": "https://shopgoodwillimages.azureedge.net/production/339/Item/2026-12-10/e06fe501-a735-4d9d-ad52-76458397f3e0anta_12101.jpg",
-      "price": 17.0,
+      "price": 24.0,
       "bids": 0,
       "end_time": "2026-12-17T18:22:00",
       "category": "crystals",
@@ -1310,7 +1225,7 @@
       "why": "crystals match | good signs: large | men's check: not gendered apparel",
       "flags": "",
       "size_note": "",
-      "new": true
+      "new": false
     },
     {
       "id": 287092406,
@@ -1327,7 +1242,7 @@
       "why": "crystals match | good signs: 4 lbs | men's check: not gendered apparel",
       "flags": "",
       "size_note": "",
-      "new": true
+      "new": false
     },
     {
       "id": 286449155,
@@ -1402,11 +1317,11 @@
       "title": "Vintage Simplex Woollen Mills Asso Plaid Merino Wool Blanket Throw Brown Blue",
       "url": "https://shopgoodwill.com/item/286948527",
       "image": "https://shopgoodwillimages.azureedge.net/production/33/Items/2026-12-09/e1fa4f44-97f6-426a-b89e-b80b9b049ea7gwny_12091.jpg",
-      "price": 13.99,
+      "price": 30.0,
       "bids": 0,
       "end_time": "2026-12-14T19:57:00",
       "category": "blankets",
-      "size": "not verified",
+      "size": "11",
       "rec": "Need measurements",
       "score": 5.57,
       "why": "fabric match: merino, wool | blanket sizing is not body-fit dependent | men's check: not gendered apparel",
@@ -1419,7 +1334,7 @@
       "title": "Vintage Simplex Woollen Mills Asso Plaid Merino Wool Blanket Throw Mustard Blue",
       "url": "https://shopgoodwill.com/item/286942143",
       "image": "https://shopgoodwillimages.azureedge.net/production/33/Items/2026-12-09/4b66f6dc-1658-411b-bd98-abaf9d4caae2gwny_12091.jpg",
-      "price": 27.0,
+      "price": 30.0,
       "bids": 0,
       "end_time": "2026-12-14T20:51:00",
       "category": "blankets",
@@ -1427,40 +1342,6 @@
       "rec": "Need measurements",
       "score": 5.57,
       "why": "fabric match: merino, wool | blanket sizing is not body-fit dependent | men's check: not gendered apparel",
-      "flags": "condition issue mentioned",
-      "size_note": "",
-      "new": false
-    },
-    {
-      "id": 286779634,
-      "title": "Vintage 1941 American Mahjong Game Set w/ Rulebook Hard Shell Case",
-      "url": "https://shopgoodwill.com/item/286779634",
-      "image": "https://shopgoodwillimages.azureedge.net/production/179/Items/2026-12-08/5f23f732-a368-46b1-8a91-520806b01604pa11_12081.png",
-      "price": 460.0,
-      "bids": 0,
-      "end_time": "2026-12-11T17:09:00",
-      "category": "mahjong",
-      "size": "not verified",
-      "rec": "Need measurements",
-      "score": 5.57,
-      "why": "mahjong match | good signs: vintage | men's check: not gendered apparel",
-      "flags": "",
-      "size_note": "",
-      "new": false
-    },
-    {
-      "id": 286813228,
-      "title": "Deluxe Mahjong Game Set by The Games Club London with Wooden Case and Manual",
-      "url": "https://shopgoodwill.com/item/286813228",
-      "image": "https://shopgoodwillimages.azureedge.net/production/178/Item/2026-12-08/b7203bbf-0135-424f-8476-4084fd08375aland_12081.jpg",
-      "price": 26.0,
-      "bids": 0,
-      "end_time": "2026-12-11T17:49:00",
-      "category": "mahjong",
-      "size": "not verified",
-      "rec": "Need measurements",
-      "score": 5.57,
-      "why": "mahjong match | good signs: wooden case | men's check: not gendered apparel",
       "flags": "condition issue mentioned",
       "size_note": "",
       "new": false
@@ -1497,23 +1378,6 @@
       "why": "mahjong match | good signs: vintage | men's check: not gendered apparel",
       "flags": "condition issue mentioned",
       "size_note": "",
-      "new": true
-    },
-    {
-      "id": 286465426,
-      "title": "Needlepoint Wall Art Farmhouse Landscape Country Scene Home Decor",
-      "url": "https://shopgoodwill.com/item/286465426",
-      "image": "https://shopgoodwillimages.azureedge.net/production/134/Items/2026-11-30/0939fe90-2e6f-4f31-98c0-488909e15ab8eger_11301.jpg",
-      "price": 11.99,
-      "bids": 0,
-      "end_time": "2026-12-11T20:19:00",
-      "category": "needlepoint",
-      "size": "not verified",
-      "rec": "Need measurements",
-      "score": 5.57,
-      "why": "needlepoint match | good signs: wall art | men's check: not gendered apparel",
-      "flags": "condition issue mentioned",
-      "size_note": "",
       "new": false
     },
     {
@@ -1521,7 +1385,7 @@
       "title": "Framed Hand-Embroidered Day of the Dead Sugar Skull Needlepoint Art 15in",
       "url": "https://shopgoodwill.com/item/286694313",
       "image": "https://shopgoodwillimages.azureedge.net/production/2/Item/2026-12-07/0329b28d-e645-4e68-9ad3-4457de68fe1friah_12071.jpg",
-      "price": 17.0,
+      "price": 29.99,
       "bids": 0,
       "end_time": "2026-12-14T18:55:00",
       "category": "needlepoint",
@@ -1633,13 +1497,13 @@
       "why": "ceramics match | good signs: pitcher | men's check: not gendered apparel",
       "flags": "condition issue mentioned",
       "size_note": "",
-      "new": true
+      "new": false
     },
     {
       "id": 287054614,
       "title": "Vintage Bennington Potters 1887 Vermont Stoneware Fluted Souffle Baking Dish",
       "url": "https://shopgoodwill.com/item/287054614",
-      "image": "https://shopgoodwillimages.azureedge.net/production/46/Items/2026-12-10/7daec05d-7334-4f81-82b8-359b480f4419tley_12101.jpg",
+      "image": "https://shopgoodwillimages.azureedge.net/production/46/Items/2026-12-11/6677c1a9-23b7-4674-b1f4-a2b3f7f6723dtley_12111.jpg",
       "price": 9.99,
       "bids": 0,
       "end_time": "2026-12-15T20:12:00",
@@ -1701,7 +1565,7 @@
       "why": "modernism match | good signs: vintage | men's check: not gendered apparel",
       "flags": "condition issue mentioned",
       "size_note": "",
-      "new": true
+      "new": false
     },
     {
       "id": 286695943,
@@ -1759,7 +1623,7 @@
       "title": "Natural Red Hematite Quartz Amethyst Crystal Cluster Mineral Specimen 14 lbs",
       "url": "https://shopgoodwill.com/item/286934199",
       "image": "https://shopgoodwillimages.azureedge.net/production/343/Items/2026-12-09/c1640859-0053-4167-afa6-6475f3519eb4sens_12091.jpg",
-      "price": 27.99,
+      "price": 51.0,
       "bids": 0,
       "end_time": "2026-12-16T20:34:00",
       "category": "crystals",
@@ -1806,23 +1670,6 @@
       "new": false
     },
     {
-      "id": 286497760,
-      "title": "Vintage Toscany Ceramic Teapot with Lid White Yellow Band MCM Postmodern",
-      "url": "https://shopgoodwill.com/item/286497760",
-      "image": "https://shopgoodwillimages.azureedge.net/production/29/Items/2026-11-21/d5a32ed8-890a-42f8-bd6a-e8f3f629e9e2port_11211.jpg",
-      "price": 9.99,
-      "bids": 0,
-      "end_time": "2026-12-11T19:29:00",
-      "category": "postmodern",
-      "size": "not verified",
-      "rec": "Need measurements",
-      "score": 5.57,
-      "why": "postmodern match | good signs: ceramic | men's check: not gendered apparel",
-      "flags": "condition issue mentioned",
-      "size_note": "",
-      "new": false
-    },
-    {
       "id": 286708795,
       "title": "Vintage Postmodern Wedge Desk Clock Marbled Finish Quartz Roman Numeral 6 Inch",
       "url": "https://shopgoodwill.com/item/286708795",
@@ -1852,23 +1699,6 @@
       "rec": "Need measurements",
       "score": 5.43,
       "why": "modernism match | good signs: art glass | men's check: not gendered apparel",
-      "flags": "condition issue mentioned",
-      "size_note": "",
-      "new": false
-    },
-    {
-      "id": 286393040,
-      "title": "Nakamichi DR-3 Two-Head Stereo Cassette Deck- Powers On",
-      "url": "https://shopgoodwill.com/item/286393040",
-      "image": "https://shopgoodwillimages.azureedge.net/production/106/Items/2026-12-04/30956d98-f185-4b79-8266-e2dbb72f66b2niew_12041.jpg",
-      "price": 116.0,
-      "bids": 0,
-      "end_time": "2026-12-11T17:49:00",
-      "category": "audio",
-      "size": "not verified",
-      "rec": "Need measurements",
-      "score": 5.43,
-      "why": "audio match | good signs: powers on | men's check: not gendered apparel",
       "flags": "condition issue mentioned",
       "size_note": "",
       "new": false
@@ -1905,7 +1735,7 @@
       "why": "fabric match: mohair | blanket sizing is not body-fit dependent | men's check: not gendered apparel",
       "flags": "",
       "size_note": "",
-      "new": true
+      "new": false
     },
     {
       "id": 286677769,
@@ -1925,28 +1755,11 @@
       "new": false
     },
     {
-      "id": 286424489,
-      "title": "Mahjong Game Set & Instructions Including Case",
-      "url": "https://shopgoodwill.com/item/286424489",
-      "image": "https://shopgoodwillimages.azureedge.net/production/348/Items/2026-12-04/d1415384-bcbc-4847-94b6-4e2e01263326on25_12044.png",
-      "price": 35.0,
-      "bids": 0,
-      "end_time": "2026-12-11T19:07:00",
-      "category": "mahjong",
-      "size": "not verified",
-      "rec": "Need measurements",
-      "score": 5.14,
-      "why": "mahjong match | men's check: not gendered apparel",
-      "flags": "",
-      "size_note": "",
-      "new": false
-    },
-    {
       "id": 287067118,
       "title": "Yellow Mountain Imports Chinese Mahjong Jet Black Set with Case and Accessories",
       "url": "https://shopgoodwill.com/item/287067118",
       "image": "https://shopgoodwillimages.azureedge.net/production/5/Item/2026-12-10/8a765d07-338a-4e81-a3fc-8967c69d3619ooch_12101.jpg",
-      "price": 14.99,
+      "price": 16.0,
       "bids": 0,
       "end_time": "2026-12-15T18:04:00",
       "category": "mahjong",
@@ -1973,7 +1786,7 @@
       "why": "mahjong match | men's check: not gendered apparel",
       "flags": "",
       "size_note": "",
-      "new": true
+      "new": false
     },
     {
       "id": 286924284,
@@ -2007,7 +1820,7 @@
       "why": "needlepoint match | men's check: not gendered apparel",
       "flags": "",
       "size_note": "",
-      "new": true
+      "new": false
     },
     {
       "id": 286786945,
@@ -2027,62 +1840,11 @@
       "new": false
     },
     {
-      "id": 286854446,
-      "title": "Natural Amethyst Crystal Geode Druzy Cathedral Cluster Specimen",
-      "url": "https://shopgoodwill.com/item/286854446",
-      "image": "https://shopgoodwillimages.azureedge.net/production/103/Items/2026-12-08/fa746db0-3a9d-454d-baaf-831001ce57fclist_12081.jpg",
-      "price": 41.0,
-      "bids": 0,
-      "end_time": "2026-12-11T16:54:00",
-      "category": "crystals",
-      "size": "SMALL",
-      "rec": "Need measurements",
-      "score": 5.14,
-      "why": "crystals match | men's check: not gendered apparel",
-      "flags": "",
-      "size_note": "",
-      "new": false
-    },
-    {
-      "id": 286392338,
-      "title": "Framed Geode Crystal Shadow Box Wall Art Gilt Edge Mineral Specimen Decor",
-      "url": "https://shopgoodwill.com/item/286392338",
-      "image": "https://shopgoodwillimages.azureedge.net/production/117/Items/2026-12-04/ccb7d725-4c61-4653-905f-30b201e10ed1dmin_12041.jpg",
-      "price": 14.99,
-      "bids": 0,
-      "end_time": "2026-12-11T19:18:00",
-      "category": "crystals",
-      "size": "not verified",
-      "rec": "Need measurements",
-      "score": 5.14,
-      "why": "crystals match | men's check: not gendered apparel",
-      "flags": "",
-      "size_note": "",
-      "new": false
-    },
-    {
-      "id": 286472914,
-      "title": "Blue Lace Agate Quartz Geode Natural Crystal Specimen Stone",
-      "url": "https://shopgoodwill.com/item/286472914",
-      "image": "https://shopgoodwillimages.azureedge.net/production/127/Items/2026-11-20/a5725419-ae99-4325-9312-527e481b5833yedu_11201.jpg",
-      "price": 10.99,
-      "bids": 0,
-      "end_time": "2026-12-11T19:22:00",
-      "category": "crystals",
-      "size": "not verified",
-      "rec": "Need measurements",
-      "score": 5.14,
-      "why": "crystals match | men's check: not gendered apparel",
-      "flags": "",
-      "size_note": "",
-      "new": false
-    },
-    {
       "id": 287114293,
       "title": "Natural Amethyst Druzy Crystal Geode Cluster Mineral Specimen Decor",
       "url": "https://shopgoodwill.com/item/287114293",
       "image": "https://shopgoodwillimages.azureedge.net/production/103/Items/2026-12-10/e2f3f601-3d60-40a8-823e-a56e63592d05list_12101.jpg",
-      "price": 15.99,
+      "price": 39.0,
       "bids": 0,
       "end_time": "2026-12-13T18:13:00",
       "category": "crystals",
@@ -2092,7 +1854,7 @@
       "why": "crystals match | men's check: not gendered apparel",
       "flags": "",
       "size_note": "",
-      "new": true
+      "new": false
     },
     {
       "id": 286695050,
@@ -2129,21 +1891,21 @@
       "new": false
     },
     {
-      "id": 286441787,
-      "title": "Minerals of North America Framed Display Case with Labeled Specimens",
-      "url": "https://shopgoodwill.com/item/286441787",
-      "image": "https://shopgoodwillimages.azureedge.net/production/3/Item/2026-12-04/cb972084-b354-4a5e-84c3-3468d3793c8bter1_12041.jpg",
-      "price": 12.99,
+      "id": 287253002,
+      "title": "White Selenite Crystal Tower Skyscraper Carved Gypsum Stone Specimen Decor",
+      "url": "https://shopgoodwill.com/item/287253002",
+      "image": "https://shopgoodwillimages.azureedge.net/production/29/Items/2026-11-28/d3e6ab26-f071-462d-9553-b29a482b8cb5port_11281.jpg",
+      "price": 9.99,
       "bids": 0,
-      "end_time": "2026-12-11T18:49:00",
+      "end_time": "2026-12-18T19:06:00",
       "category": "crystals",
-      "size": "not verified",
+      "size": "small",
       "rec": "Need measurements",
       "score": 5.14,
       "why": "crystals match | men's check: not gendered apparel",
       "flags": "",
       "size_note": "",
-      "new": false
+      "new": true
     },
     {
       "id": 286657490,
@@ -2177,6 +1939,57 @@
       "why": "crystals match | men's check: not gendered apparel",
       "flags": "",
       "size_note": "",
+      "new": false
+    },
+    {
+      "id": 287077721,
+      "title": "Decorative Mineral and Geode Specimens with Miniature Metal Miner Figurines",
+      "url": "https://shopgoodwill.com/item/287077721",
+      "image": "https://shopgoodwillimages.azureedge.net/production/8/Item/2026-12-10/885fa56f-e9e7-46f4-99d0-f3c4bfa7c788auer_12101.jpg",
+      "price": 19.99,
+      "bids": 0,
+      "end_time": "2026-12-15T18:28:00",
+      "category": "crystals",
+      "size": "not verified",
+      "rec": "Need measurements",
+      "score": 5.14,
+      "why": "crystals match | men's check: not gendered apparel",
+      "flags": "",
+      "size_note": "",
+      "new": true
+    },
+    {
+      "id": 287087317,
+      "title": "Natural Mahogany Obsidian Rough Volcanic Glass Chunks Raw Mineral Specimens",
+      "url": "https://shopgoodwill.com/item/287087317",
+      "image": "https://shopgoodwillimages.azureedge.net/production/8/Item/2026-12-10/1f3f4b8f-521c-4625-8fa8-8148629f8ecaon42_12101.jpg",
+      "price": 19.99,
+      "bids": 0,
+      "end_time": "2026-12-15T18:52:00",
+      "category": "crystals",
+      "size": "not verified",
+      "rec": "Need measurements",
+      "score": 5.14,
+      "why": "crystals match | men's check: not gendered apparel",
+      "flags": "",
+      "size_note": "",
+      "new": true
+    },
+    {
+      "id": 286959366,
+      "title": "Polished Agate Geode Nodule Half Blue Gray Chalcedony Mineral Rock Specimen",
+      "url": "https://shopgoodwill.com/item/286959366",
+      "image": "https://shopgoodwillimages.azureedge.net/production/27/Items/2026-12-10/a5a1ccc5-fbcf-417c-b5ad-63f4ce5aee95kron_12101.jpg",
+      "price": 10.0,
+      "bids": 0,
+      "end_time": "2026-12-16T19:22:00",
+      "category": "crystals",
+      "size": "not verified",
+      "rec": "Need measurements",
+      "score": 5.14,
+      "why": "crystals match | men's check: not gendered apparel",
+      "flags": "",
+      "size_note": "",
       "new": true
     },
     {
@@ -2184,7 +1997,7 @@
       "title": "NWT Inca Fashions 4x5 Gray Silver Alpaca Blend Sofia Throw",
       "url": "https://shopgoodwill.com/item/286981881",
       "image": "https://shopgoodwillimages.azureedge.net/production/18/Items/2026-12-09/6c892963-5b5a-4017-a54e-1c5e3957922crown_12091.jpg",
-      "price": 9.99,
+      "price": 10.99,
       "bids": 0,
       "end_time": "2026-12-14T19:25:00",
       "category": "blankets",
@@ -2201,7 +2014,7 @@
       "title": "Mahjong Tile Set 80 Piece Tabletop Game With Black Trays Chinese Symbols",
       "url": "https://shopgoodwill.com/item/286695669",
       "image": "https://shopgoodwillimages.azureedge.net/production/73/Items/2026-12-07/45b63f39-205c-42de-8543-7ed7fc30e73fgwco_12071.jpg",
-      "price": 20.18,
+      "price": 27.0,
       "bids": 0,
       "end_time": "2026-12-12T19:52:00",
       "category": "mahjong",
@@ -2252,7 +2065,7 @@
       "title": "925 Mahjong Tile Pendant & Earrings Set 13.69G",
       "url": "https://shopgoodwill.com/item/286969279",
       "image": "https://shopgoodwillimages.azureedge.net/production/43/Items/2026-12-09/7496661c-c4a5-4949-9b6a-8eb3f0b1036dines_12091.jpg",
-      "price": 14.99,
+      "price": 16.0,
       "bids": 0,
       "end_time": "2026-12-16T16:36:00",
       "category": "mahjong",
@@ -2296,14 +2109,14 @@
       "why": "needlepoint match | men's check: not gendered apparel",
       "flags": "condition issue mentioned",
       "size_note": "",
-      "new": true
+      "new": false
     },
     {
       "id": 286825751,
       "title": "Russel Wright Steubenville Cedar Green Bean Pot Covered Casserole With Lid",
       "url": "https://shopgoodwill.com/item/286825751",
       "image": "https://shopgoodwillimages.azureedge.net/production/80/Items/2026-12-08/00123acd-9f1d-4740-94dd-891260fddc93mont_12081.jpg",
-      "price": 9.99,
+      "price": 19.0,
       "bids": 0,
       "end_time": "2026-12-12T19:45:00",
       "category": "ceramics",
@@ -2311,23 +2124,6 @@
       "rec": "Need measurements",
       "score": 4.86,
       "why": "ceramics match | men's check: not gendered apparel",
-      "flags": "condition issue mentioned",
-      "size_note": "",
-      "new": false
-    },
-    {
-      "id": 286405680,
-      "title": "Kosta Boda Samoa Lime Green White Swirl Glass Vase by Anna Ehrner",
-      "url": "https://shopgoodwill.com/item/286405680",
-      "image": "https://shopgoodwillimages.azureedge.net/production/22/Items/2026-12-04/4982ad51-f60c-49e5-98a8-69241caf59a0vera_12041.jpg",
-      "price": 16.89,
-      "bids": 0,
-      "end_time": "2026-12-11T17:00:00",
-      "category": "modernism",
-      "size": "not verified",
-      "rec": "Need measurements",
-      "score": 4.86,
-      "why": "modernism match | men's check: not gendered apparel",
       "flags": "condition issue mentioned",
       "size_note": "",
       "new": false
@@ -2347,7 +2143,7 @@
       "why": "modernism match | men's check: not gendered apparel",
       "flags": "condition issue mentioned",
       "size_note": "",
-      "new": true
+      "new": false
     },
     {
       "id": 286955795,
@@ -2370,7 +2166,7 @@
       "id": 287189671,
       "title": "Kosta Boda Snowball Votive Candle Holder Clear Glass Home Decor",
       "url": "https://shopgoodwill.com/item/287189671",
-      "image": "https://shopgoodwillimages.azureedge.net/production/106/Items/2026-12-11/b872a5f2-993b-4472-8fc9-f444342f6b84ssac_12111.jpg",
+      "image": "https://shopgoodwillimages.azureedge.net/production/106/Items/2026-12-11/f41e10ed-9a00-4f16-9961-923eaa854f59ssac_12111.jpg",
       "price": 9.99,
       "bids": 0,
       "end_time": "2026-12-18T18:18:00",
@@ -2381,7 +2177,7 @@
       "why": "modernism match | men's check: not gendered apparel",
       "flags": "condition issue mentioned",
       "size_note": "",
-      "new": true
+      "new": false
     },
     {
       "id": 287057652,
@@ -2432,7 +2228,7 @@
       "why": "postmodern match | men's check: not gendered apparel",
       "flags": "condition issue mentioned",
       "size_note": "",
-      "new": true
+      "new": false
     }
   ]
 }
