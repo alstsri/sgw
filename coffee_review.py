@@ -82,17 +82,20 @@ def main() -> int:
     today = date.today().isoformat()
     first_run = not prior
 
-    items = dict(prior)
+    # Same order as the website (newest review first): this fetch's 95+
+    # coffees in page order, then older ones that have scrolled off the
+    # pages we read, in the order they were already in.
+    current = []
     for rev in found:
-        if rev["score"] < MIN_SCORE:
+        if rev["score"] < MIN_SCORE or rev["id"] in {c["id"] for c in current}:
             continue
-        old = items.get(rev["id"])
+        old = prior.get(rev["id"])
         rev["first_seen"] = old["first_seen"] if old else today
-        items[rev["id"]] = rev
-    for it in items.values():
+        current.append(rev)
+    seen_now = {c["id"] for c in current}
+    ordered = current + [it for it in prior.values() if it["id"] not in seen_now]
+    for it in ordered:
         it["new"] = not first_run and it["first_seen"] == today
-
-    ordered = sorted(items.values(), key=lambda i: (i["first_seen"], i["score"]), reverse=True)
     OUT.write_text(json.dumps({
         "person": "coffee",
         "source_run": f"coffeereview.com {today}",
