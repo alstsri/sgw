@@ -16,6 +16,16 @@ echo "===== $(date '+%Y-%m-%d %H:%M:%S %Z') daily sweep start ====="
 # Stay current with the remote in case of manual pushes between runs.
 git pull --rebase --autostash origin main >/dev/null 2>&1 || echo "warn: git pull failed (continuing)"
 
+# Coffee Review 95+ check: independent of the SGW sweep, committed and pushed
+# on its own so an SGW outage doesn't hold it back.
+"$PY" "$ROOT/coffee_review.py" 2>&1 | tail -1
+if [ -f docs/data/coffee.json ] && ! git diff --quiet -- docs/data/coffee.json 2>/dev/null \
+   || [ -n "$(git ls-files --others --exclude-standard docs/data/coffee.json)" ]; then
+  git add docs/data/coffee.json
+  git commit -q -m "Coffee Review check [automated]" && \
+    { git push origin main >/dev/null 2>&1 && echo "coffee: pushed" || echo "coffee: push FAILED (commit is local)"; }
+fi
+
 # Run the sweep; verbose output to the detail log.
 if ! "$ROOT/run_sweep.sh" adam >> "$ROOT/cron_detail.log" 2>&1; then
   echo "run_sweep.sh FAILED — not pushing (see cron_detail.log)"

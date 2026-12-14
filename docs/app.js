@@ -3,7 +3,10 @@ const PEOPLE = [
   { key: "adam", label: "Adam" },
   { key: "adam_finds", label: "Adam · Finds" },
   { key: "marissa", label: "Marissa" },
+  { key: "coffee", label: "Coffee Review" },
 ];
+// Data sets that are review lists (no auctions): coffee.json has kind "reviews".
+const isReviews = () => state.data && state.data.kind === "reviews";
 // In the Finds set there's nothing to measure: the middle tier means "maybe".
 const isFinds = () => state.person.endsWith("_finds");
 const midLabel = () => (isFinds() ? "Maybe" : "Measure");
@@ -97,10 +100,47 @@ function card(item) {
   return a;
 }
 
+// Coffee Review card: roaster logo, score, coffee, roaster, price, date.
+function reviewCard(item) {
+  const a = document.createElement("a");
+  a.className = "card review";
+  a.href = item.url;
+  a.target = "_blank";
+  a.rel = "noopener";
+  a.innerHTML = `
+    <div class="imgwrap">
+      ${item.image ? `<img loading="lazy" src="${item.image}" alt="" />` : ""}
+      <span class="badge review-score">${item.score}</span>
+      ${item.new ? `<span class="new-star" title="New since the last check">★</span>` : ""}
+    </div>
+    <div class="body">
+      <div class="title">${item.title}</div>
+      <div class="roaster">${item.roaster}</div>
+      <div class="row">
+        <span class="price">${item.price || "—"}</span>
+        <span class="row-right">
+          <span class="bids">${item.review_date}</span>
+          <button class="heart ${favorites.has(item.id) ? "active" : ""}" data-id="${item.id}" aria-label="Save for later">♥</button>
+        </span>
+      </div>
+    </div>`;
+  return a;
+}
+
+function renderReviews(grid) {
+  let items = state.data.items.slice();
+  if (state.rec === "new") items = items.filter((it) => it.new);
+  else if (state.rec === "fav") items = items.filter((it) => favorites.has(it.id));
+  $("#meta").textContent = `${items.length} coffees at 95+ · ${state.data.source_run}`;
+  if (!items.length) { grid.innerHTML = '<div class="empty">Nothing here yet.</div>'; return; }
+  for (const it of items) grid.appendChild(reviewCard(it));
+}
+
 function render() {
   const grid = $("#grid");
   grid.innerHTML = "";
   if (!state.data) { grid.innerHTML = '<div class="empty">Loading…</div>'; return; }
+  if (isReviews()) return renderReviews(grid);
   let items = state.data.items.slice();
   // Hide already-ended listings
   items = items.filter((it) => !fmtCountdown(it.end_time).ended);
@@ -129,6 +169,12 @@ async function load(person) {
   state.type = "all";
   const mid = document.querySelector('#filters [data-rec="Need measurements"]');
   if (mid) mid.textContent = midLabel();
+  // Review sets have no Buy/Watch tiers, types or end times.
+  document.body.classList.toggle("reviews-mode", isReviews());
+  if (isReviews() && !["all", "new", "fav"].includes(state.rec)) {
+    state.rec = "all";
+    $("#filters").querySelectorAll("button").forEach((x) => x.classList.toggle("active", x.dataset.rec === "all"));
+  }
   buildTypes();
   render();
 }
@@ -172,7 +218,8 @@ $("#grid").addEventListener("click", (e) => {
   if (!btn) return;
   e.preventDefault();
   e.stopPropagation();
-  toggleFavorite(Number(btn.dataset.id));
+  const raw = btn.dataset.id;
+  toggleFavorite(/^\d+$/.test(raw) ? Number(raw) : raw);
   render();
 });
 
