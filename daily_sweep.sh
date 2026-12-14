@@ -16,13 +16,15 @@ echo "===== $(date '+%Y-%m-%d %H:%M:%S %Z') daily sweep start ====="
 # Stay current with the remote in case of manual pushes between runs.
 git pull --rebase --autostash origin main >/dev/null 2>&1 || echo "warn: git pull failed (continuing)"
 
-# Coffee Review 95+ check: independent of the SGW sweep, committed and pushed
+# Coffee Review 95+ check and roaster drops: independent of the SGW sweep, committed and pushed
 # on its own so an SGW outage doesn't hold it back.
 "$PY" "$ROOT/coffee_review.py" 2>&1 | tail -1
-if [ -f docs/data/coffee.json ] && ! git diff --quiet -- docs/data/coffee.json 2>/dev/null \
-   || [ -n "$(git ls-files --others --exclude-standard docs/data/coffee.json)" ]; then
-  git add docs/data/coffee.json
-  git commit -q -m "Coffee Review check [automated]" && \
+"$PY" "$ROOT/roaster_drops.py" 2>&1 | tail -1
+COFFEE_FILES="docs/data/coffee.json docs/data/drops.json"
+if ! git diff --quiet -- $COFFEE_FILES 2>/dev/null \
+   || [ -n "$(git ls-files --others --exclude-standard $COFFEE_FILES)" ]; then
+  git add $COFFEE_FILES
+  git commit -q -m "Coffee Review + roaster drops check [automated]" && \
     { git push origin main >/dev/null 2>&1 && echo "coffee: pushed" || echo "coffee: push FAILED (commit is local)"; }
 fi
 

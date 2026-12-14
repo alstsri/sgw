@@ -4,9 +4,11 @@ const PEOPLE = [
   { key: "adam_finds", label: "Adam · Finds" },
   { key: "marissa", label: "Marissa" },
   { key: "coffee", label: "Coffee Review" },
+  { key: "drops", label: "Roaster Drops" },
 ];
-// Data sets that are review lists (no auctions): coffee.json has kind "reviews".
-const isReviews = () => state.data && state.data.kind === "reviews";
+// Non-auction sets: coffee.json (kind "reviews") and drops.json (kind "drops").
+const isReviews = () => state.data && ["reviews", "drops"].includes(state.data.kind);
+const isDrops = () => state.data && state.data.kind === "drops";
 // In the Finds set there's nothing to measure: the middle tier means "maybe".
 const isFinds = () => state.person.endsWith("_finds");
 const midLabel = () => (isFinds() ? "Maybe" : "Measure");
@@ -127,13 +129,48 @@ function reviewCard(item) {
   return a;
 }
 
+// Roaster Drops card: bag photo, roaster, coffee, price, rare-lot badge.
+function dropCard(item) {
+  const a = document.createElement("a");
+  a.className = "card drop";
+  a.href = item.url;
+  a.target = "_blank";
+  a.rel = "noopener";
+  a.innerHTML = `
+    <div class="imgwrap">
+      ${item.image ? `<img loading="lazy" src="${item.image}" alt="" />` : ""}
+      ${item.rare ? `<span class="badge rare">rare</span>` : ""}
+      ${item.new ? `<span class="new-star" title="New since the last check">★</span>` : ""}
+    </div>
+    <div class="body">
+      <div class="title">${item.title}</div>
+      <div class="roaster">${item.roaster}</div>
+      <div class="row">
+        <span class="price">${item.price || "—"}</span>
+        <span class="row-right">
+          <span class="bids">${item.first_seen ? "seen " + item.first_seen.slice(5) : ""}</span>
+          <button class="heart ${favorites.has(item.id) ? "active" : ""}" data-id="${item.id}" aria-label="Save for later">♥</button>
+        </span>
+      </div>
+    </div>`;
+  return a;
+}
+
 function renderReviews(grid) {
   let items = state.data.items.slice();
   if (state.rec === "new") items = items.filter((it) => it.new);
   else if (state.rec === "fav") items = items.filter((it) => favorites.has(it.id));
-  $("#meta").textContent = `${items.length} coffees at 95+ · ${state.data.source_run}`;
+  if (isDrops()) {
+    if (state.type === "rare") items = items.filter((it) => it.rare);
+    else if (state.type !== "all") items = items.filter((it) => it.roaster === state.type);
+    const failed = Object.entries(state.data.status || {}).filter(([, v]) => v.startsWith("failed")).map(([k]) => k);
+    $("#meta").textContent = `${items.length} coffees in stock · ${state.data.source_run}` +
+      (failed.length ? ` · couldn't reach: ${failed.join(", ")}` : "");
+  } else {
+    $("#meta").textContent = `${items.length} coffees at 95+ · ${state.data.source_run}`;
+  }
   if (!items.length) { grid.innerHTML = '<div class="empty">Nothing here yet.</div>'; return; }
-  for (const it of items) grid.appendChild(reviewCard(it));
+  for (const it of items) grid.appendChild(isDrops() ? dropCard(it) : reviewCard(it));
 }
 
 function render() {
@@ -171,6 +208,7 @@ async function load(person) {
   if (mid) mid.textContent = midLabel();
   // Review sets have no Buy/Watch tiers, types or end times.
   document.body.classList.toggle("reviews-mode", isReviews());
+  document.body.classList.toggle("drops-mode", isDrops());
   if (isReviews() && !["all", "new", "fav"].includes(state.rec)) {
     state.rec = "all";
     $("#filters").querySelectorAll("button").forEach((x) => x.classList.toggle("active", x.dataset.rec === "all"));
@@ -182,6 +220,18 @@ async function load(person) {
 function buildTypes() {
   const wrap = $("#types");
   wrap.innerHTML = "";
+  if (isDrops()) {
+    // Filter drops by roaster, plus a "Rare lots" shortcut.
+    const roasters = [...new Set(state.data.items.map((it) => it.roaster))];
+    [["all", "All roasters"], ["rare", "Rare lots"], ...roasters.map((r) => [r, r])].forEach(([k, label], i) => {
+      const b = document.createElement("button");
+      b.textContent = label;
+      b.dataset.type = k;
+      if (i === 0) b.className = "active";
+      wrap.appendChild(b);
+    });
+    return;
+  }
   const present = new Set((state.data.items || []).map((it) => typeOf(it.category)));
   const order = ["Shoes", "Clothing", ...Object.values(FIND_TYPES)].filter((t) => present.has(t));
   if (order.length < 2) return; // no point showing one button

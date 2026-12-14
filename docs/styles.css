@@ -96,6 +96,9 @@ footer { color: var(--muted); font-size: 12px; text-align: center; padding: 16px
 .card.review img { object-fit: contain; padding: 18%; box-sizing: border-box; }
 .badge.review-score { background: #b66611; font-size: 15px; font-weight: 700; }
 .roaster { font-size: 11px; color: var(--muted); margin-top: 2px; }
-body.reviews-mode #sort, body.reviews-mode #types,
+body.reviews-mode #sort,
 body.reviews-mode #filters [data-rec="Buy"], body.reviews-mode #filters [data-rec="Watch"],
 body.reviews-mode #filters [data-rec="Need measurements"] { display: none; }
+.card.drop .imgwrap { background: #fff; }
+.badge.rare { background: #7a4fb5; }
+body.reviews-mode:not(.drops-mode) #types { display: none; }
