@@ -1,18 +1,42 @@
 {
   "person": "drops",
   "kind": "drops",
-  "source_run": "roaster shops 2026-12-15",
+  "source_run": "roaster shops 2026-12-16",
   "status": {
-    "JBC": "ok (18)",
-    "Black & White": "ok (9)",
+    "JBC": "ok (17)",
+    "Black & White": "ok (8)",
     "George Howell": "ok (25)",
     "Heart": "ok (13)",
-    "Moonwake": "ok (19)",
+    "Moonwake": "ok (21)",
     "Sey": "ok (3)",
-    "Hydrangea": "ok (26)"
+    "Hydrangea": "ok (25)"
   },
-  "count": 113,
+  "count": 112,
   "items": [
+    {
+      "id": "moonwakecoffeeroasters.com:11102769152284",
+      "roaster": "Moonwake",
+      "title": "Tabaco Pampa - Richard Chavez - Washed SL9 - Peru",
+      "url": "https://moonwakecoffeeroasters.com/products/tabaco-pampa-richard-chavez-washed-sl9-peru",
+      "image": "https://cdn.shopify.com/s/files/1/0745/4199/0172/files/FF_TabacoPampaWashedSL9.png?v=1796263585",
+      "price": "$32.00",
+      "published": "2026-12-02",
+      "rare": true,
+      "first_seen": "2026-12-16",
+      "new": true
+    },
+    {
+      "id": "moonwakecoffeeroasters.com:11093683634460",
+      "roaster": "Moonwake",
+      "title": "Sierra Morena - Wilson Alba - Washed Pink Bourbon - Colombia",
+      "url": "https://moonwakecoffeeroasters.com/products/sierra-morena-wilson-alba-washed-pink-bourbon-colombia",
+      "image": "https://cdn.shopify.com/s/files/1/0745/4199/0172/files/FF_SierraMorenaWashedPinkBourbon.png?v=1795676656",
+      "price": "$27.00",
+      "published": "2026-11-27",
+      "rare": true,
+      "first_seen": "2026-12-16",
+      "new": true
+    },
     {
       "id": "hydrangea.coffee:15656532574530",
       "roaster": "Hydrangea",
@@ -23,7 +47,7 @@
       "published": "2026-12-14",
       "rare": true,
       "first_seen": "2026-12-15",
-      "new": true
+      "new": false
     },
     {
       "id": "hydrangea.coffee:10335770181954",
@@ -35,7 +59,7 @@
       "published": "2026-12-14",
       "rare": false,
       "first_seen": "2026-12-15",
-      "new": true
+      "new": false
     },
     {
       "id": "hydrangea.coffee:15580404285762",
@@ -47,7 +71,7 @@
       "published": "2026-12-14",
       "rare": false,
       "first_seen": "2026-12-15",
-      "new": true
+      "new": false
     },
     {
       "id": "hydrangea.coffee:15397626347842",
@@ -59,7 +83,7 @@
       "published": "2026-12-14",
       "rare": true,
       "first_seen": "2026-12-15",
-      "new": true
+      "new": false
     },
     {
       "id": "hydrangea.coffee:10402896806210",
@@ -71,7 +95,7 @@
       "published": "2026-12-14",
       "rare": true,
       "first_seen": "2026-12-15",
-      "new": true
+      "new": false
     },
     {
       "id": "hydrangea.coffee:15508022133058",
@@ -83,7 +107,7 @@
       "published": "2026-11-08",
       "rare": false,
       "first_seen": "2026-12-15",
-      "new": true
+      "new": false
     },
     {
       "id": "hydrangea.coffee:10235674722626",
@@ -95,7 +119,7 @@
       "published": "2026-10-12",
       "rare": true,
       "first_seen": "2026-12-15",
-      "new": true
+      "new": false
     },
     {
       "id": "blackwhiteroasters.com:10207077400889",
@@ -107,7 +131,7 @@
       "published": "2026-08-12",
       "rare": true,
       "first_seen": "2026-12-15",
-      "new": true
+      "new": false
     },
     {
       "id": "jbccoffeeroasters.com:244214",
@@ -119,18 +143,6 @@
       "published": "",
       "rare": false,
       "first_seen": "2026-12-15",
-      "new": true
-    },
-    {
-      "id": "hydrangea.coffee:15656482341186",
-      "roaster": "Hydrangea",
-      "title": "[Rested] Typica - Natural - Volcan Azul",
-      "url": "https://hydrangea.coffee/products/rested-typica-natural-volcan-azul",
-      "image": "https://cdn.shopify.com/s/files/1/0693/6887/3282/files/Volcan_Azul_Typica_Natural_Plum_Jam_Blueberry_Fig.jpg?v=1795657458",
-      "price": "$23.00",
-      "published": "2026-12-14",
-      "rare": false,
-      "first_seen": "2026-12-14",
       "new": false
     },
     {
@@ -782,18 +794,6 @@
       "new": false
     },
     {
-      "id": "blackwhiteroasters.com:10246010044729",
-      "roaster": "Black & White",
-      "title": "Pedro Sagastume - Gesha (2 bag sub only)",
-      "url": "https://blackwhiteroasters.com/products/r-pedro-sagastume-gesha-2-bag-sub-only",
-      "image": "https://cdn.shopify.com/s/files/1/2988/2574/files/PedroSagastume_Gesha_onlinecard_4x_3.png?v=1782760031",
-      "price": "$28.00",
-      "published": "2026-06-25",
-      "rare": true,
-      "first_seen": "2026-12-14",
-      "new": false
-    },
-    {
       "id": "moonwakecoffeeroasters.com:10853824135452",
       "roaster": "Moonwake",
       "title": "Granja Paraiso 92 - Wilton Benitez - Lager Gesha - Colombia",
@@ -1304,18 +1304,6 @@
       "url": "https://jbccoffeeroasters.com/product/bella-carmona-2026/",
       "image": "https://jbccoffeeroasters.com/wp-content/uploads/2025/07/Bella-Carmona-2025-1.png",
       "price": "$24.00",
-      "published": "",
-      "rare": false,
-      "first_seen": "2026-12-14",
-      "new": false
-    },
-    {
-      "id": "jbccoffeeroasters.com:199872",
-      "roaster": "JBC",
-      "title": "Merry & Bright",
-      "url": "https://jbccoffeeroasters.com/product/merry-bright-2026/",
-      "image": "https://jbccoffeeroasters.com/wp-content/uploads/2024/11/Merry-Bright-2026-flavor-notes.png",
-      "price": "$18.00",
       "published": "",
       "rare": false,
       "first_seen": "2026-12-14",
