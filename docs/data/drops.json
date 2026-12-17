@@ -1,18 +1,66 @@
 {
   "person": "drops",
   "kind": "drops",
-  "source_run": "roaster shops 2026-12-16",
+  "source_run": "roaster shops 2026-12-17",
   "status": {
-    "JBC": "ok (17)",
+    "JBC": "ok (16)",
     "Black & White": "ok (8)",
     "George Howell": "ok (25)",
-    "Heart": "ok (13)",
-    "Moonwake": "ok (21)",
+    "Heart": "ok (12)",
+    "Moonwake": "ok (25)",
     "Sey": "ok (3)",
-    "Hydrangea": "ok (25)"
+    "Hydrangea": "ok (24)"
   },
-  "count": 112,
+  "count": 113,
   "items": [
+    {
+      "id": "moonwakecoffeeroasters.com:11127134388508",
+      "roaster": "Moonwake",
+      "title": "Bugoyi Station - Smallholder Farmers - Anaerobic Honey Red Bourbon - Rwanda",
+      "url": "https://moonwakecoffeeroasters.com/products/bugoyi-station-smallholder-farmers-anaerobic-honey-red-bourbon-rwanda",
+      "image": "https://cdn.shopify.com/s/files/1/0745/4199/0172/files/FF_Bugoyi_Station_Anaerobic_Honey_Red_Bourbon_web_and_social.png?v=1797464337",
+      "price": "$26.00",
+      "published": "2026-12-17",
+      "rare": true,
+      "first_seen": "2026-12-17",
+      "new": true
+    },
+    {
+      "id": "moonwakecoffeeroasters.com:11127132979484",
+      "roaster": "Moonwake",
+      "title": "Alo Safo Station - Tamiru Tadesse - Zero Fermentation Washed 74158 - Ethiopia",
+      "url": "https://moonwakecoffeeroasters.com/products/alo-safo-station-tamiru-tadesse-zero-fermentation-washed-74158-ethiopia",
+      "image": "https://cdn.shopify.com/s/files/1/0745/4199/0172/files/Nova_Alo_Safo_Station_Zero_Fermentation_Washed_web_and_social.png?v=1797464077",
+      "price": "$36.00",
+      "published": "2026-12-17",
+      "rare": true,
+      "first_seen": "2026-12-17",
+      "new": true
+    },
+    {
+      "id": "moonwakecoffeeroasters.com:11127130161436",
+      "roaster": "Moonwake",
+      "title": "La Laja - James Fern\u00e1ndez - Mosto Thermal Shock SL28 - Colombia",
+      "url": "https://moonwakecoffeeroasters.com/products/la-laja-james-fernandez-mosto-thermal-shock-sl28-colombia",
+      "image": "https://cdn.shopify.com/s/files/1/0745/4199/0172/files/Expl_La_Laja_Mosto_Thermal_Shock_SL28_web_and_social.png?v=1797463621",
+      "price": "$30.00",
+      "published": "2026-12-17",
+      "rare": true,
+      "first_seen": "2026-12-17",
+      "new": true
+    },
+    {
+      "id": "moonwakecoffeeroasters.com:11102774722844",
+      "roaster": "Moonwake",
+      "title": "Hacienda La Papaya - Juan Pe\u00f1a - Washed Sidra - Ecuador",
+      "url": "https://moonwakecoffeeroasters.com/products/hacienda-la-papaya-juan-pena-washed-sidra-ecuador",
+      "image": "https://cdn.shopify.com/s/files/1/0745/4199/0172/files/FF_Hacienda_La_Papaya_Washed_Sidra.png?v=1796264212",
+      "price": "$35.00",
+      "published": "2026-12-02",
+      "rare": true,
+      "first_seen": "2026-12-17",
+      "new": true
+    },
     {
       "id": "moonwakecoffeeroasters.com:11102769152284",
       "roaster": "Moonwake",
@@ -23,7 +71,7 @@
       "published": "2026-12-02",
       "rare": true,
       "first_seen": "2026-12-16",
-      "new": true
+      "new": false
     },
     {
       "id": "moonwakecoffeeroasters.com:11093683634460",
@@ -35,7 +83,7 @@
       "published": "2026-11-27",
       "rare": true,
       "first_seen": "2026-12-16",
-      "new": true
+      "new": false
     },
     {
       "id": "hydrangea.coffee:15656532574530",
@@ -56,18 +104,6 @@
       "url": "https://hydrangea.coffee/products/rested-maracaturra-washed-finca-el-socorro-05-17",
       "image": "https://cdn.shopify.com/s/files/1/0693/6887/3282/files/Nougat_Apple_ChamomileFlowers.jpg?v=1777717634",
       "price": "$23.00",
-      "published": "2026-12-14",
-      "rare": false,
-      "first_seen": "2026-12-15",
-      "new": false
-    },
-    {
-      "id": "hydrangea.coffee:15580404285762",
-      "roaster": "Hydrangea",
-      "title": "[Rested] Landrace - Natural - Hamasho",
-      "url": "https://hydrangea.coffee/products/rested-landrace-natural-hamasho",
-      "image": "https://cdn.shopify.com/s/files/1/0693/6887/3282/files/HamiMelon_PasionFruit_Blueberries_f18e7094-388a-46ea-9bf9-e507410fa724.jpg?v=1795302419",
-      "price": "$24.00",
       "published": "2026-12-14",
       "rare": false,
       "first_seen": "2026-12-15",
@@ -286,18 +322,6 @@
       "price": "$24.00",
       "published": "2026-12-07",
       "rare": false,
-      "first_seen": "2026-12-14",
-      "new": false
-    },
-    {
-      "id": "heartroasters.com:15363345907953",
-      "roaster": "Heart",
-      "title": "Honduras Benjamin Paz Gesha",
-      "url": "https://heartroasters.com/products/honduras-benjamin-paz",
-      "image": "https://cdn.shopify.com/s/files/1/0261/3485/files/BenjaminPazGesha_2026_OnlineImage_2.jpg?v=1796401532",
-      "price": "$33.00",
-      "published": "2026-12-07",
-      "rare": true,
       "first_seen": "2026-12-14",
       "new": false
     },
@@ -1196,18 +1220,6 @@
       "url": "https://jbccoffeeroasters.com/product/wilton-benitez-chiroso/",
       "image": "https://jbccoffeeroasters.com/wp-content/uploads/2026/09/WB-Chiroso.png",
       "price": "$28.00",
-      "published": "",
-      "rare": false,
-      "first_seen": "2026-12-14",
-      "new": false
-    },
-    {
-      "id": "jbccoffeeroasters.com:244185",
-      "roaster": "JBC",
-      "title": "Solomon Hameso Boku Natural",
-      "url": "https://jbccoffeeroasters.com/product/solomon-hameso-boku-natural/",
-      "image": "https://jbccoffeeroasters.com/wp-content/uploads/2026/08/Solomon-Hameso-Natural-Ethiopia.png",
-      "price": "$30.00",
       "published": "",
       "rare": false,
       "first_seen": "2026-12-14",
