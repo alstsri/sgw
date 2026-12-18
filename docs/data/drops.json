@@ -1,18 +1,90 @@
 {
   "person": "drops",
   "kind": "drops",
-  "source_run": "roaster shops 2026-12-17",
+  "source_run": "roaster shops 2026-12-18",
   "status": {
-    "JBC": "ok (16)",
+    "JBC": "ok (15)",
     "Black & White": "ok (8)",
     "George Howell": "ok (25)",
-    "Heart": "ok (12)",
+    "Heart": "ok (13)",
     "Moonwake": "ok (25)",
-    "Sey": "ok (3)",
+    "Sey": "ok (8)",
     "Hydrangea": "ok (24)"
   },
-  "count": 113,
+  "count": 118,
   "items": [
+    {
+      "id": "seycoffee.com:15617901134078",
+      "roaster": "Sey",
+      "title": "2026 William Cuellar; El Recreo, New Season - Colombia",
+      "url": "https://seycoffee.com/products/2026-william-cuellar-el-recreo-new-season-colombia",
+      "image": "https://cdn.shopify.com/s/files/1/0002/6352/0281/files/2026_William_Cuellar_El_Recreo_-_New_Season_-_Colombia.png?v=1797544925",
+      "price": "$26.00",
+      "published": "2026-12-17",
+      "rare": true,
+      "first_seen": "2026-12-18",
+      "new": true
+    },
+    {
+      "id": "seycoffee.com:15617898807550",
+      "roaster": "Sey",
+      "title": "2026 Paulino Quintero; Las Brisas, New Season - Colombia",
+      "url": "https://seycoffee.com/products/2026-paulino-quintero-las-brisas-new-season-colombia",
+      "image": "https://cdn.shopify.com/s/files/1/0002/6352/0281/files/2026_Paulino_Quintero_Las_Brisas_-_New_Season_-_Colombia.png?v=1797544680",
+      "price": "$26.50",
+      "published": "2026-12-17",
+      "rare": false,
+      "first_seen": "2026-12-18",
+      "new": true
+    },
+    {
+      "id": "seycoffee.com:15617894875390",
+      "roaster": "Sey",
+      "title": "2026 Kanzu; Lot #21 - Rwanda",
+      "url": "https://seycoffee.com/products/2026-kanzu-lot-21-rwanda",
+      "image": "https://cdn.shopify.com/s/files/1/0002/6352/0281/files/2026_Kanzu_Lot_21_-_Rwanda.png?v=1797544411",
+      "price": "$24.50",
+      "published": "2026-12-17",
+      "rare": false,
+      "first_seen": "2026-12-18",
+      "new": true
+    },
+    {
+      "id": "seycoffee.com:15617879867646",
+      "roaster": "Sey",
+      "title": "2026 Pepe & Family; Finca Soledad, Sidra Wave - Ecuador",
+      "url": "https://seycoffee.com/products/2026-pepe-family-finca-soledad-sidra-wave-ecuador",
+      "image": "https://cdn.shopify.com/s/files/1/0002/6352/0281/files/2026_Pepe_Family_Finca_Soledad_Sidra_Wave_-_Ecuador.png?v=1797543231",
+      "price": "$50.00",
+      "published": "2026-12-17",
+      "rare": true,
+      "first_seen": "2026-12-18",
+      "new": true
+    },
+    {
+      "id": "seycoffee.com:15464651718910",
+      "roaster": "Sey",
+      "title": "2026 Pepe Jijon; Finca Soledad, TyOxy - Ecuador",
+      "url": "https://seycoffee.com/products/2026-pepe-jijon-finca-soledad-tyoxy-ecuador",
+      "image": "https://cdn.shopify.com/s/files/1/0002/6352/0281/files/2026PepeJijon_FincaSoledad_Tyoxy-Ecuador_bb4f506a-b118-47b7-b2bc-0338effc77bf.png?v=1793221585",
+      "price": "$70.00",
+      "published": "2026-12-17",
+      "rare": false,
+      "first_seen": "2026-12-18",
+      "new": true
+    },
+    {
+      "id": "heartroasters.com:15363345907953",
+      "roaster": "Heart",
+      "title": "Honduras Benjamin Paz Gesha",
+      "url": "https://heartroasters.com/products/honduras-benjamin-paz",
+      "image": "https://cdn.shopify.com/s/files/1/0261/3485/files/BenjaminPazGesha_2026_OnlineImage_2.jpg?v=1796401532",
+      "price": "$33.00",
+      "published": "2026-12-07",
+      "rare": true,
+      "first_seen": "2026-12-18",
+      "new": true
+    },
     {
       "id": "moonwakecoffeeroasters.com:11127134388508",
       "roaster": "Moonwake",
@@ -23,7 +95,7 @@
       "published": "2026-12-17",
       "rare": true,
       "first_seen": "2026-12-17",
-      "new": true
+      "new": false
     },
     {
       "id": "moonwakecoffeeroasters.com:11127132979484",
@@ -35,7 +107,7 @@
       "published": "2026-12-17",
       "rare": true,
       "first_seen": "2026-12-17",
-      "new": true
+      "new": false
     },
     {
       "id": "moonwakecoffeeroasters.com:11127130161436",
@@ -47,7 +119,7 @@
       "published": "2026-12-17",
       "rare": true,
       "first_seen": "2026-12-17",
-      "new": true
+      "new": false
     },
     {
       "id": "moonwakecoffeeroasters.com:11102774722844",
@@ -59,7 +131,7 @@
       "published": "2026-12-02",
       "rare": true,
       "first_seen": "2026-12-17",
-      "new": true
+      "new": false
     },
     {
       "id": "moonwakecoffeeroasters.com:11102769152284",
@@ -738,7 +810,7 @@
       "roaster": "Hydrangea",
       "title": "Hydrangea Drops",
       "url": "https://hydrangea.coffee/products/sub",
-      "image": "https://cdn.shopify.com/s/files/1/0693/6887/3282/files/Pineapple_Jakot_SilverNeedle_1.jpg?v=1750445940",
+      "image": "https://cdn.shopify.com/s/files/1/0693/6887/3282/files/El_Socorro_Orange_Gesha_Artwork.jpg?v=1797303300",
       "price": "$31.00",
       "published": "2026-09-14",
       "rare": true,
@@ -1214,12 +1286,12 @@
       "new": false
     },
     {
-      "id": "jbccoffeeroasters.com:238168",
+      "id": "jbccoffeeroasters.com:244106",
       "roaster": "JBC",
-      "title": "Wilton Benitez Chiroso",
-      "url": "https://jbccoffeeroasters.com/product/wilton-benitez-chiroso/",
-      "image": "https://jbccoffeeroasters.com/wp-content/uploads/2026/09/WB-Chiroso.png",
-      "price": "$28.00",
+      "title": "Faiber Bolanos",
+      "url": "https://jbccoffeeroasters.com/product/faiber-bolanos/",
+      "image": "https://jbccoffeeroasters.com/wp-content/uploads/2026/10/Faiber-Bolanos-Colombia.png",
+      "price": "$30.00",
       "published": "",
       "rare": false,
       "first_seen": "2026-12-14",
@@ -1232,18 +1304,6 @@
       "url": "https://jbccoffeeroasters.com/product/el-venado-sl-28-white-honey-2026/",
       "image": "https://jbccoffeeroasters.com/wp-content/uploads/2026/09/El-Venado-2026.png",
       "price": "$26.00",
-      "published": "",
-      "rare": false,
-      "first_seen": "2026-12-14",
-      "new": false
-    },
-    {
-      "id": "jbccoffeeroasters.com:244106",
-      "roaster": "JBC",
-      "title": "Faiber Bolanos",
-      "url": "https://jbccoffeeroasters.com/product/faiber-bolanos/",
-      "image": "https://jbccoffeeroasters.com/wp-content/uploads/2026/10/Faiber-Bolanos-Colombia.png",
-      "price": "$30.00",
       "published": "",
       "rare": false,
       "first_seen": "2026-12-14",
