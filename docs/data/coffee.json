@@ -1,6 +1,6 @@
 {
   "person": "coffee",
-  "source_run": "coffeereview.com 2026-12-18",
+  "source_run": "coffeereview.com 2026-12-19",
   "kind": "reviews",
   "count": 23,
   "items": [
@@ -14,7 +14,7 @@
       "price": "$28.00/12 ounces",
       "image": "https://www.coffeereview.com/wp-content/uploads/2019/07/Red-Rooster-Circle-Logo-copy-150x150.jpg",
       "first_seen": "2026-12-18",
-      "new": true
+      "new": false
     },
     {
       "id": "https://www.coffeereview.com/review/costa-rica-las-lajas-yellow-diamond-honey/",

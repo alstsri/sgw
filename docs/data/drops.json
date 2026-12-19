@@ -1,9 +1,9 @@
 {
   "person": "drops",
   "kind": "drops",
-  "source_run": "roaster shops 2026-12-18",
+  "source_run": "roaster shops 2026-12-19",
   "status": {
-    "JBC": "ok (15)",
+    "JBC": "ok (14)",
     "Black & White": "ok (8)",
     "George Howell": "ok (25)",
     "Heart": "ok (13)",
@@ -11,8 +11,20 @@
     "Sey": "ok (8)",
     "Hydrangea": "ok (24)"
   },
-  "count": 118,
+  "count": 117,
   "items": [
+    {
+      "id": "georgehowellcoffee.com:9404786442475",
+      "roaster": "George Howell",
+      "title": "Llaqta Pata, Peru",
+      "url": "https://georgehowellcoffee.com/products/llaqta-pata-peru",
+      "image": "https://cdn.shopify.com/s/files/1/0550/4119/6267/files/GHC_4ozPeruLlaqtaPataCoE_1126.png?v=1776172400",
+      "price": "$65.00",
+      "published": "2026-05-13",
+      "rare": true,
+      "first_seen": "2026-12-19",
+      "new": true
+    },
     {
       "id": "seycoffee.com:15617901134078",
       "roaster": "Sey",
@@ -23,7 +35,7 @@
       "published": "2026-12-17",
       "rare": true,
       "first_seen": "2026-12-18",
-      "new": true
+      "new": false
     },
     {
       "id": "seycoffee.com:15617898807550",
@@ -35,7 +47,7 @@
       "published": "2026-12-17",
       "rare": false,
       "first_seen": "2026-12-18",
-      "new": true
+      "new": false
     },
     {
       "id": "seycoffee.com:15617894875390",
@@ -47,7 +59,7 @@
       "published": "2026-12-17",
       "rare": false,
       "first_seen": "2026-12-18",
-      "new": true
+      "new": false
     },
     {
       "id": "seycoffee.com:15617879867646",
@@ -59,7 +71,7 @@
       "published": "2026-12-17",
       "rare": true,
       "first_seen": "2026-12-18",
-      "new": true
+      "new": false
     },
     {
       "id": "seycoffee.com:15464651718910",
@@ -71,7 +83,7 @@
       "published": "2026-12-17",
       "rare": false,
       "first_seen": "2026-12-18",
-      "new": true
+      "new": false
     },
     {
       "id": "heartroasters.com:15363345907953",
@@ -83,7 +95,7 @@
       "published": "2026-12-07",
       "rare": true,
       "first_seen": "2026-12-18",
-      "new": true
+      "new": false
     },
     {
       "id": "moonwakecoffeeroasters.com:11127134388508",
@@ -674,18 +686,6 @@
       "new": false
     },
     {
-      "id": "georgehowellcoffee.com:9155278176491",
-      "roaster": "George Howell",
-      "title": "La Esmeralda Tumaco, Panama",
-      "url": "https://georgehowellcoffee.com/products/tumaco-panama",
-      "image": "https://cdn.shopify.com/s/files/1/0550/4119/6267/files/GHC_4ozLaEsmeraldaTumaco_1126.png?v=1794608171",
-      "price": "$120.00",
-      "published": "2026-11-06",
-      "rare": true,
-      "first_seen": "2026-12-14",
-      "new": false
-    },
-    {
       "id": "hydrangea.coffee:10281858007362",
       "roaster": "Hydrangea",
       "title": "[Rested] Gesha - Salma Bermudez - Finca El Paraiso",
@@ -703,7 +703,7 @@
       "title": "SL28 - Natural - Ruru Estate",
       "url": "https://hydrangea.coffee/products/sl28-natural-ruru-estate",
       "image": "https://cdn.shopify.com/s/files/1/0693/6887/3282/files/Greenapplecandy_Greenplum_Calamansi.jpg?v=1793317096",
-      "price": "$18.00",
+      "price": "$23.00",
       "published": "2026-10-31",
       "rare": false,
       "first_seen": "2026-12-14",
@@ -1280,18 +1280,6 @@
       "url": "https://jbccoffeeroasters.com/product/bishan-wate/",
       "image": "https://jbccoffeeroasters.com/wp-content/uploads/2026/08/Bishan-Wate-Ethiopia-1.png",
       "price": "$29.00",
-      "published": "",
-      "rare": false,
-      "first_seen": "2026-12-14",
-      "new": false
-    },
-    {
-      "id": "jbccoffeeroasters.com:244106",
-      "roaster": "JBC",
-      "title": "Faiber Bolanos",
-      "url": "https://jbccoffeeroasters.com/product/faiber-bolanos/",
-      "image": "https://jbccoffeeroasters.com/wp-content/uploads/2026/10/Faiber-Bolanos-Colombia.png",
-      "price": "$30.00",
       "published": "",
       "rare": false,
       "first_seen": "2026-12-14",
