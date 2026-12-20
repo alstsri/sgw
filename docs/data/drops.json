@@ -1,17 +1,17 @@
 {
   "person": "drops",
   "kind": "drops",
-  "source_run": "roaster shops 2026-12-19",
+  "source_run": "roaster shops 2026-12-20",
   "status": {
     "JBC": "ok (14)",
     "Black & White": "ok (8)",
     "George Howell": "ok (25)",
     "Heart": "ok (13)",
-    "Moonwake": "ok (25)",
+    "Moonwake": "ok (24)",
     "Sey": "ok (8)",
-    "Hydrangea": "ok (24)"
+    "Hydrangea": "ok (16)"
   },
-  "count": 117,
+  "count": 108,
   "items": [
     {
       "id": "georgehowellcoffee.com:9404786442475",
@@ -23,7 +23,7 @@
       "published": "2026-05-13",
       "rare": true,
       "first_seen": "2026-12-19",
-      "new": true
+      "new": false
     },
     {
       "id": "seycoffee.com:15617901134078",
@@ -194,30 +194,6 @@
       "new": false
     },
     {
-      "id": "hydrangea.coffee:15397626347842",
-      "roaster": "Hydrangea",
-      "title": "[Rested] Catimor - Washed - \"Biyesheng\" Yi Nian Yi Su Collective",
-      "url": "https://hydrangea.coffee/products/rested-catimor-washed-biyesheng-yi-nian-yi-su-collective",
-      "image": "https://cdn.shopify.com/s/files/1/0693/6887/3282/files/GrannySmith.jpg?v=1740379339",
-      "price": "$22.00",
-      "published": "2026-12-14",
-      "rare": true,
-      "first_seen": "2026-12-15",
-      "new": false
-    },
-    {
-      "id": "hydrangea.coffee:10402896806210",
-      "roaster": "Hydrangea",
-      "title": "[Rested] Castillo - Lychee Washed - Santa Monica",
-      "url": "https://hydrangea.coffee/products/rested-castillo-lychee-washed-santa-monica",
-      "image": "https://cdn.shopify.com/s/files/1/0693/6887/3282/files/Debbie_Lychee_Coferment-Lychee_Sakura_8867ecdd-b132-4d5d-b774-c6707593e1ca.png?v=1781994090",
-      "price": "$19.00",
-      "published": "2026-12-14",
-      "rare": true,
-      "first_seen": "2026-12-15",
-      "new": false
-    },
-    {
       "id": "hydrangea.coffee:15508022133058",
       "roaster": "Hydrangea",
       "title": "[Rested] SL28 - Natural - Ruru Estate",
@@ -293,20 +269,8 @@
       "id": "hydrangea.coffee:10380523700546",
       "roaster": "Hydrangea",
       "title": "Gesha - Washed \"Flower Machine\" - TNT Lab, Bambito Verde",
-      "url": "https://hydrangea.coffee/products/gesha-anaerobic-washed-flower-machine-tnt-lab-bambito-verde",
+      "url": "https://hydrangea.coffee/products/gesha-cold-fermentation-washed-flower-machine-tnt-lab-bambito-verde",
       "image": "https://cdn.shopify.com/s/files/1/0693/6887/3282/files/Orangeblossom_Citrus_Plum_2.jpg?v=1758685858",
-      "price": "$62.00",
-      "published": "2026-12-12",
-      "rare": true,
-      "first_seen": "2026-12-14",
-      "new": false
-    },
-    {
-      "id": "hydrangea.coffee:10380533596482",
-      "roaster": "Hydrangea",
-      "title": "Gesha - Mosto Natural \"April Rain\" - TNT Lab, Bambito Verde",
-      "url": "https://hydrangea.coffee/products/gesha-natural-april-rain-tnt-lab-bambito-verde",
-      "image": "https://cdn.shopify.com/s/files/1/0693/6887/3282/files/StrawberryJam_Camellia_Tangerine.jpg?v=1797121983",
       "price": "$62.00",
       "published": "2026-12-12",
       "rare": true,
@@ -470,18 +434,6 @@
       "new": false
     },
     {
-      "id": "hydrangea.coffee:10380516327746",
-      "roaster": "Hydrangea",
-      "title": "SL28 - Cold Fermentation Washed \"Flower Touch\" - TNT Lab, Finca Feryen",
-      "url": "https://hydrangea.coffee/products/sl-28-flower-touch-tnt-lab-finca-freyen",
-      "image": "https://cdn.shopify.com/s/files/1/0693/6887/3282/files/Hisbiscus_Pomelo_Loquat.jpg?v=1794662572",
-      "price": "$33.00",
-      "published": "2026-11-28",
-      "rare": true,
-      "first_seen": "2026-12-14",
-      "new": false
-    },
-    {
       "id": "hydrangea.coffee:15567981347138",
       "roaster": "Hydrangea",
       "title": "Typica - Natural - Volcan Azul",
@@ -490,18 +442,6 @@
       "price": "$18.00",
       "published": "2026-11-28",
       "rare": false,
-      "first_seen": "2026-12-14",
-      "new": false
-    },
-    {
-      "id": "moonwakecoffeeroasters.com:11093686321436",
-      "roaster": "Moonwake",
-      "title": "Lost Origin x Gran Del Val - Yeast Washed Gesha - Panama",
-      "url": "https://moonwakecoffeeroasters.com/products/gran-del-val-lost-origin-and-gran-del-val-yeast-washed-gesha-panama",
-      "image": "https://cdn.shopify.com/s/files/1/0745/4199/0172/files/Nova_GranDelValLostOriginYeastWashedGesha_e22a958b-3d29-4cff-89c7-3b01e9b142d4.png?v=1795763245",
-      "price": "$52.00",
-      "published": "2026-11-27",
-      "rare": true,
       "first_seen": "2026-12-14",
       "new": false
     },
@@ -626,18 +566,6 @@
       "new": false
     },
     {
-      "id": "hydrangea.coffee:15539618545986",
-      "roaster": "Hydrangea",
-      "title": "[Rested] Gesha - Natural 1067 JNF- Finca Jurutungo",
-      "url": "https://hydrangea.coffee/products/rested-gesha-natural-1067-jnf-finca-jurutungo",
-      "image": "https://cdn.shopify.com/s/files/1/0693/6887/3282/files/PinotMeunier_BloodOrange_Rose.jpg?v=1794006233",
-      "price": "$33.00",
-      "published": "2026-11-16",
-      "rare": true,
-      "first_seen": "2026-12-14",
-      "new": false
-    },
-    {
       "id": "heartroasters.com:15310885028081",
       "roaster": "Heart",
       "title": "Kenya Spikes AB",
@@ -668,18 +596,6 @@
       "url": "https://moonwakecoffeeroasters.com/products/maran-nuq-estate-daniel-silvera-washed-sl9-peru",
       "image": "https://cdn.shopify.com/s/files/1/0745/4199/0172/files/Nova_MaranNuqEstateWashedSL9.png?v=1794038778",
       "price": "$37.00",
-      "published": "2026-11-07",
-      "rare": true,
-      "first_seen": "2026-12-14",
-      "new": false
-    },
-    {
-      "id": "hydrangea.coffee:15506951045442",
-      "roaster": "Hydrangea",
-      "title": "[Rested/Ultralight] Gesha - Washed - Altieri Coffee, Lot Alessa",
-      "url": "https://hydrangea.coffee/products/rested-ultralight-gesha-washed-altieri-coffee-lot-alessa",
-      "image": "https://cdn.shopify.com/s/files/1/0693/6887/3282/files/Whiteorchid_Navelorange_Lychee.jpg?v=1793316424",
-      "price": "$51.00",
       "published": "2026-11-07",
       "rare": true,
       "first_seen": "2026-12-14",
@@ -806,18 +722,6 @@
       "new": false
     },
     {
-      "id": "hydrangea.coffee:8669305143618",
-      "roaster": "Hydrangea",
-      "title": "Hydrangea Drops",
-      "url": "https://hydrangea.coffee/products/sub",
-      "image": "https://cdn.shopify.com/s/files/1/0693/6887/3282/files/El_Socorro_Orange_Gesha_Artwork.jpg?v=1797303300",
-      "price": "$31.00",
-      "published": "2026-09-14",
-      "rare": true,
-      "first_seen": "2026-12-14",
-      "new": false
-    },
-    {
       "id": "heartroasters.com:9809011409137",
       "roaster": "Heart",
       "title": "Ethiopia Halo",
@@ -874,18 +778,6 @@
       "price": "$23.00",
       "published": "2026-07-24",
       "rare": false,
-      "first_seen": "2026-12-14",
-      "new": false
-    },
-    {
-      "id": "hydrangea.coffee:10253161234754",
-      "roaster": "Hydrangea",
-      "title": "[Rested] Gesha - Letty Bermudez - Finca El Paraiso",
-      "url": "https://hydrangea.coffee/products/rested-gesha-letty-bermudez-finca-el-paraiso",
-      "image": "https://cdn.shopify.com/s/files/1/0693/6887/3282/products/JasmineMilkTea_WhitePeachBlueBG.png?v=1675618863",
-      "price": "$29.00",
-      "published": "2026-07-13",
-      "rare": true,
       "first_seen": "2026-12-14",
       "new": false
     },

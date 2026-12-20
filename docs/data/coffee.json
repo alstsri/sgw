@@ -1,9 +1,21 @@
 {
   "person": "coffee",
-  "source_run": "coffeereview.com 2026-12-19",
+  "source_run": "coffeereview.com 2026-12-20",
   "kind": "reviews",
-  "count": 23,
+  "count": 24,
   "items": [
+    {
+      "id": "https://www.coffeereview.com/review/reserve-panama-savage-gesha/",
+      "url": "https://www.coffeereview.com/review/reserve-panama-savage-gesha/",
+      "score": 97,
+      "title": "Reserve Panama Savage Gesha",
+      "roaster": "Temple Coffee",
+      "review_date": "Dec 2026",
+      "price": "$105.00/6 ounces",
+      "image": "https://www.coffeereview.com/wp-content/uploads/2014/04/Temple-logo-150x150.png",
+      "first_seen": "2026-12-20",
+      "new": true
+    },
     {
       "id": "https://www.coffeereview.com/review/ethiopia-mehbuba-guji-oraga-washed/",
       "url": "https://www.coffeereview.com/review/ethiopia-mehbuba-guji-oraga-washed/",
