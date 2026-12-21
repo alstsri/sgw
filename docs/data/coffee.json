@@ -1,6 +1,6 @@
 {
   "person": "coffee",
-  "source_run": "coffeereview.com 2026-12-20",
+  "source_run": "coffeereview.com 2026-12-21",
   "kind": "reviews",
   "count": 24,
   "items": [
@@ -14,7 +14,7 @@
       "price": "$105.00/6 ounces",
       "image": "https://www.coffeereview.com/wp-content/uploads/2014/04/Temple-logo-150x150.png",
       "first_seen": "2026-12-20",
-      "new": true
+      "new": false
     },
     {
       "id": "https://www.coffeereview.com/review/ethiopia-mehbuba-guji-oraga-washed/",
