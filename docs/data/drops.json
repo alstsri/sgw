@@ -1,18 +1,78 @@
 {
   "person": "drops",
   "kind": "drops",
-  "source_run": "roaster shops 2026-12-21",
+  "source_run": "roaster shops 2026-12-22",
   "status": {
-    "JBC": "ok (14)",
+    "JBC": "ok (15)",
     "Black & White": "ok (9)",
-    "George Howell": "ok (25)",
+    "George Howell": "ok (24)",
     "Heart": "ok (13)",
     "Moonwake": "ok (20)",
     "Sey": "ok (8)",
-    "Hydrangea": "ok (17)"
+    "Hydrangea": "ok (18)"
   },
-  "count": 106,
+  "count": 107,
   "items": [
+    {
+      "id": "heartroasters.com:15434459840753",
+      "roaster": "Heart",
+      "title": "Ethiopia Chorso Bule",
+      "url": "https://heartroasters.com/products/ethiopia-chorso-bule",
+      "image": "https://cdn.shopify.com/s/files/1/0261/3485/files/Ethiopia_ChorsoBule_2026_OnlineImage_1.png?v=1797884217",
+      "price": "$23.00",
+      "published": "2026-12-21",
+      "rare": false,
+      "first_seen": "2026-12-22",
+      "new": true
+    },
+    {
+      "id": "moonwakecoffeeroasters.com:11072873038108",
+      "roaster": "Moonwake",
+      "title": "Alo Feficho Village Safo Station - Tamiru Tadesse - Zero Fermentation Washed 74158 - Ethiopia",
+      "url": "https://moonwakecoffeeroasters.com/products/alo-feficho-village-safo-station-tamiru-tadesse-zero-fermentation-washed-74158-ethiopia",
+      "image": "https://cdn.shopify.com/s/files/1/0745/4199/0172/files/FF_AloFefichoVillageSafoStationZeroFermentationWashed74158_webandsocial.png?v=1795049837",
+      "price": "$27.00",
+      "published": "2026-11-18",
+      "rare": true,
+      "first_seen": "2026-12-22",
+      "new": true
+    },
+    {
+      "id": "moonwakecoffeeroasters.com:11072870744348",
+      "roaster": "Moonwake",
+      "title": "La Laja - James Fern\u00e1ndez - Washed Sudan Rume - Colombia",
+      "url": "https://moonwakecoffeeroasters.com/products/la-laja-james-fernandez-washed-sudan-rume-colombia",
+      "image": "https://cdn.shopify.com/s/files/1/0745/4199/0172/files/FF_LaLajaWashedSudanRume_webandsocial.png?v=1795050011",
+      "price": "$33.00",
+      "published": "2026-11-18",
+      "rare": true,
+      "first_seen": "2026-12-22",
+      "new": true
+    },
+    {
+      "id": "hydrangea.coffee:15506951045442",
+      "roaster": "Hydrangea",
+      "title": "[Rested/Ultralight] Gesha - Washed - Altieri Coffee, Lot Alessa",
+      "url": "https://hydrangea.coffee/products/rested-ultralight-gesha-washed-altieri-coffee-lot-alessa",
+      "image": "https://cdn.shopify.com/s/files/1/0693/6887/3282/files/Whiteorchid_Navelorange_Lychee.jpg?v=1793316424",
+      "price": "$51.00",
+      "published": "2026-11-07",
+      "rare": true,
+      "first_seen": "2026-12-22",
+      "new": true
+    },
+    {
+      "id": "jbccoffeeroasters.com:249946",
+      "roaster": "JBC",
+      "title": "Jorge Rojas Geisha",
+      "url": "https://jbccoffeeroasters.com/product/jorge-rojas-geisha/",
+      "image": "https://jbccoffeeroasters.com/wp-content/uploads/2026/12/Jorge-Rojas-Geisha-1.png",
+      "price": "$28.00",
+      "published": "",
+      "rare": true,
+      "first_seen": "2026-12-22",
+      "new": true
+    },
     {
       "id": "blackwhiteroasters.com:15410114298169",
       "roaster": "Black & White",
@@ -23,7 +83,7 @@
       "published": "2026-12-15",
       "rare": true,
       "first_seen": "2026-12-21",
-      "new": true
+      "new": false
     },
     {
       "id": "hydrangea.coffee:10380516327746",
@@ -35,7 +95,7 @@
       "published": "2026-11-28",
       "rare": true,
       "first_seen": "2026-12-21",
-      "new": true
+      "new": false
     },
     {
       "id": "georgehowellcoffee.com:9404786442475",
@@ -167,18 +227,6 @@
       "published": "2026-12-02",
       "rare": true,
       "first_seen": "2026-12-17",
-      "new": false
-    },
-    {
-      "id": "moonwakecoffeeroasters.com:11102769152284",
-      "roaster": "Moonwake",
-      "title": "Tabaco Pampa - Richard Chavez - Washed SL9 - Peru",
-      "url": "https://moonwakecoffeeroasters.com/products/tabaco-pampa-richard-chavez-washed-sl9-peru",
-      "image": "https://cdn.shopify.com/s/files/1/0745/4199/0172/files/FF_TabacoPampaWashedSL9.png?v=1796263585",
-      "price": "$32.00",
-      "published": "2026-12-02",
-      "rare": true,
-      "first_seen": "2026-12-16",
       "new": false
     },
     {
@@ -367,7 +415,7 @@
       "title": "2026 Agena, Honey - Ethiopia",
       "url": "https://seycoffee.com/products/2026-agena-honey-ethiopia",
       "image": "https://cdn.shopify.com/s/files/1/0002/6352/0281/files/2026Agena_Honey-Ethiopia.png?v=1796857681",
-      "price": "$78.00",
+      "price": "$28.50",
       "published": "2026-12-09",
       "rare": false,
       "first_seen": "2026-12-14",
@@ -535,7 +583,7 @@
       "title": "2026 Banko Gotiti; Second Selection - Ethiopia",
       "url": "https://seycoffee.com/products/2026-banko-gotiti-second-selection-ethiopia",
       "image": "https://cdn.shopify.com/s/files/1/0002/6352/0281/files/2026BankoGotiti_SecondSelection-Ethiopia.png?v=1795051481",
-      "price": "$68.50",
+      "price": "$25.00",
       "published": "2026-11-18",
       "rare": false,
       "first_seen": "2026-12-14",
@@ -562,18 +610,6 @@
       "price": "$21.00",
       "published": "2026-11-08",
       "rare": false,
-      "first_seen": "2026-12-14",
-      "new": false
-    },
-    {
-      "id": "moonwakecoffeeroasters.com:11047660814620",
-      "roaster": "Moonwake",
-      "title": "Maran Nuq Estate - Daniel Silvera - Washed SL9 - Peru",
-      "url": "https://moonwakecoffeeroasters.com/products/maran-nuq-estate-daniel-silvera-washed-sl9-peru",
-      "image": "https://cdn.shopify.com/s/files/1/0745/4199/0172/files/Nova_MaranNuqEstateWashedSL9.png?v=1794038778",
-      "price": "$37.00",
-      "published": "2026-11-07",
-      "rare": true,
       "first_seen": "2026-12-14",
       "new": false
     },
@@ -693,18 +729,6 @@
       "image": "https://cdn.shopify.com/s/files/1/0745/4199/0172/files/Cocoa_ElParaisoVillageNaturalFieldBlend_d7036032-520b-4bd5-aabb-e3c5423cba08.png?v=1790202635",
       "price": "$25.00",
       "published": "2026-09-17",
-      "rare": false,
-      "first_seen": "2026-12-14",
-      "new": false
-    },
-    {
-      "id": "heartroasters.com:9809011409137",
-      "roaster": "Heart",
-      "title": "Ethiopia Halo",
-      "url": "https://heartroasters.com/products/ethiopia-halo",
-      "image": "https://cdn.shopify.com/s/files/1/0261/3485/files/Ethiopia_Halo_2026_OnlineImage.png?v=1789140973",
-      "price": "$23.00",
-      "published": "2026-09-11",
       "rare": false,
       "first_seen": "2026-12-14",
       "new": false
@@ -969,18 +993,6 @@
       "image": "https://cdn.shopify.com/s/files/1/0550/4119/6267/files/GHC_12ozKanzuRwandaLight_25copy.png?v=1771881287",
       "price": "$29.00",
       "published": "2025-01-02",
-      "rare": false,
-      "first_seen": "2026-12-14",
-      "new": false
-    },
-    {
-      "id": "georgehowellcoffee.com:7661996998891",
-      "roaster": "George Howell",
-      "title": "Mamuto AA, Kenya",
-      "url": "https://georgehowellcoffee.com/products/mamuto-aa-ken-001",
-      "image": "https://cdn.shopify.com/s/files/1/0550/4119/6267/files/GHC_8ozKenya_MamutoAA_0626.png?v=1781712523",
-      "price": "$45.00",
-      "published": "2024-09-06",
       "rare": false,
       "first_seen": "2026-12-14",
       "new": false
