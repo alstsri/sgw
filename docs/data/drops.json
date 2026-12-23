@@ -1,18 +1,54 @@
 {
   "person": "drops",
   "kind": "drops",
-  "source_run": "roaster shops 2026-12-22",
+  "source_run": "roaster shops 2026-12-23",
   "status": {
-    "JBC": "ok (15)",
+    "JBC": "ok (16)",
     "Black & White": "ok (9)",
-    "George Howell": "ok (24)",
-    "Heart": "ok (13)",
-    "Moonwake": "ok (20)",
+    "George Howell": "ok (25)",
+    "Heart": "ok (12)",
+    "Moonwake": "ok (21)",
     "Sey": "ok (8)",
-    "Hydrangea": "ok (18)"
+    "Hydrangea": "ok (15)"
   },
-  "count": 107,
+  "count": 106,
   "items": [
+    {
+      "id": "moonwakecoffeeroasters.com:11047660814620",
+      "roaster": "Moonwake",
+      "title": "Maran Nuq Estate - Daniel Silvera - Washed SL9 - Peru",
+      "url": "https://moonwakecoffeeroasters.com/products/maran-nuq-estate-daniel-silvera-washed-sl9-peru",
+      "image": "https://cdn.shopify.com/s/files/1/0745/4199/0172/files/Nova_MaranNuqEstateWashedSL9.png?v=1794038778",
+      "price": "$37.00",
+      "published": "2026-11-07",
+      "rare": true,
+      "first_seen": "2026-12-23",
+      "new": true
+    },
+    {
+      "id": "georgehowellcoffee.com:8679202586859",
+      "roaster": "George Howell",
+      "title": "El Meson Fall Harvest, Colombia",
+      "url": "https://georgehowellcoffee.com/products/el-meson-fall-harvest-colombia",
+      "image": "https://cdn.shopify.com/s/files/1/0550/4119/6267/files/GHC_ElMesonLightFH25.png?v=1786721189",
+      "price": "$36.00",
+      "published": "2026-08-14",
+      "rare": true,
+      "first_seen": "2026-12-23",
+      "new": true
+    },
+    {
+      "id": "jbccoffeeroasters.com:250351",
+      "roaster": "JBC",
+      "title": "Jairo Arcila Watermelon Co-Ferment",
+      "url": "https://jbccoffeeroasters.com/product/jairo-arcila-watermelon-co-ferment/",
+      "image": "https://jbccoffeeroasters.com/wp-content/uploads/2026/12/Watermelon-CoFerment-1.png",
+      "price": "$26.00",
+      "published": "",
+      "rare": true,
+      "first_seen": "2026-12-23",
+      "new": true
+    },
     {
       "id": "heartroasters.com:15434459840753",
       "roaster": "Heart",
@@ -23,7 +59,7 @@
       "published": "2026-12-21",
       "rare": false,
       "first_seen": "2026-12-22",
-      "new": true
+      "new": false
     },
     {
       "id": "moonwakecoffeeroasters.com:11072873038108",
@@ -35,7 +71,7 @@
       "published": "2026-11-18",
       "rare": true,
       "first_seen": "2026-12-22",
-      "new": true
+      "new": false
     },
     {
       "id": "moonwakecoffeeroasters.com:11072870744348",
@@ -47,19 +83,7 @@
       "published": "2026-11-18",
       "rare": true,
       "first_seen": "2026-12-22",
-      "new": true
-    },
-    {
-      "id": "hydrangea.coffee:15506951045442",
-      "roaster": "Hydrangea",
-      "title": "[Rested/Ultralight] Gesha - Washed - Altieri Coffee, Lot Alessa",
-      "url": "https://hydrangea.coffee/products/rested-ultralight-gesha-washed-altieri-coffee-lot-alessa",
-      "image": "https://cdn.shopify.com/s/files/1/0693/6887/3282/files/Whiteorchid_Navelorange_Lychee.jpg?v=1793316424",
-      "price": "$51.00",
-      "published": "2026-11-07",
-      "rare": true,
-      "first_seen": "2026-12-22",
-      "new": true
+      "new": false
     },
     {
       "id": "jbccoffeeroasters.com:249946",
@@ -71,7 +95,7 @@
       "published": "",
       "rare": true,
       "first_seen": "2026-12-22",
-      "new": true
+      "new": false
     },
     {
       "id": "blackwhiteroasters.com:15410114298169",
@@ -170,18 +194,6 @@
       "new": false
     },
     {
-      "id": "heartroasters.com:15363345907953",
-      "roaster": "Heart",
-      "title": "Honduras Benjamin Paz Gesha",
-      "url": "https://heartroasters.com/products/honduras-benjamin-paz",
-      "image": "https://cdn.shopify.com/s/files/1/0261/3485/files/BenjaminPazGesha_2026_OnlineImage_2.jpg?v=1796401532",
-      "price": "$33.00",
-      "published": "2026-12-07",
-      "rare": true,
-      "first_seen": "2026-12-18",
-      "new": false
-    },
-    {
       "id": "moonwakecoffeeroasters.com:11127134388508",
       "roaster": "Moonwake",
       "title": "Bugoyi Station - Smallholder Farmers - Anaerobic Honey Red Bourbon - Rwanda",
@@ -254,18 +266,6 @@
       "new": false
     },
     {
-      "id": "hydrangea.coffee:15508022133058",
-      "roaster": "Hydrangea",
-      "title": "[Rested] SL28 - Natural - Ruru Estate",
-      "url": "https://hydrangea.coffee/products/rested-sl28-natural-ruru-estate",
-      "image": "https://cdn.shopify.com/s/files/1/0693/6887/3282/files/Greenapplecandy_Greenplum_Calamansi.jpg?v=1793317096",
-      "price": "$23.00",
-      "published": "2026-11-08",
-      "rare": false,
-      "first_seen": "2026-12-15",
-      "new": false
-    },
-    {
       "id": "hydrangea.coffee:10235674722626",
       "roaster": "Hydrangea",
       "title": "[Rested] Gesha - Luna Bermudez - Finca El Paraiso",
@@ -299,18 +299,6 @@
       "published": "",
       "rare": false,
       "first_seen": "2026-12-15",
-      "new": false
-    },
-    {
-      "id": "hydrangea.coffee:15656476737858",
-      "roaster": "Hydrangea",
-      "title": "[Rested] Gesha - Washed - Carmen 16",
-      "url": "https://hydrangea.coffee/products/rested-gesha-palomar-washed-carmen",
-      "image": "https://cdn.shopify.com/s/files/1/0693/6887/3282/files/Whitepeach_Softwhiteflorals_Plum.jpg?v=1722277538",
-      "price": "$32.00",
-      "published": "2026-12-14",
-      "rare": true,
-      "first_seen": "2026-12-14",
       "new": false
     },
     {
@@ -931,7 +919,7 @@
       "title": "Decaf Cadefihuila Medium, Colombia",
       "url": "https://georgehowellcoffee.com/products/cadefihuila-cooperative-medium-decaf",
       "image": "https://cdn.shopify.com/s/files/1/0550/4119/6267/files/GHC_DecafCadefihuilaMedium25.png?v=1790880657",
-      "price": "$22.00",
+      "price": "$24.00",
       "published": "2025-02-18",
       "rare": false,
       "first_seen": "2026-12-14",
@@ -943,7 +931,7 @@
       "title": "Decaf Cadefihuila, Colombia",
       "url": "https://georgehowellcoffee.com/products/cadefihuila-decaf",
       "image": "https://cdn.shopify.com/s/files/1/0550/4119/6267/files/GHC_DecafCadefihuila25.png?v=1790880570",
-      "price": "$22.00",
+      "price": "$24.00",
       "published": "2025-02-18",
       "rare": false,
       "first_seen": "2026-12-14",
@@ -1142,18 +1130,6 @@
       "new": false
     },
     {
-      "id": "jbccoffeeroasters.com:206953",
-      "roaster": "JBC",
-      "title": "Wilton Benitez Sudan Rume",
-      "url": "https://jbccoffeeroasters.com/product/wilton-benitez-sudan-rume/",
-      "image": "https://jbccoffeeroasters.com/wp-content/uploads/2025/03/WB-Sudan-Rume-newest.png",
-      "price": "$32.00",
-      "published": "",
-      "rare": false,
-      "first_seen": "2026-12-14",
-      "new": false
-    },
-    {
       "id": "jbccoffeeroasters.com:244158",
       "roaster": "JBC",
       "title": "Bishan Wate",
@@ -1166,24 +1142,12 @@
       "new": false
     },
     {
-      "id": "jbccoffeeroasters.com:237519",
+      "id": "jbccoffeeroasters.com:206953",
       "roaster": "JBC",
-      "title": "El Venado SL-28 White Honey",
-      "url": "https://jbccoffeeroasters.com/product/el-venado-sl-28-white-honey-2026/",
-      "image": "https://jbccoffeeroasters.com/wp-content/uploads/2026/09/El-Venado-2026.png",
-      "price": "$26.00",
-      "published": "",
-      "rare": false,
-      "first_seen": "2026-12-14",
-      "new": false
-    },
-    {
-      "id": "jbccoffeeroasters.com:236809",
-      "roaster": "JBC",
-      "title": "El Para\u00edso Lychee Peach Decaf",
-      "url": "https://jbccoffeeroasters.com/product/el-paraiso-lychee-peach-decaf/",
-      "image": "https://jbccoffeeroasters.com/wp-content/uploads/2026/07/Lychee-Peach-Decaf.png",
-      "price": "$27.00",
+      "title": "Wilton Benitez Sudan Rume",
+      "url": "https://jbccoffeeroasters.com/product/wilton-benitez-sudan-rume/",
+      "image": "https://jbccoffeeroasters.com/wp-content/uploads/2025/03/WB-Sudan-Rume-newest.png",
+      "price": "$32.00",
       "published": "",
       "rare": false,
       "first_seen": "2026-12-14",
@@ -1202,12 +1166,36 @@
       "new": false
     },
     {
+      "id": "jbccoffeeroasters.com:237519",
+      "roaster": "JBC",
+      "title": "El Venado SL-28 White Honey",
+      "url": "https://jbccoffeeroasters.com/product/el-venado-sl-28-white-honey-2026/",
+      "image": "https://jbccoffeeroasters.com/wp-content/uploads/2026/09/El-Venado-2026.png",
+      "price": "$26.00",
+      "published": "",
+      "rare": false,
+      "first_seen": "2026-12-14",
+      "new": false
+    },
+    {
       "id": "jbccoffeeroasters.com:246057",
       "roaster": "JBC",
       "title": "Kerinci",
       "url": "https://jbccoffeeroasters.com/product/kerinci/",
       "image": "https://jbccoffeeroasters.com/wp-content/uploads/2026/09/Kerinci-Sumatra-1.png",
       "price": "$26.00",
+      "published": "",
+      "rare": false,
+      "first_seen": "2026-12-14",
+      "new": false
+    },
+    {
+      "id": "jbccoffeeroasters.com:236809",
+      "roaster": "JBC",
+      "title": "El Para\u00edso Lychee Peach Decaf",
+      "url": "https://jbccoffeeroasters.com/product/el-paraiso-lychee-peach-decaf/",
+      "image": "https://jbccoffeeroasters.com/wp-content/uploads/2026/07/Lychee-Peach-Decaf.png",
+      "price": "$27.00",
       "published": "",
       "rare": false,
       "first_seen": "2026-12-14",
