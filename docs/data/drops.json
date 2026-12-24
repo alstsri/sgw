@@ -1,18 +1,54 @@
 {
   "person": "drops",
   "kind": "drops",
-  "source_run": "roaster shops 2026-12-23",
+  "source_run": "roaster shops 2026-12-24",
   "status": {
     "JBC": "ok (16)",
     "Black & White": "ok (9)",
     "George Howell": "ok (25)",
     "Heart": "ok (12)",
-    "Moonwake": "ok (21)",
+    "Moonwake": "ok (24)",
     "Sey": "ok (8)",
-    "Hydrangea": "ok (15)"
+    "Hydrangea": "ok (14)"
   },
-  "count": 106,
+  "count": 108,
   "items": [
+    {
+      "id": "moonwakecoffeeroasters.com:11137067581724",
+      "roaster": "Moonwake",
+      "title": "Mullugeta Mill - Mullugeta Muntasha - Anaerobic Natural 74158 - Ethiopia",
+      "url": "https://moonwakecoffeeroasters.com/products/mullugeta-mill-mullugeta-muntasha-anaerobic-natural-74158-ethiopia",
+      "image": "https://cdn.shopify.com/s/files/1/0745/4199/0172/files/FF_Mullugeta_Mill_Anaerobic_Natural_74158_web_and_social.png?v=1798076008",
+      "price": "$25.00",
+      "published": "2026-12-24",
+      "rare": true,
+      "first_seen": "2026-12-24",
+      "new": true
+    },
+    {
+      "id": "moonwakecoffeeroasters.com:11137065550108",
+      "roaster": "Moonwake",
+      "title": "El Mirador - Yessica Parra - Washed Gesha - Colombia",
+      "url": "https://moonwakecoffeeroasters.com/products/el-mirador-yessica-parra-washed-gesha-colombia",
+      "image": "https://cdn.shopify.com/s/files/1/0745/4199/0172/files/FF_El_Mirador_Washed_Gesha_web_and_social.png?v=1798075849",
+      "price": "$35.00",
+      "published": "2026-12-24",
+      "rare": true,
+      "first_seen": "2026-12-24",
+      "new": true
+    },
+    {
+      "id": "moonwakecoffeeroasters.com:11137054671132",
+      "roaster": "Moonwake",
+      "title": "Bulambuli Village - Smallholder Farmers - Natural Field Blend - Uganda",
+      "url": "https://moonwakecoffeeroasters.com/products/bulambuli-village-smallholder-farmers-natural-field-blend-uganda",
+      "image": "https://cdn.shopify.com/s/files/1/0745/4199/0172/files/Cocoa_Bulambuli_Village_Natural_Field_Blend_web_and_social.png?v=1798075669",
+      "price": "$25.00",
+      "published": "2026-12-24",
+      "rare": true,
+      "first_seen": "2026-12-24",
+      "new": true
+    },
     {
       "id": "moonwakecoffeeroasters.com:11047660814620",
       "roaster": "Moonwake",
@@ -23,7 +59,7 @@
       "published": "2026-11-07",
       "rare": true,
       "first_seen": "2026-12-23",
-      "new": true
+      "new": false
     },
     {
       "id": "georgehowellcoffee.com:8679202586859",
@@ -35,7 +71,7 @@
       "published": "2026-08-14",
       "rare": true,
       "first_seen": "2026-12-23",
-      "new": true
+      "new": false
     },
     {
       "id": "jbccoffeeroasters.com:250351",
@@ -47,7 +83,7 @@
       "published": "",
       "rare": true,
       "first_seen": "2026-12-23",
-      "new": true
+      "new": false
     },
     {
       "id": "heartroasters.com:15434459840753",
@@ -105,18 +141,6 @@
       "image": "https://cdn.shopify.com/s/files/1/2988/2574/files/LuisAnibal_PinkBourbonWashed_onlineCard_4x_68cacd8b-1cc9-4dcb-afa0-3a1ce23699f3.png?v=1795015908",
       "price": "$28.00",
       "published": "2026-12-15",
-      "rare": true,
-      "first_seen": "2026-12-21",
-      "new": false
-    },
-    {
-      "id": "hydrangea.coffee:10380516327746",
-      "roaster": "Hydrangea",
-      "title": "SL28 - Cold Fermentation Washed \"Flower Touch\" - TNT Lab, Finca Feryen",
-      "url": "https://hydrangea.coffee/products/sl-28-flower-touch-tnt-lab-finca-freyen",
-      "image": "https://cdn.shopify.com/s/files/1/0693/6887/3282/files/Hisbiscus_Pomelo_Loquat.jpg?v=1794662572",
-      "price": "$33.00",
-      "published": "2026-11-28",
       "rare": true,
       "first_seen": "2026-12-21",
       "new": false
@@ -307,7 +331,7 @@
       "title": "Landrace - Washed - Habtamu Fekadu Aga, Danche Outgrowers",
       "url": "https://hydrangea.coffee/products/landrace-washed-landrace-washed-habtamu-fekadu-aga-danche-outgrowers",
       "image": "https://cdn.shopify.com/s/files/1/0693/6887/3282/files/WhitePeach_Icetea_Citrus.jpg?v=1736232630",
-      "price": "$18.50",
+      "price": "$23.50",
       "published": "2026-12-12",
       "rare": false,
       "first_seen": "2026-12-14",
@@ -319,7 +343,7 @@
       "title": "Gesha - Washed \"Flower Machine\" - TNT Lab, Bambito Verde",
       "url": "https://hydrangea.coffee/products/gesha-cold-fermentation-washed-flower-machine-tnt-lab-bambito-verde",
       "image": "https://cdn.shopify.com/s/files/1/0693/6887/3282/files/Orangeblossom_Citrus_Plum_2.jpg?v=1758685858",
-      "price": "$62.00",
+      "price": "$112.00",
       "published": "2026-12-12",
       "rare": true,
       "first_seen": "2026-12-14",
@@ -619,7 +643,7 @@
       "title": "SL28 - Natural - Ruru Estate",
       "url": "https://hydrangea.coffee/products/sl28-natural-ruru-estate",
       "image": "https://cdn.shopify.com/s/files/1/0693/6887/3282/files/Greenapplecandy_Greenplum_Calamansi.jpg?v=1793317096",
-      "price": "$18.00",
+      "price": "$23.00",
       "published": "2026-10-31",
       "rare": false,
       "first_seen": "2026-12-14",
