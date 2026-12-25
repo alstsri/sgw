@@ -1,17 +1,17 @@
 {
   "person": "drops",
   "kind": "drops",
-  "source_run": "roaster shops 2026-12-24",
+  "source_run": "roaster shops 2026-12-25",
   "status": {
     "JBC": "ok (16)",
     "Black & White": "ok (9)",
     "George Howell": "ok (25)",
     "Heart": "ok (12)",
-    "Moonwake": "ok (24)",
+    "Moonwake": "ok (22)",
     "Sey": "ok (8)",
-    "Hydrangea": "ok (14)"
+    "Hydrangea": "ok (13)"
   },
-  "count": 108,
+  "count": 105,
   "items": [
     {
       "id": "moonwakecoffeeroasters.com:11137067581724",
@@ -23,7 +23,7 @@
       "published": "2026-12-24",
       "rare": true,
       "first_seen": "2026-12-24",
-      "new": true
+      "new": false
     },
     {
       "id": "moonwakecoffeeroasters.com:11137065550108",
@@ -35,7 +35,7 @@
       "published": "2026-12-24",
       "rare": true,
       "first_seen": "2026-12-24",
-      "new": true
+      "new": false
     },
     {
       "id": "moonwakecoffeeroasters.com:11137054671132",
@@ -47,7 +47,7 @@
       "published": "2026-12-24",
       "rare": true,
       "first_seen": "2026-12-24",
-      "new": true
+      "new": false
     },
     {
       "id": "moonwakecoffeeroasters.com:11047660814620",
@@ -94,18 +94,6 @@
       "price": "$23.00",
       "published": "2026-12-21",
       "rare": false,
-      "first_seen": "2026-12-22",
-      "new": false
-    },
-    {
-      "id": "moonwakecoffeeroasters.com:11072873038108",
-      "roaster": "Moonwake",
-      "title": "Alo Feficho Village Safo Station - Tamiru Tadesse - Zero Fermentation Washed 74158 - Ethiopia",
-      "url": "https://moonwakecoffeeroasters.com/products/alo-feficho-village-safo-station-tamiru-tadesse-zero-fermentation-washed-74158-ethiopia",
-      "image": "https://cdn.shopify.com/s/files/1/0745/4199/0172/files/FF_AloFefichoVillageSafoStationZeroFermentationWashed74158_webandsocial.png?v=1795049837",
-      "price": "$27.00",
-      "published": "2026-11-18",
-      "rare": true,
       "first_seen": "2026-12-22",
       "new": false
     },
@@ -338,24 +326,12 @@
       "new": false
     },
     {
-      "id": "hydrangea.coffee:10380523700546",
-      "roaster": "Hydrangea",
-      "title": "Gesha - Washed \"Flower Machine\" - TNT Lab, Bambito Verde",
-      "url": "https://hydrangea.coffee/products/gesha-cold-fermentation-washed-flower-machine-tnt-lab-bambito-verde",
-      "image": "https://cdn.shopify.com/s/files/1/0693/6887/3282/files/Orangeblossom_Citrus_Plum_2.jpg?v=1758685858",
-      "price": "$112.00",
-      "published": "2026-12-12",
-      "rare": true,
-      "first_seen": "2026-12-14",
-      "new": false
-    },
-    {
       "id": "hydrangea.coffee:15530795237698",
       "roaster": "Hydrangea",
       "title": "Pacamara - Natural - Abbraccio by Altieri, Finca La Alqueria",
       "url": "https://hydrangea.coffee/products/pacamara-natural-abbraccio-by-altieri-finca-la-alqueria",
       "image": "https://cdn.shopify.com/s/files/1/0693/6887/3282/files/Pear_GreenApple_Pomelo.jpg?v=1794662983",
-      "price": "$21.00",
+      "price": "$28.00",
       "published": "2026-12-12",
       "rare": true,
       "first_seen": "2026-12-14",
@@ -730,18 +706,6 @@
       "price": "$25.00",
       "published": "2026-09-23",
       "rare": true,
-      "first_seen": "2026-12-14",
-      "new": false
-    },
-    {
-      "id": "moonwakecoffeeroasters.com:10979830104348",
-      "roaster": "Moonwake",
-      "title": "El Paraiso Village - Smallholder Farmers - Natural Field Blend - Peru",
-      "url": "https://moonwakecoffeeroasters.com/products/el-paraiso-village-smallholder-farmers-natural-field-blend-peru",
-      "image": "https://cdn.shopify.com/s/files/1/0745/4199/0172/files/Cocoa_ElParaisoVillageNaturalFieldBlend_d7036032-520b-4bd5-aabb-e3c5423cba08.png?v=1790202635",
-      "price": "$25.00",
-      "published": "2026-09-17",
-      "rare": false,
       "first_seen": "2026-12-14",
       "new": false
     },
