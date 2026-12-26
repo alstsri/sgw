@@ -1,18 +1,30 @@
 {
   "person": "drops",
   "kind": "drops",
-  "source_run": "roaster shops 2026-12-25",
+  "source_run": "roaster shops 2026-12-26",
   "status": {
-    "JBC": "ok (16)",
+    "JBC": "ok (15)",
     "Black & White": "ok (9)",
     "George Howell": "ok (25)",
     "Heart": "ok (12)",
-    "Moonwake": "ok (22)",
+    "Moonwake": "ok (21)",
     "Sey": "ok (8)",
-    "Hydrangea": "ok (13)"
+    "Hydrangea": "ok (12)"
   },
-  "count": 105,
+  "count": 102,
   "items": [
+    {
+      "id": "georgehowellcoffee.com:15479598448875",
+      "roaster": "George Howell",
+      "title": "Finca Concepcion Medium, Guatemala",
+      "url": "https://georgehowellcoffee.com/products/finca-concepcion-medium-guatemala",
+      "image": "https://cdn.shopify.com/s/files/1/0550/4119/6267/files/GHC_8ozGuatemalaFincaConcepcionMedium26.png?v=1795549220",
+      "price": "$39.00",
+      "published": "2026-11-24",
+      "rare": true,
+      "first_seen": "2026-12-26",
+      "new": true
+    },
     {
       "id": "moonwakecoffeeroasters.com:11137067581724",
       "roaster": "Moonwake",
@@ -47,18 +59,6 @@
       "published": "2026-12-24",
       "rare": true,
       "first_seen": "2026-12-24",
-      "new": false
-    },
-    {
-      "id": "moonwakecoffeeroasters.com:11047660814620",
-      "roaster": "Moonwake",
-      "title": "Maran Nuq Estate - Daniel Silvera - Washed SL9 - Peru",
-      "url": "https://moonwakecoffeeroasters.com/products/maran-nuq-estate-daniel-silvera-washed-sl9-peru",
-      "image": "https://cdn.shopify.com/s/files/1/0745/4199/0172/files/Nova_MaranNuqEstateWashedSL9.png?v=1794038778",
-      "price": "$37.00",
-      "published": "2026-11-07",
-      "rare": true,
-      "first_seen": "2026-12-23",
       "new": false
     },
     {
@@ -131,18 +131,6 @@
       "published": "2026-12-15",
       "rare": true,
       "first_seen": "2026-12-21",
-      "new": false
-    },
-    {
-      "id": "georgehowellcoffee.com:9404786442475",
-      "roaster": "George Howell",
-      "title": "Llaqta Pata, Peru",
-      "url": "https://georgehowellcoffee.com/products/llaqta-pata-peru",
-      "image": "https://cdn.shopify.com/s/files/1/0550/4119/6267/files/GHC_4ozPeruLlaqtaPataCoE_1126.png?v=1776172400",
-      "price": "$65.00",
-      "published": "2026-05-13",
-      "rare": true,
-      "first_seen": "2026-12-19",
       "new": false
     },
     {
@@ -478,18 +466,6 @@
       "price": "$62.00",
       "published": "2026-12-02",
       "rare": true,
-      "first_seen": "2026-12-14",
-      "new": false
-    },
-    {
-      "id": "hydrangea.coffee:15567981347138",
-      "roaster": "Hydrangea",
-      "title": "Typica - Natural - Volcan Azul",
-      "url": "https://hydrangea.coffee/products/typica-natural-volcan-azul",
-      "image": "https://cdn.shopify.com/s/files/1/0693/6887/3282/files/Volcan_Azul_Typica_Natural_Plum_Jam_Blueberry_Fig.jpg?v=1795657458",
-      "price": "$18.00",
-      "published": "2026-11-28",
-      "rare": false,
       "first_seen": "2026-12-14",
       "new": false
     },
@@ -1184,18 +1160,6 @@
       "url": "https://jbccoffeeroasters.com/product/el-paraiso-lychee-peach-decaf/",
       "image": "https://jbccoffeeroasters.com/wp-content/uploads/2026/07/Lychee-Peach-Decaf.png",
       "price": "$27.00",
-      "published": "",
-      "rare": false,
-      "first_seen": "2026-12-14",
-      "new": false
-    },
-    {
-      "id": "jbccoffeeroasters.com:237724",
-      "roaster": "JBC",
-      "title": "Gobena Bendo",
-      "url": "https://jbccoffeeroasters.com/product/gobena-bendo/",
-      "image": "https://jbccoffeeroasters.com/wp-content/uploads/2026/07/Gobena-Bendo-Ethiopia-1.png",
-      "price": "$29.00",
       "published": "",
       "rare": false,
       "first_seen": "2026-12-14",
