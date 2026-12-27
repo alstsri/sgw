@@ -1,18 +1,66 @@
 {
   "person": "drops",
   "kind": "drops",
-  "source_run": "roaster shops 2026-12-26",
+  "source_run": "roaster shops 2026-12-27",
   "status": {
     "JBC": "ok (15)",
     "Black & White": "ok (9)",
     "George Howell": "ok (25)",
     "Heart": "ok (12)",
-    "Moonwake": "ok (21)",
-    "Sey": "ok (8)",
-    "Hydrangea": "ok (12)"
+    "Moonwake": "ok (20)",
+    "Sey": "ok (7)",
+    "Hydrangea": "ok (15)"
   },
-  "count": 102,
+  "count": 103,
   "items": [
+    {
+      "id": "hydrangea.coffee:15690703012162",
+      "roaster": "Hydrangea",
+      "title": "Wush Wush - Washed - Finca Hartmann",
+      "url": "https://hydrangea.coffee/products/wush-wush-washed-finca-hartmann",
+      "image": "https://cdn.shopify.com/s/files/1/0693/6887/3282/files/wush-wush-washed-finca-hartmann-art.jpg?v=1797837290",
+      "price": "$24.00",
+      "published": "2026-12-26",
+      "rare": true,
+      "first_seen": "2026-12-27",
+      "new": true
+    },
+    {
+      "id": "hydrangea.coffee:10351920873794",
+      "roaster": "Hydrangea",
+      "title": "Gesha - Natural - Esmeralda, Caba\u00f1a Arriba 6NB",
+      "url": "https://hydrangea.coffee/products/gesha-washed-hacienda-la-esmeralda-cabana-arriba-6nb",
+      "image": "https://cdn.shopify.com/s/files/1/0693/6887/3282/files/Esmeralda-Cabana-Arriba-6NB-Orange-Blossom-Apricot-Pomegranate.jpg?v=1797819906",
+      "price": "$65.00",
+      "published": "2026-12-26",
+      "rare": true,
+      "first_seen": "2026-12-27",
+      "new": true
+    },
+    {
+      "id": "hydrangea.coffee:15567981347138",
+      "roaster": "Hydrangea",
+      "title": "Typica - Natural - Volcan Azul",
+      "url": "https://hydrangea.coffee/products/typica-natural-volcan-azul",
+      "image": "https://cdn.shopify.com/s/files/1/0693/6887/3282/files/Volcan_Azul_Typica_Natural_Plum_Jam_Blueberry_Fig.jpg?v=1795657458",
+      "price": "$18.00",
+      "published": "2026-11-28",
+      "rare": false,
+      "first_seen": "2026-12-27",
+      "new": true
+    },
+    {
+      "id": "hydrangea.coffee:10037676376386",
+      "roaster": "Hydrangea",
+      "title": "Gesha - Washed - Esmeralda, Guabo 3FC",
+      "url": "https://hydrangea.coffee/products/gesha-washed-hacienda-la-esmeralda-guabo-3fc",
+      "image": "https://cdn.shopify.com/s/files/1/0693/6887/3282/files/Mangolia_Pomelo_Lychee_ee19f5ca-bbca-4312-83bd-efd426e7db5c.jpg?v=1756097204",
+      "price": "$72.00",
+      "published": "2025-09-06",
+      "rare": true,
+      "first_seen": "2026-12-27",
+      "new": true
+    },
     {
       "id": "georgehowellcoffee.com:15479598448875",
       "roaster": "George Howell",
@@ -23,7 +71,7 @@
       "published": "2026-11-24",
       "rare": true,
       "first_seen": "2026-12-26",
-      "new": true
+      "new": false
     },
     {
       "id": "moonwakecoffeeroasters.com:11137067581724",
@@ -94,18 +142,6 @@
       "price": "$23.00",
       "published": "2026-12-21",
       "rare": false,
-      "first_seen": "2026-12-22",
-      "new": false
-    },
-    {
-      "id": "moonwakecoffeeroasters.com:11072870744348",
-      "roaster": "Moonwake",
-      "title": "La Laja - James Fern\u00e1ndez - Washed Sudan Rume - Colombia",
-      "url": "https://moonwakecoffeeroasters.com/products/la-laja-james-fernandez-washed-sudan-rume-colombia",
-      "image": "https://cdn.shopify.com/s/files/1/0745/4199/0172/files/FF_LaLajaWashedSudanRume_webandsocial.png?v=1795050011",
-      "price": "$33.00",
-      "published": "2026-11-18",
-      "rare": true,
       "first_seen": "2026-12-22",
       "new": false
     },
@@ -307,7 +343,7 @@
       "title": "Landrace - Washed - Habtamu Fekadu Aga, Danche Outgrowers",
       "url": "https://hydrangea.coffee/products/landrace-washed-landrace-washed-habtamu-fekadu-aga-danche-outgrowers",
       "image": "https://cdn.shopify.com/s/files/1/0693/6887/3282/files/WhitePeach_Icetea_Citrus.jpg?v=1736232630",
-      "price": "$23.50",
+      "price": "$18.50",
       "published": "2026-12-12",
       "rare": false,
       "first_seen": "2026-12-14",
@@ -319,7 +355,7 @@
       "title": "Pacamara - Natural - Abbraccio by Altieri, Finca La Alqueria",
       "url": "https://hydrangea.coffee/products/pacamara-natural-abbraccio-by-altieri-finca-la-alqueria",
       "image": "https://cdn.shopify.com/s/files/1/0693/6887/3282/files/Pear_GreenApple_Pomelo.jpg?v=1794662983",
-      "price": "$28.00",
+      "price": "$21.00",
       "published": "2026-12-12",
       "rare": true,
       "first_seen": "2026-12-14",
@@ -374,18 +410,6 @@
       "new": false
     },
     {
-      "id": "seycoffee.com:15588626366718",
-      "roaster": "Sey",
-      "title": "2026 Umoco; Busambo Hill, 2026 Harvest - Burundi",
-      "url": "https://seycoffee.com/products/2026-umoco-busambo-hill-2026-harvest-burundi",
-      "image": "https://cdn.shopify.com/s/files/1/0002/6352/0281/files/2026Umoco_BusamboHill-Burundi_9a529b62-9aee-4e5f-904a-0b65679b1997.png?v=1796859061",
-      "price": "$25.00",
-      "published": "2026-12-09",
-      "rare": false,
-      "first_seen": "2026-12-14",
-      "new": false
-    },
-    {
       "id": "seycoffee.com:15588547625214",
       "roaster": "Sey",
       "title": "2026 Agena, Honey - Ethiopia",
@@ -428,18 +452,6 @@
       "url": "https://heartroasters.com/products/honduras-benjamin-paz-variety-set",
       "image": "https://cdn.shopify.com/s/files/1/0261/3485/files/4oz_benjamin_dbd70d0a-c9c9-4a58-a506-9981f0ea0ced.jpg?v=1796430103",
       "price": "$45.00",
-      "published": "2026-12-04",
-      "rare": true,
-      "first_seen": "2026-12-14",
-      "new": false
-    },
-    {
-      "id": "hydrangea.coffee:15606579036482",
-      "roaster": "Hydrangea",
-      "title": "[Rested] SL28 - Natural \"Polar Bear\" - TNT Lab, Finca Freyen",
-      "url": "https://hydrangea.coffee/products/rested-sl-28-natural-polar-bear-tnt-lab-finca-freyen",
-      "image": "https://cdn.shopify.com/s/files/1/0693/6887/3282/files/Redcurrant_Plum_Kyohogrape.jpg?v=1794662646",
-      "price": "$33.00",
       "published": "2026-12-04",
       "rare": true,
       "first_seen": "2026-12-14",
@@ -523,7 +535,7 @@
       "title": "Landrace - Natural - Hamasho",
       "url": "https://hydrangea.coffee/products/landrace-natural-hamasho",
       "image": "https://cdn.shopify.com/s/files/1/0693/6887/3282/files/HamiMelon_PasionFruit_Blueberries_f18e7094-388a-46ea-9bf9-e507410fa724.jpg?v=1795302419",
-      "price": "$24.00",
+      "price": "$19.00",
       "published": "2026-11-21",
       "rare": false,
       "first_seen": "2026-12-14",
@@ -595,7 +607,7 @@
       "title": "SL28 - Natural - Ruru Estate",
       "url": "https://hydrangea.coffee/products/sl28-natural-ruru-estate",
       "image": "https://cdn.shopify.com/s/files/1/0693/6887/3282/files/Greenapplecandy_Greenplum_Calamansi.jpg?v=1793317096",
-      "price": "$23.00",
+      "price": "$18.00",
       "published": "2026-10-31",
       "rare": false,
       "first_seen": "2026-12-14",
