@@ -1,17 +1,17 @@
 {
   "person": "drops",
   "kind": "drops",
-  "source_run": "roaster shops 2026-12-27",
+  "source_run": "roaster shops 2026-12-28",
   "status": {
     "JBC": "ok (15)",
-    "Black & White": "ok (9)",
-    "George Howell": "ok (25)",
+    "Black & White": "ok (8)",
+    "George Howell": "ok (24)",
     "Heart": "ok (12)",
-    "Moonwake": "ok (20)",
-    "Sey": "ok (7)",
+    "Moonwake": "ok (19)",
+    "Sey": "ok (6)",
     "Hydrangea": "ok (15)"
   },
-  "count": 103,
+  "count": 99,
   "items": [
     {
       "id": "hydrangea.coffee:15690703012162",
@@ -23,7 +23,7 @@
       "published": "2026-12-26",
       "rare": true,
       "first_seen": "2026-12-27",
-      "new": true
+      "new": false
     },
     {
       "id": "hydrangea.coffee:10351920873794",
@@ -35,7 +35,7 @@
       "published": "2026-12-26",
       "rare": true,
       "first_seen": "2026-12-27",
-      "new": true
+      "new": false
     },
     {
       "id": "hydrangea.coffee:15567981347138",
@@ -47,7 +47,7 @@
       "published": "2026-11-28",
       "rare": false,
       "first_seen": "2026-12-27",
-      "new": true
+      "new": false
     },
     {
       "id": "hydrangea.coffee:10037676376386",
@@ -59,7 +59,7 @@
       "published": "2025-09-06",
       "rare": true,
       "first_seen": "2026-12-27",
-      "new": true
+      "new": false
     },
     {
       "id": "georgehowellcoffee.com:15479598448875",
@@ -107,18 +107,6 @@
       "published": "2026-12-24",
       "rare": true,
       "first_seen": "2026-12-24",
-      "new": false
-    },
-    {
-      "id": "georgehowellcoffee.com:8679202586859",
-      "roaster": "George Howell",
-      "title": "El Meson Fall Harvest, Colombia",
-      "url": "https://georgehowellcoffee.com/products/el-meson-fall-harvest-colombia",
-      "image": "https://cdn.shopify.com/s/files/1/0550/4119/6267/files/GHC_ElMesonLightFH25.png?v=1786721189",
-      "price": "$36.00",
-      "published": "2026-08-14",
-      "rare": true,
-      "first_seen": "2026-12-23",
       "new": false
     },
     {
@@ -178,18 +166,6 @@
       "price": "$26.00",
       "published": "2026-12-17",
       "rare": true,
-      "first_seen": "2026-12-18",
-      "new": false
-    },
-    {
-      "id": "seycoffee.com:15617898807550",
-      "roaster": "Sey",
-      "title": "2026 Paulino Quintero; Las Brisas, New Season - Colombia",
-      "url": "https://seycoffee.com/products/2026-paulino-quintero-las-brisas-new-season-colombia",
-      "image": "https://cdn.shopify.com/s/files/1/0002/6352/0281/files/2026_Paulino_Quintero_Las_Brisas_-_New_Season_-_Colombia.png?v=1797544680",
-      "price": "$26.50",
-      "published": "2026-12-17",
-      "rare": false,
       "first_seen": "2026-12-18",
       "new": false
     },
@@ -374,18 +350,6 @@
       "new": false
     },
     {
-      "id": "blackwhiteroasters.com:15512564662585",
-      "roaster": "Black & White",
-      "title": "Mullugeta Muntasha - Anaerobic Natural",
-      "url": "https://blackwhiteroasters.com/products/r-mullugeta-muntasha-anaerobic-natural",
-      "image": "https://cdn.shopify.com/s/files/1/2988/2574/files/MullugetaMuntasha_AnaerobicNatural_onlinecard_4x_3dd70f08-70c0-48a2-b6ed-59a48aa5cc9a.png?v=1796835820",
-      "price": "$28.00",
-      "published": "2026-12-10",
-      "rare": true,
-      "first_seen": "2026-12-14",
-      "new": false
-    },
-    {
       "id": "moonwakecoffeeroasters.com:11114038722844",
       "roaster": "Moonwake",
       "title": "Finca San Luis - The Arango Family - Washed Typica - Colombia",
@@ -453,18 +417,6 @@
       "image": "https://cdn.shopify.com/s/files/1/0261/3485/files/4oz_benjamin_dbd70d0a-c9c9-4a58-a506-9981f0ea0ced.jpg?v=1796430103",
       "price": "$45.00",
       "published": "2026-12-04",
-      "rare": true,
-      "first_seen": "2026-12-14",
-      "new": false
-    },
-    {
-      "id": "moonwakecoffeeroasters.com:11102763876636",
-      "roaster": "Moonwake",
-      "title": "Alo Coffee Auction 2026 - Natural 74158 (EPN03) - Tamiru Tadesse and Tariku Kawato - Ethiopia",
-      "url": "https://moonwakecoffeeroasters.com/products/alo-coffee-auction-2026-natural-74158-epn03-tamiru-tadesse-and-tariku-kawato-ethiopia",
-      "image": "https://cdn.shopify.com/s/files/1/0745/4199/0172/files/Nova_AloAuction2026Natural74158EPN03.png?v=1796262984",
-      "price": "$78.00",
-      "published": "2026-12-02",
       "rare": true,
       "first_seen": "2026-12-14",
       "new": false
