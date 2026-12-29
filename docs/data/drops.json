@@ -1,18 +1,42 @@
 {
   "person": "drops",
   "kind": "drops",
-  "source_run": "roaster shops 2026-12-28",
+  "source_run": "roaster shops 2026-12-29",
   "status": {
     "JBC": "ok (15)",
     "Black & White": "ok (8)",
-    "George Howell": "ok (24)",
+    "George Howell": "ok (25)",
     "Heart": "ok (12)",
-    "Moonwake": "ok (19)",
-    "Sey": "ok (6)",
+    "Moonwake": "ok (20)",
+    "Sey": "ok (5)",
     "Hydrangea": "ok (15)"
   },
-  "count": 99,
+  "count": 100,
   "items": [
+    {
+      "id": "moonwakecoffeeroasters.com:11102763876636",
+      "roaster": "Moonwake",
+      "title": "Alo Coffee Auction 2026 - Natural 74158 (EPN03) - Tamiru Tadesse and Tariku Kawato - Ethiopia",
+      "url": "https://moonwakecoffeeroasters.com/products/alo-coffee-auction-2026-natural-74158-epn03-tamiru-tadesse-and-tariku-kawato-ethiopia",
+      "image": "https://cdn.shopify.com/s/files/1/0745/4199/0172/files/Nova_AloAuction2026Natural74158EPN03.png?v=1796262984",
+      "price": "$78.00",
+      "published": "2026-12-02",
+      "rare": true,
+      "first_seen": "2026-12-29",
+      "new": true
+    },
+    {
+      "id": "georgehowellcoffee.com:7661996998891",
+      "roaster": "George Howell",
+      "title": "Mamuto AA, Kenya",
+      "url": "https://georgehowellcoffee.com/products/mamuto-aa-ken-001",
+      "image": "https://cdn.shopify.com/s/files/1/0550/4119/6267/files/GHC_8ozKenya_MamutoAA_0626.png?v=1781712523",
+      "price": "$45.00",
+      "published": "2024-09-06",
+      "rare": false,
+      "first_seen": "2026-12-29",
+      "new": true
+    },
     {
       "id": "hydrangea.coffee:15690703012162",
       "roaster": "Hydrangea",
@@ -369,18 +393,6 @@
       "image": "https://cdn.shopify.com/s/files/1/0745/4199/0172/files/Nova_FincasDelPutushioWashedTypicaMejorado_webandsocial.png?v=1796873627",
       "price": "$31.00",
       "published": "2026-12-10",
-      "rare": false,
-      "first_seen": "2026-12-14",
-      "new": false
-    },
-    {
-      "id": "seycoffee.com:15588547625214",
-      "roaster": "Sey",
-      "title": "2026 Agena, Honey - Ethiopia",
-      "url": "https://seycoffee.com/products/2026-agena-honey-ethiopia",
-      "image": "https://cdn.shopify.com/s/files/1/0002/6352/0281/files/2026Agena_Honey-Ethiopia.png?v=1796857681",
-      "price": "$28.50",
-      "published": "2026-12-09",
       "rare": false,
       "first_seen": "2026-12-14",
       "new": false
