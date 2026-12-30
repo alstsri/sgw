@@ -28,18 +28,27 @@ if ! git diff --quiet -- $COFFEE_FILES 2>/dev/null \
     { git push origin main >/dev/null 2>&1 && echo "coffee: pushed" || echo "coffee: push FAILED (commit is local)"; }
 fi
 
-# Run the sweep; verbose output to the detail log.
-if ! "$ROOT/run_sweep.sh" adam >> "$ROOT/cron_detail.log" 2>&1; then
-  echo "run_sweep.sh FAILED — not pushing (see cron_detail.log)"
-  exit 1
-fi
-
-# Safety: never publish an empty/broken result (e.g. an SGW 403/outage returns 0).
-COUNT=$("$PY" -c "import json;print(json.load(open('docs/data/adam.json'))['count'])" 2>/dev/null)
-if [ -z "${COUNT:-}" ] || [ "$COUNT" -lt 20 ]; then
-  echo "adam.json has only '${COUNT:-?}' items — looks broken (403/outage?). NOT pushing."
-  exit 1
-fi
+# Run the sweep; verbose output to the detail log. An SGW block/outage makes
+# every search fail and the export comes out (nearly) empty: never publish that.
+# Restore the published files (so tomorrow's "new" stars stay right) and try
+# again later in the morning, up to SWEEP_TRIES times.
+SWEEP_TRIES=3
+RETRY_WAIT=2700   # 45 min
+ADAM_FILES="docs/data/adam.json docs/data/adam_finds.json"
+for try in $(seq 1 $SWEEP_TRIES); do
+  "$ROOT/run_sweep.sh" adam >> "$ROOT/cron_detail.log" 2>&1
+  COUNT=$("$PY" -c "import json;print(json.load(open('docs/data/adam.json'))['count'])" 2>/dev/null)
+  if [ -n "${COUNT:-}" ] && [ "$COUNT" -ge 20 ]; then
+    break
+  fi
+  git checkout -- $ADAM_FILES 2>/dev/null
+  echo "try $try: adam.json had only '${COUNT:-?}' items — looks broken (403/outage?). Restored published data."
+  if [ "$try" -eq "$SWEEP_TRIES" ]; then
+    echo "giving up for today. NOT pushing."
+    exit 1
+  fi
+  sleep $RETRY_WAIT
+done
 NEW=$("$PY" -c "import json;d=json.load(open('docs/data/adam.json'));print(sum(1 for i in d['items'] if i.get('new')))" 2>/dev/null)
 
 # Only commit/push if the data actually changed.

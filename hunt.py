@@ -16,15 +16,13 @@ import requests
 
 API_ROOT = "https://buyerapi.shopgoodwill.com/api"
 ITEM_ROOT = "https://shopgoodwill.com/item"
-# SGW started returning 403 to bare-UA requests (2026-08-10). The API now
-# requires browser-like headers (modern UA + Origin/Referer). Send them on every
-# session.
+# SGW started returning 403 to bare-UA requests (2026-08-10), so a modern UA is
+# sent. As of 2026-12-30 it 403s any request carrying Origin/Referer headers,
+# so those are no longer sent.
 USER_AGENT = ("Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) "
               "AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36")
 API_HEADERS = {
     "User-Agent": USER_AGENT,
-    "Origin": "https://shopgoodwill.com",
-    "Referer": "https://shopgoodwill.com/",
     "Accept": "application/json, text/plain, */*",
     "Content-Type": "application/json",
 }
