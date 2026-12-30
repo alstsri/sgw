@@ -1,17 +1,17 @@
 {
   "person": "drops",
   "kind": "drops",
-  "source_run": "roaster shops 2026-12-29",
+  "source_run": "roaster shops 2026-12-30",
   "status": {
     "JBC": "ok (15)",
-    "Black & White": "ok (8)",
-    "George Howell": "ok (25)",
-    "Heart": "ok (12)",
+    "Black & White": "ok (7)",
+    "George Howell": "ok (23)",
+    "Heart": "ok (11)",
     "Moonwake": "ok (20)",
-    "Sey": "ok (5)",
-    "Hydrangea": "ok (15)"
+    "Sey": "ok (4)",
+    "Hydrangea": "ok (14)"
   },
-  "count": 100,
+  "count": 94,
   "items": [
     {
       "id": "moonwakecoffeeroasters.com:11102763876636",
@@ -23,7 +23,7 @@
       "published": "2026-12-02",
       "rare": true,
       "first_seen": "2026-12-29",
-      "new": true
+      "new": false
     },
     {
       "id": "georgehowellcoffee.com:7661996998891",
@@ -35,7 +35,7 @@
       "published": "2024-09-06",
       "rare": false,
       "first_seen": "2026-12-29",
-      "new": true
+      "new": false
     },
     {
       "id": "hydrangea.coffee:15690703012162",
@@ -83,18 +83,6 @@
       "published": "2025-09-06",
       "rare": true,
       "first_seen": "2026-12-27",
-      "new": false
-    },
-    {
-      "id": "georgehowellcoffee.com:15479598448875",
-      "roaster": "George Howell",
-      "title": "Finca Concepcion Medium, Guatemala",
-      "url": "https://georgehowellcoffee.com/products/finca-concepcion-medium-guatemala",
-      "image": "https://cdn.shopify.com/s/files/1/0550/4119/6267/files/GHC_8ozGuatemalaFincaConcepcionMedium26.png?v=1795549220",
-      "price": "$39.00",
-      "published": "2026-11-24",
-      "rare": true,
-      "first_seen": "2026-12-26",
       "new": false
     },
     {
@@ -214,18 +202,6 @@
       "price": "$50.00",
       "published": "2026-12-17",
       "rare": true,
-      "first_seen": "2026-12-18",
-      "new": false
-    },
-    {
-      "id": "seycoffee.com:15464651718910",
-      "roaster": "Sey",
-      "title": "2026 Pepe Jijon; Finca Soledad, TyOxy - Ecuador",
-      "url": "https://seycoffee.com/products/2026-pepe-jijon-finca-soledad-tyoxy-ecuador",
-      "image": "https://cdn.shopify.com/s/files/1/0002/6352/0281/files/2026PepeJijon_FincaSoledad_Tyoxy-Ecuador_bb4f506a-b118-47b7-b2bc-0338effc77bf.png?v=1793221585",
-      "price": "$70.00",
-      "published": "2026-12-17",
-      "rare": false,
       "first_seen": "2026-12-18",
       "new": false
     },
@@ -398,18 +374,6 @@
       "new": false
     },
     {
-      "id": "heartroasters.com:15363346039025",
-      "roaster": "Heart",
-      "title": "Honduras Benjamin Paz SL-28",
-      "url": "https://heartroasters.com/products/honduras-benjamin-paz-sl-28",
-      "image": "https://cdn.shopify.com/s/files/1/0261/3485/files/BenjaminPazSl28_2026_OnlineImage.png?v=1796407496",
-      "price": "$24.00",
-      "published": "2026-12-07",
-      "rare": false,
-      "first_seen": "2026-12-14",
-      "new": false
-    },
-    {
       "id": "hydrangea.coffee:15620526342466",
       "roaster": "Hydrangea",
       "title": "[Rested] Lost Origin x Don Benjie Depulped Gesha APAX Experiment Set",
@@ -453,18 +417,6 @@
       "image": "https://cdn.shopify.com/s/files/1/0745/4199/0172/files/Expl_AndCoffeeOliShantaweneStationThermalShockHoneyLandrace_e8dd4aef-eac6-4999-a267-0fb3bbbc61ad.png?v=1795765429",
       "price": "$35.00",
       "published": "2026-11-27",
-      "rare": true,
-      "first_seen": "2026-12-14",
-      "new": false
-    },
-    {
-      "id": "georgehowellcoffee.com:15548917416171",
-      "roaster": "George Howell",
-      "title": "Canas Verdes Box",
-      "url": "https://georgehowellcoffee.com/products/canas-verdes-box",
-      "image": "https://cdn.shopify.com/s/files/1/0550/4119/6267/files/GHC_OCT26-19.png?v=1794855023",
-      "price": "$250.00",
-      "published": "2026-11-23",
       "rare": true,
       "first_seen": "2026-12-14",
       "new": false
@@ -542,18 +494,6 @@
       "new": false
     },
     {
-      "id": "hydrangea.coffee:15508021674306",
-      "roaster": "Hydrangea",
-      "title": "[Rested] Pacamara - Natural - Hacienda Barbara, Los Brujos Farm",
-      "url": "https://hydrangea.coffee/products/rested-pacamara-natural-hacienda-barbara-los-brujos-farm",
-      "image": "https://cdn.shopify.com/s/files/1/0693/6887/3282/files/DriedFig_Apricot_Dandelion.jpg?v=1793317109",
-      "price": "$21.00",
-      "published": "2026-11-08",
-      "rare": false,
-      "first_seen": "2026-12-14",
-      "new": false
-    },
-    {
       "id": "hydrangea.coffee:10281858007362",
       "roaster": "Hydrangea",
       "title": "[Rested] Gesha - Salma Bermudez - Finca El Paraiso",
@@ -583,18 +523,6 @@
       "title": "Holiday Blend - 'Tis The Season 2026",
       "url": "https://blackwhiteroasters.com/products/r-holiday-blend-tis-the-season-2026",
       "image": "https://cdn.shopify.com/s/files/1/2988/2574/files/TheHolidayBlendTishTheSeason26_onlinecard.png?v=1797273978",
-      "price": "$28.00",
-      "published": "2026-10-29",
-      "rare": true,
-      "first_seen": "2026-12-14",
-      "new": false
-    },
-    {
-      "id": "blackwhiteroasters.com:15421636542777",
-      "roaster": "Black & White",
-      "title": "The Future - Cherry Cobbler",
-      "url": "https://blackwhiteroasters.com/products/r-the-future-cherry-cobbler",
-      "image": "https://cdn.shopify.com/s/files/1/2988/2574/files/TheFutureCherryCobbler_onlinecard_4x_81262855-cce7-4f8e-ad6b-fa73d2173cfc.png?v=1793208785",
       "price": "$28.00",
       "published": "2026-10-29",
       "rare": true,
