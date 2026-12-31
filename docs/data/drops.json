@@ -1,15 +1,15 @@
 {
   "person": "drops",
   "kind": "drops",
-  "source_run": "roaster shops 2026-12-30",
+  "source_run": "roaster shops 2026-12-31",
   "status": {
     "JBC": "ok (15)",
-    "Black & White": "ok (7)",
-    "George Howell": "ok (23)",
-    "Heart": "ok (11)",
-    "Moonwake": "ok (20)",
-    "Sey": "ok (4)",
-    "Hydrangea": "ok (14)"
+    "Black & White": "failed: 403 Client Error: Forbidden for url: https://blackwhiteroasters.com/products.jso (kept 7)",
+    "George Howell": "failed: 403 Client Error: Forbidden for url: https://georgehowellcoffee.com/products.jso (kept 23)",
+    "Heart": "failed: 403 Client Error: Forbidden for url: https://heartroasters.com/products.json?lim (kept 11)",
+    "Moonwake": "failed: 403 Client Error: Forbidden for url: https://moonwakecoffeeroasters.com/products (kept 20)",
+    "Sey": "failed: 403 Client Error: Forbidden for url: https://seycoffee.com/products.json?limit=2 (kept 4)",
+    "Hydrangea": "failed: 403 Client Error: Forbidden for url: https://hydrangea.coffee/products.json?limi (kept 14)"
   },
   "count": 94,
   "items": [
