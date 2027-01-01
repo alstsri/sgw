@@ -1,7 +1,7 @@
 {
   "person": "drops",
   "kind": "drops",
-  "source_run": "roaster shops 2026-12-31",
+  "source_run": "roaster shops 2027-01-01",
   "status": {
     "JBC": "ok (15)",
     "Black & White": "failed: 403 Client Error: Forbidden for url: https://blackwhiteroasters.com/products.jso (kept 7)",
